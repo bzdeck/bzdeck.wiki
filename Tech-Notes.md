@@ -1,0 +1,222 @@
+This article describes some technical background of [BzDeck](https://github.com/kyoshino/bzdeck).
+
+# Challenges
+
+* Making the most of modern Web standards: CSS3, DOM4, HTML5 and ECMAScript 6 Harmony
+* Using no existing wrapper libraries like jQuery
+* Mobile support: touch friendly UI and swipe browsing for Android and [Firefox OS](https://developer.mozilla.org/en-US/Firefox_OS)
+* Offline support: App Cache, IndexedDB, etc.
+* Performance: asynchronous and multi-process architecture
+* Accessibility: complete WAI-ARIA support, comprehensive keyboard shortcuts
+* Localization (l10n) and Internationalization (i18n)
+* Enhanced usability: Ajaxy modern UI, attaching files with drag &amp; drop, push notifications, "mid-air collisions" prevention
+* Complete wish list can be found on the [app introduction page](https://www.bzdeck.com/about/)
+
+# Under the Hood
+
+So, what makes BzDeck awesome? Here's a comprehensive list of what and how modern Web technologies are implemented in the demonstrating BzDeck app and the underlying [FlareTail.js](https://github.com/kyoshino/flaretail.js) library.
+
+## HTML5
+
+### Implemented
+
+* [Canvas](https://developer.mozilla.org/en-US/docs/HTML/Canvas) — Firefox 1.5 — Used in conjunction with CSS `-moz-element` to draw reordering table columns.
+* The [`hashchange`](https://developer.mozilla.org/en-US/docs/Web/Reference/Events/hashchange) event — Firefox 3.6 — Enables history support.
+* The `placeholder` attribute and constraint validation on [forms](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Forms_in_HTML) — Firefox 4
+* [Sections and outlines](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Sections_and_Outlines_of_an_HTML5_document) — Firefox 4
+* [History API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Manipulating_the_browser_history) — Firefox 4 — Together, we make the history.
+* The [`navigator.onLine`](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorOnLine.onLine) property — Firefox 4
+* The [`window.postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/window.postMessage) method — Firefox 6 — Used as a [zero timeout](http://dbaron.org/log/20100309-faster-timeouts) to enable multi-threaded script executions.
+* The [`location.origin`](https://developer.mozilla.org/en-US/docs/Web/API/window.location) property — Firefox 21
+* The [`main`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main) element — Firefox 21
+* The [`time`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/time) element — Firefox 22
+* The [`HTMLTableElement.createTBody`](https://bugzilla.mozilla.org/show_bug.cgi?id=813034) method — Firefox 25
+
+### Unimplemented
+
+* [Online and offline events](https://developer.mozilla.org/en-US/docs/Online_and_offline_events) — Firefox 3 — A possible use case: download new bugs and commit locally edited bugs when going online.
+* [App cache](https://developer.mozilla.org/en-US/docs/HTML/Using_the_application_cache) — Firefox 3.5 — This is currently useless on Firefox due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=687758).
+* [Web Workers](https://developer.mozilla.org/en-US/docs/Web/Guide/Performance/Using_web_workers) — Firefox 3.5 — Enables multi-threaded script executions.
+* The `transfer` option of [`window.postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/window.postMessage) — Firefox 20 — Enables a true async MVC app architecture.
+
+## DOM
+
+### Implemented
+
+* The [`Event.explicitOriginalTarget`](https://developer.mozilla.org/en-US/docs/Web/API/event.explicitOriginalTarget) property — Firefox 1, Firefox-specific
+* The [`document.createDocumentFragment`](https://developer.mozilla.org/en-US/docs/Web/API/document.createDocumentFragment) method — Firefox 1
+* The [`Element.children`](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode.children) property — Firefox 3.5
+* The [`Element.firstElementChild`](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode.firstElementChild) property — Firefox 3.5
+* The [`Element.nextElementSibling`](https://developer.mozilla.org/en-US/docs/Web/API/ChildNode.nextElementSibling) property — Firefox 3.5
+* The [`Element.previousElementSibling`](https://developer.mozilla.org/en-US/docs/Web/API/ChildNode.previousElementSibling) property — Firefox 3.5
+* The [`Element.classList`](https://developer.mozilla.org/en-US/docs/Web/API/element.classList) property — Firefox 3.6
+* The [`Element.dataset`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement.dataset) property — Firefox 6
+* The [`Element.parentElement`](https://developer.mozilla.org/en-US/docs/Web/API/Node.parentElement) property — Firefox 9
+* [`CustomEvent`](https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent) — Firefox 11
+* [`MutationObserver`](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver) — Firefox 14 — Used to observe item selections on list controls and adjust the height of custom scrollbars.
+* The [`Element.scrollTopMax`](https://bugzilla.mozilla.org/show_bug.cgi?id=766937) property — Firefox 16
+* The [`wheel`](https://developer.mozilla.org/en-US/docs/Web/Reference/Events/wheel) event — Firefox 17
+* The [`Element.remove`](https://developer.mozilla.org/en-US/docs/Web/API/ChildNode.remove) method — Firefox 23
+
+### Unimplemented
+
+* The [`MouseEvent.buttons`](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent.buttons) property — Firefox 15
+* The [`DocumentFragment`](https://developer.mozilla.org/en-US/docs/Web/API/DocumentFragment) constructor — Firefox 24
+
+## JavaScript and ECMAScript
+
+### Implemented
+
+* The [`Function.apply`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply) method — Firefox 1
+* The [`Function.call`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call) method — Firefox 1
+* The [`EventListener.handleEvent`](https://developer.mozilla.org/en-US/docs/Web/API/EventListener) method — Firefox 1 — This is relatively obscure but convenient "catch-all" event handler.
+* The [`Date.toLocaleFormat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleFormat) method — Firefox 1, Firefox-specific — Used to simply format dates.
+* [Destructuring assignment](https://developer.mozilla.org/en-US/docs/Web/JavaScript/New_in_JavaScript/1.7#Destructuring_assignment_%28Merge_into_own_page.2Fsection%29) — Firefox 2 — Used in an array sort function and a column reordering function.
+* [Array comprehensions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/New_in_JavaScript/1.7#Array_comprehensions_%28Merge_into_Array_comprehensions%29) — Firefox 2 — Replaces [`Array.map`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) and [`Array.filter`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter).
+* [`Iterator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Iterator) — Firefox 2 — While it's not included in the latest ECMAScript 6 spec, this constructor is really useful to make any objects iterable.
+* The [`let`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let) statement — Firefox 2
+* [Expression closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/New_in_JavaScript/1.8#Expression_closures_%28Merge_into_own_page.2Fsection%29) — Firefox 3
+* [Native JSON](https://developer.mozilla.org/en-US/docs/Using_native_JSON) — Firefox 3.5
+* [Strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions_and_function_scope/Strict_mode) — Firefox 4
+* The [`Object.create`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/create) method — Firefox 4
+* The [`Object.defineProperties`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/defineProperties) method — Firefox 4
+* The [`Object.keys`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/keys) method — Firefox 4
+* The [`Array.isArray`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/isArray) method — Firefox 4
+* The [`Function.bind`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind) method — Firefox 4
+* [`WeakMap`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/WeakMap) — Firefox 6
+* [`Set`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Set) — Firefox 13
+* [`Map`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map) — Firefox 13
+* The [`for...of`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for...of) statement — Firefox 13 — This is useful but [slow in Firefox](https://bugzilla.mozilla.org/show_bug.cgi?id=874580).
+* [default parameters](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/default_parameters) — Firefox 15 — Already familiar in Python, PHP, etc.
+* [Spread operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator) of array — Firefox 16
+* [`Proxy`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy) — Firefox 18 — This is really useful to observe properties in objects and arrays.
+* The [`String.contains`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/contains) method — Firefox 19
+
+### Unimplemented
+
+* The [`Number.isInteger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isInteger) method — Firefox 16
+* `Map` and `Set` iteration — Firefox 17
+* `Map.keys`, `Map.values`, `Map.entries` — Firefox 20
+* [Arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/arrow_functions) — Firefox 22 — This is really useful, not only making functions simpler but also avoiding the hell of the `this` keyword without having to rely on `Function.bind`.
+* The [`Object.is`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/is) method — Firefox 22
+* The [`Array.of`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/of) method — Firefox 25
+* The [`Array.find`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find) method — Firefox 25
+* [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) — Firefox 25
+* The [`Number.parseInt`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/parseInt) method — Firefox 25
+* [Spread operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator) of function calls — Firefox 27 — Replaces `Function.apply`.
+* The [`Array.entries`](https://bugzilla.mozilla.org/show_bug.cgi?id=894658) method — Firefox 28
+* [Internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837963) — Firefox future — Still waiting for the [time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961).
+* [Modules](https://bugzilla.mozilla.org/show_bug.cgi?id=568953) — Firefox future
+* [Parallel JS](https://bugzilla.mozilla.org/show_bug.cgi?id=801869) — Firefox future — Enables multi-threaded script executions.
+
+## CSS
+
+### Implemented
+
+* The [`border-radius`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius) property — Firefox 1
+* The [`-moz-user-select`](https://developer.mozilla.org/en-US/docs/Web/CSS/user-select) property — Firefox 1
+* The [`:-moz-window-inactive`](https://developer.mozilla.org/en-US/docs/Web/CSS/:-moz-window-inactive) pseudo-class — Firefox 1 — Behaves like native desktop apps.
+* The [`::-moz-selection`](https://developer.mozilla.org/en-US/docs/Web/CSS/::selection) pseudo-element — Firefox 1
+* The [`-moz-image-rect`](https://developer.mozilla.org/en-US/docs/Web/CSS/-moz-image-rect) functional notation — Firefox 1, Firefox-specific — Clips images easily.
+* [Multi-column layouts](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Using_multi-column_layouts) — Firefox 1.5 — Used in the Settings page.
+* The [`rgba`](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#rgba%28%29) functional notation — Firefox 3
+* [Web fonts](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face) — Firefox 3.5 — Currently used only on Firefox OS.
+* [Media queries](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Media_queries) — Firefox 3.5
+* [Transforms](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Using_CSS_transforms) — Firefox 3.5
+* The [`box-shadow`](https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow) property — Firefox 3.5
+* The [`pointer-events`](https://developer.mozilla.org/en-US/docs/Web/CSS/pointer-events) property — Firefox 3.6
+* The [`background-size`](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size) property — Firefox 3.6
+* The [`-moz-touch-enabled`](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Media_queries#-moz-touch-enabled) media feature — Firefox 3.6, Firefox-specific — Detects touch-enabled devices.
+* The [`background-clip`](https://developer.mozilla.org/en-US/docs/Web/CSS/background-clip) property — Firefox 4
+* The [`:-moz-focusring`](https://developer.mozilla.org/en-US/docs/Web/CSS/:-moz-focusring) pseudo-class — Firefox 4
+* The [`:-moz-any`](https://developer.mozilla.org/en-US/docs/Web/CSS/:any) pseudo-class — Firefox 4
+* The [`calc`](https://developer.mozilla.org/en-US/docs/Web/CSS/calc) functional notation — Firefox 4 — Remember, the never standardized [JSSS](http://www.w3.org/Submission/1996/1/WD-jsss-960822) spec had this feature (as well as variables and basic media queries) in 1996! A part of the black history of the Web.
+* The [`-moz-element`](https://developer.mozilla.org/en-US/docs/Web/CSS/element) functional notation — Firefox 4 — Used in conjunction with Canvas to draw reordering table columns. That visual effect cannot be done with DOM manipulations. Really cool.
+* The [`rem`](https://developer.mozilla.org/en-US/docs/Web/CSS/length#Relative_length_units) unit — Firefox 4
+* [Transitions](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Using_CSS_transitions) — Firefox 4
+* [Animations](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Using_CSS_animations) — Firefox 4 — Used for loading icons aka throbbers.
+* The [`text-decoration-color`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration-color) property — Firefox 6
+* The [`text-overflow`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-overflow) property — Firefox 7
+* The [`page-break-inside`](https://developer.mozilla.org/en-US/docs/Web/CSS/page-break-inside) property — Firefox 19 — Used in the Settings page combined with a multi-column layout.
+
+### Unimplemented
+
+* [Flexible boxes](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes) — Firefox 22
+* [Variables](https://bugzilla.mozilla.org/show_bug.cgi?id=773296) — Firefox 29 — Finally.
+* [`position:sticky`](https://bugzilla.mozilla.org/show_bug.cgi?id=886646) — Firefox future
+
+## Other specs
+
+### Implemented
+
+* The [`Element.getBoundingClientRect`](https://developer.mozilla.org/en-US/docs/Web/API/Element.getBoundingClientRect) method — CSSOM, Firefox 3 — Retrieves the current position of elements.
+* The [`Element.querySelector`](https://developer.mozilla.org/en-US/docs/Web/API/element.querySelector) method — Selectors API, Firefox 3.5
+* The [`Element.querySelectorAll`](https://developer.mozilla.org/en-US/docs/Web/API/element.querySelectorAll) method — Selectors API, Firefox 3.5
+* The [`Element.mozMatchesSelector`](https://developer.mozilla.org/en-US/docs/Web/API/Element.matches) method — Selectors API, Firefox 3.6
+* The [`X-Frame-Options`](https://developer.mozilla.org/en-US/docs/HTTP/X-Frame-Options) HTTP response header — Firefox 3.6.9
+* [IndexedDB](https://developer.mozilla.org/en-US/docs/IndexedDB) — Firefox 4 — BzDeck uses `IDBObjectStore.mozGetAll` for a great performance. That undocumented method is being standardized.
+* [`MediaQueryList`](https://developer.mozilla.org/en-US/docs/Web/API/MediaQueryList) and the [`window.matchMedia`](https://developer.mozilla.org/en-US/docs/Web/API/window.matchMedia) method — CSSOM, Firefox 6 — Changes the layout responsively.
+* [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Using_full_screen_mode) — Firefox 9
+* [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, Firefox-specific — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
+* [Microdata API](https://bugzilla.mozilla.org/show_bug.cgi?id=591467) — Firefox 16 — Manipulates Schema.org data.
+* [Notifications](https://developer.mozilla.org/en-US/docs/Web/API/Notification) — Firefox 22 — Both on desktop and mobile.
+* The [`template`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) element — Web Components, Firefox 22
+* [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/kyoshino/flaretail.js/blob/master/scripts/flaretail.widget.js) library including tabs, grids, menus, trees and scrollbars.
+* [Schema.org](http://schema.org/) (Microdata) — Enables structured data markup.
+
+### Unimplemented
+
+* [SVG](https://developer.mozilla.org/en-US/docs/Web/) — Firefox 1.5 — For vector icons.
+* [Drag and drop](https://developer.mozilla.org/en-US/docs/DragDrop/Drag_and_Drop) — Firefox 3.5 — For uploading attachments.
+* [File API](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications) — Firefox 4 — For uploading attachments.
+* [WebSockets](https://developer.mozilla.org/en-US/docs/WebSockets) — Firefox 4 — Will be used to support [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem).
+* [Touch events](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Touch_events) — Firefox 6 on Android — Enables swipe to browse bugs.
+* [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/Guide/User_experience/Using_the_Page_Visibility_API) — Firefox 10
+* [Vibration API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/Vibration) — Firefox 11 — Notifies new bugs.
+* [Social API](https://developer.mozilla.org/en-US/docs/Social_API) — Firefox 17, Firefox-specific — Creates the BzDeck Sidebar.
+* [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
+* The [`ClipboardEvent.clipboardData`](https://developer.mozilla.org/en-US/docs/Web/API/ClipboardEvent.clipboardData) property — Firefox 22
+* [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
+* Other [WebAPIs](https://developer.mozilla.org/en-US/docs/WebAPI) if possible
+
+# Dependencies
+
+## Firefox
+
+Though Web applications should be cross-browser in nature, Firefox is the only browser currently supported by BzDeck due to the lack of resources. This decision won't be a problem for the meantime as the target user base of the app is Mozilla developers. We'll work on supporting other modern browsers once we implement the most of the planned features.
+
+We've got a Geeksphone Keon [Firefox OS Developer Preview Phone](https://marketplace.firefox.com/developers/dev_phone) from Mozilla for free to [port the app to Firefox OS](https://hacks.mozilla.org/2013/09/calling-all-app-ports/). Note that BzDeck doesn't follow the Firefox OS design guidelines as it's a cross-platform app.
+
+Firefox for Android Tablet is not officially supported at this time because we haven't tested the app on tablet devices yet.
+
+### Known bugs affecting BzDeck
+
+* [Bug 687758 - Any cross-origin requests fail if instantiated from offline cache even while online](https://bugzilla.mozilla.org/show_bug.cgi?id=687758) — Unresolved
+* [Bug 827346 - indexedDB is deactivated in WebAppRT](https://bugzilla.mozilla.org/show_bug.cgi?id=827346) — Fixed in Firefox 25
+* [Bug 874580 - IonMonkey: Optimize for .. of](https://bugzilla.mozilla.org/show_bug.cgi?id=874580) — Unresolved
+* [Bug 894874 - document.selectedStyleSheetSet erroneously reports empty string](https://bugzilla.mozilla.org/show_bug.cgi?id=894874) — Fixed in Firefox 25, a workaround available
+* [Bug 895223 - Can't JSON stringify a proxy to an array](https://bugzilla.mozilla.org/show_bug.cgi?id=895223) — Fixed in Firefox 26, a workaround available
+* [Bug 895974 - document.firstElementChild is not defined](https://bugzilla.mozilla.org/show_bug.cgi?id=895974) — Fixed in Firefox 25, a workaround available
+
+### Feature limitations
+
+Since the minimum requirement of BzDeck is the generally available Firefox OS (B2G) release on our Keon dev phone, the development of BzDeck depends largely on that older Firefox version instead of the latest Firefox version for desktop. And we don't use any third-party polyfills. Therefore, not all the latest technologies are implemented in BzDeck. For example, we had to [drop arrow functions](https://github.com/kyoshino/bzdeck/commit/8fc6d34) to support Firefox OS 1.0 and 1.1.
+
+The current minimum requirement is [Firefox OS 1.1](https://developer.mozilla.org/en-US/Firefox_OS/Releases/1.1) based on Firefox 18.
+
+## Bugzilla API
+
+BzDeck is optimized for the custom [BzAPI](https://wiki.mozilla.org/Bugzilla:REST_API) of the [bugzilla.mozilla.org](https://bugzilla.mozilla.org/) instance. The app will be migrating to the [native REST API](http://www.bugzilla.org/docs/tip/en/html/api/Bugzilla/WebService/Server/REST.html) once the API gets modernized and stabilized. We also have a plan to support the real-time [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem) using WebSockets.
+
+### Known bugs affecting BzDeck
+
+* [Bug 805770 - Add keywords to /config output](https://bugzilla.mozilla.org/show_bug.cgi?id=805770) — Unresolved
+* [Bug 850916 - BzAPI version 1.2 has a broken /user method because which looks like a problem with a redirect](https://bugzilla.mozilla.org/show_bug.cgi?id=850916) — Unresolved, a workaround available
+* [Bug 909055 - Field name mismatch in history: group vs groups](https://bugzilla.mozilla.org/show_bug.cgi?id=909055) — Unresolved, a workaround available
+* [Bug 926109 - Error when searching for many columns at once (MariaDB can only use 61 tables in a join)](https://bugzilla.mozilla.org/show_bug.cgi?id=926109) — Unresolved, a workaround available
+
+### Enhancement requests
+
+* [Bug 866927 - Enhance Bugzilla WebServices to allow data access using REST](https://bugzilla.mozilla.org/show_bug.cgi?id=866927)
+* [Bug 880669 - Extend current BzAPI BMO extension to contain compatibility changes on top of native rest](https://bugzilla.mozilla.org/show_bug.cgi?id=880669)
+* [Bug 923849 - Prototype Bugzilla Change Notification System](https://bugzilla.mozilla.org/show_bug.cgi?id=923849)
