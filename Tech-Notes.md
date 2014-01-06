@@ -37,13 +37,13 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Online and offline events](https://developer.mozilla.org/en-US/docs/Online_and_offline_events) — Firefox 3 — A possible use case: download new bugs and commit locally edited bugs when going online.
 * [App cache](https://developer.mozilla.org/en-US/docs/HTML/Using_the_application_cache) — Firefox 3.5 — This is currently useless on Firefox due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=687758).
 * [Web Workers](https://developer.mozilla.org/en-US/docs/Web/Guide/Performance/Using_web_workers) — Firefox 3.5 — Enables multi-threaded script executions.
-* The `transfer` option of [`window.postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/window.postMessage) — Firefox 20 — Enables a true async MVC app architecture.
+* The `transfer` option of [`window.postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/window.postMessage) — Firefox 20 — Enables a true async MVC app architecture with a [publish–subscribe pattern](http://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern).
 
 ## DOM
 
 ### Implemented
 
-* The [`Event.explicitOriginalTarget`](https://developer.mozilla.org/en-US/docs/Web/API/event.explicitOriginalTarget) property — Firefox 1, Firefox-specific
+* The [`Event.explicitOriginalTarget`](https://developer.mozilla.org/en-US/docs/Web/API/event.explicitOriginalTarget) property — Firefox 1, non-standard
 * The [`document.createDocumentFragment`](https://developer.mozilla.org/en-US/docs/Web/API/document.createDocumentFragment) method — Firefox 1
 * The [`Element.children`](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode.children) property — Firefox 3.5
 * The [`Element.firstElementChild`](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode.firstElementChild) property — Firefox 3.5
@@ -70,7 +70,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * The [`Function.apply`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply) method — Firefox 1
 * The [`Function.call`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call) method — Firefox 1
 * The [`EventListener.handleEvent`](https://developer.mozilla.org/en-US/docs/Web/API/EventListener) method — Firefox 1 — This is relatively obscure but convenient "catch-all" event handler.
-* The [`Date.toLocaleFormat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleFormat) method — Firefox 1, Firefox-specific — Used to simply format dates.
+* The [`Date.toLocaleFormat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleFormat) method — Firefox 1, non-standard — Used to simply format dates.
 * [Destructuring assignment](https://developer.mozilla.org/en-US/docs/Web/JavaScript/New_in_JavaScript/1.7#Destructuring_assignment_%28Merge_into_own_page.2Fsection%29) — Firefox 2 — Used in an array sort function and a column reordering function.
 * [Array comprehensions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/New_in_JavaScript/1.7#Array_comprehensions_%28Merge_into_Array_comprehensions%29) — Firefox 2 — Replaces [`Array.map`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) and [`Array.filter`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter).
 * [`Iterator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Iterator) — Firefox 2 — While it's not included in the latest ECMAScript 6 spec, this constructor is really useful to make any objects iterable.
@@ -114,10 +114,10 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 ### Implemented
 
 * The [`border-radius`](https://developer.mozilla.org/en-US/docs/Web/CSS/border-radius) property — Firefox 1
-* The [`-moz-user-select`](https://developer.mozilla.org/en-US/docs/Web/CSS/user-select) property — Firefox 1
-* The [`:-moz-window-inactive`](https://developer.mozilla.org/en-US/docs/Web/CSS/:-moz-window-inactive) pseudo-class — Firefox 1 — Behaves like native desktop apps.
-* The [`::-moz-selection`](https://developer.mozilla.org/en-US/docs/Web/CSS/::selection) pseudo-element — Firefox 1
-* The [`-moz-image-rect`](https://developer.mozilla.org/en-US/docs/Web/CSS/-moz-image-rect) functional notation — Firefox 1, Firefox-specific — Clips images easily.
+* The [`-moz-user-select`](https://developer.mozilla.org/en-US/docs/Web/CSS/user-select) property — Firefox 1, non-standard
+* The [`:-moz-window-inactive`](https://developer.mozilla.org/en-US/docs/Web/CSS/:-moz-window-inactive) pseudo-class — Firefox 1, non-standard — Behaves like native desktop apps.
+* The [`::-moz-selection`](https://developer.mozilla.org/en-US/docs/Web/CSS/::selection) pseudo-element — Firefox 1, non-standard
+* The [`-moz-image-rect`](https://developer.mozilla.org/en-US/docs/Web/CSS/-moz-image-rect) functional notation — Firefox 1, non-standard — Clips images easily.
 * [Multi-column layouts](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Using_multi-column_layouts) — Firefox 1.5 — Used in the Settings page.
 * The [`rgba`](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#rgba%28%29) functional notation — Firefox 3
 * [Web fonts](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face) — Firefox 3.5 — Currently used only on Firefox OS.
@@ -126,9 +126,9 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * The [`box-shadow`](https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow) property — Firefox 3.5
 * The [`pointer-events`](https://developer.mozilla.org/en-US/docs/Web/CSS/pointer-events) property — Firefox 3.6
 * The [`background-size`](https://developer.mozilla.org/en-US/docs/Web/CSS/background-size) property — Firefox 3.6
-* The [`-moz-touch-enabled`](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Media_queries#-moz-touch-enabled) media feature — Firefox 3.6, Firefox-specific — Detects touch-enabled devices.
+* The [`-moz-touch-enabled`](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Media_queries#-moz-touch-enabled) media feature — Firefox 3.6, non-standard — Detects touch-enabled devices.
 * The [`background-clip`](https://developer.mozilla.org/en-US/docs/Web/CSS/background-clip) property — Firefox 4
-* The [`:-moz-focusring`](https://developer.mozilla.org/en-US/docs/Web/CSS/:-moz-focusring) pseudo-class — Firefox 4
+* The [`:-moz-focusring`](https://developer.mozilla.org/en-US/docs/Web/CSS/:-moz-focusring) pseudo-class — Firefox 4, non-standard
 * The [`:-moz-any`](https://developer.mozilla.org/en-US/docs/Web/CSS/:any) pseudo-class — Firefox 4
 * The [`calc`](https://developer.mozilla.org/en-US/docs/Web/CSS/calc) functional notation — Firefox 4 — Remember, the never standardized [JSSS](http://www.w3.org/Submission/1996/1/WD-jsss-960822) spec had this feature (as well as variables and basic media queries) in 1996! A part of the black history of the Web.
 * The [`-moz-element`](https://developer.mozilla.org/en-US/docs/Web/CSS/element) functional notation — Firefox 4 — Used in conjunction with Canvas to draw reordering table columns. That visual effect cannot be done with DOM manipulations. Really cool.
@@ -157,7 +157,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [IndexedDB](https://developer.mozilla.org/en-US/docs/IndexedDB) — Firefox 4 — BzDeck uses `IDBObjectStore.mozGetAll` for a great performance. That undocumented method is being standardized.
 * [`MediaQueryList`](https://developer.mozilla.org/en-US/docs/Web/API/MediaQueryList) and the [`window.matchMedia`](https://developer.mozilla.org/en-US/docs/Web/API/window.matchMedia) method — CSSOM, Firefox 6 — Changes the layout responsively.
 * [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Using_full_screen_mode) — Firefox 9
-* [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, Firefox-specific — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
+* [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, non-standard — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
 * [Microdata API](https://bugzilla.mozilla.org/show_bug.cgi?id=591467) — Firefox 16 — Manipulates Schema.org data.
 * [Notifications](https://developer.mozilla.org/en-US/docs/Web/API/Notification) — Firefox 22 — Both on desktop and mobile.
 * The [`template`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) element — Web Components, Firefox 22
@@ -173,7 +173,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Touch events](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Touch_events) — Firefox 6 on Android — Enables swipe to browse bugs.
 * [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/Guide/User_experience/Using_the_Page_Visibility_API) — Firefox 10
 * [Vibration API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/Vibration) — Firefox 11 — Notifies new bugs.
-* [Social API](https://developer.mozilla.org/en-US/docs/Social_API) — Firefox 17, Firefox-specific — Creates the BzDeck Sidebar.
+* [Social API](https://developer.mozilla.org/en-US/docs/Social_API) — Firefox 17, non-standard — Creates the BzDeck Sidebar.
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
 * The [`ClipboardEvent.clipboardData`](https://developer.mozilla.org/en-US/docs/Web/API/ClipboardEvent.clipboardData) property — Firefox 22
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
