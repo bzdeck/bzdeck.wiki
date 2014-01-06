@@ -148,11 +148,12 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`position:sticky`](https://bugzilla.mozilla.org/show_bug.cgi?id=886646) — Firefox future
 * The [`filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) property — Firefox future
 
-## Other specs
+## Misc.
 
 ### Implemented
 
 * The [`Element.getBoundingClientRect`](https://developer.mozilla.org/en-US/docs/Web/API/Element.getBoundingClientRect) method — CSSOM, Firefox 3 — Retrieves the current position of elements.
+* The [`document.elementFromPoint`](https://developer.mozilla.org/en-US/docs/Web/API/document.elementFromPoint) — CSSOM, Firefox 3 — Detects an element at a specified position.
 * The [`Element.querySelector`](https://developer.mozilla.org/en-US/docs/Web/API/element.querySelector) method — Selectors API, Firefox 3.5
 * The [`Element.querySelectorAll`](https://developer.mozilla.org/en-US/docs/Web/API/element.querySelectorAll) method — Selectors API, Firefox 3.5
 * The [`Element.mozMatchesSelector`](https://developer.mozilla.org/en-US/docs/Web/API/Element.matches) method — Selectors API, Firefox 3.6
