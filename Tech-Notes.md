@@ -9,7 +9,7 @@ This article describes some technical background of [BzDeck](https://github.com/
 * Performance: asynchronous and multi-process architecture
 * Accessibility: complete WAI-ARIA support, comprehensive keyboard shortcuts
 * Localization (l10n) and Internationalization (i18n)
-* Enhanced usability: Ajaxy modern UI, attaching files with drag &amp; drop, push notifications, "mid-air collisions" prevention
+* Enhanced usability: Ajaxy modern UI, attaching files with drag &amp; drop, push notifications, "mid-air collision" prevention
 * Complete wish list can be found on the [app introduction page](https://www.bzdeck.com/about/)
 
 # Under the Hood
@@ -164,7 +164,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Microdata API](https://bugzilla.mozilla.org/show_bug.cgi?id=591467) — Firefox 16 — Manipulates Schema.org data.
 * [Notifications](https://developer.mozilla.org/en-US/docs/Web/API/Notification) — Firefox 22 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
 * The [`template`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) element — Web Components, Firefox 22
-* [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/kyoshino/flaretail.js/blob/master/scripts/flaretail.widget.js) library including tabs, grids, menus, trees and scrollbars. While some widgets have been added to HTML5, WAI-ARIA-based widgets give us maximum flexibility in design and control.
+* [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/kyoshino/flaretail.js/blob/master/scripts/flaretail.widget.js) library including tabs, grids, menus, trees and scrollbars. While some widgets have been added to HTML5, WAI-ARIA-driven widgets give us maximum flexibility in design and control.
 * [Schema.org](http://schema.org/) (Microdata) — Enables structured data markup.
 
 ### Unimplemented
@@ -193,7 +193,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 Though Web applications should be cross-browser in nature, Firefox is the only browser currently supported by BzDeck due to the lack of resources. This decision won't be a problem for the meantime as the target user base of the app is Mozilla developers. We'll work on supporting other modern browsers once we implement the most of the planned features.
 
-We've got a Geeksphone Keon [Firefox OS Developer Preview Phone](https://marketplace.firefox.com/developers/dev_phone) from Mozilla for free to [port the app to Firefox OS](https://hacks.mozilla.org/2013/09/calling-all-app-ports/). Note that BzDeck doesn't follow the [Firefox OS design guidelines](https://developer.mozilla.org/en-US/Apps/Design) as it's a cross-platform app.
+We've got a Geeksphone Keon [Firefox OS Developer Preview Phone](https://marketplace.firefox.com/developers/dev_phone) from Mozilla for free to [port the app to Firefox OS](https://hacks.mozilla.org/2013/09/calling-all-app-ports/). Note that BzDeck is not following the [Firefox OS design guidelines](https://developer.mozilla.org/en-US/Apps/Design) as it's a cross-platform app.
 
 Firefox for Android Tablet is not officially supported at this time because we haven't tested the app on tablet devices yet.
 
@@ -214,7 +214,7 @@ The current minimum requirement is [Firefox OS 1.1](https://developer.mozilla.or
 
 ## Bugzilla API
 
-BzDeck is optimized for the custom [BzAPI](https://wiki.mozilla.org/Bugzilla:REST_API) of the [bugzilla.mozilla.org](https://bugzilla.mozilla.org/) instance. The app will be migrating to the [native REST API](http://www.bugzilla.org/docs/tip/en/html/api/Bugzilla/WebService/Server/REST.html) once the API gets modernized and stabilized. We also have a plan to support the real-time [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem) using WebSockets.
+For now, BzDeck is optimized for the custom [BzAPI](https://wiki.mozilla.org/Bugzilla:REST_API) of the [bugzilla.mozilla.org](https://bugzilla.mozilla.org/) instance. The app will be migrating to the [native REST API](http://www.bugzilla.org/docs/tip/en/html/api/Bugzilla/WebService/Server/REST.html) once the API gets modernized and stabilized. We also have a plan to support the real-time [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem) using WebSockets.
 
 ### Known bugs affecting BzDeck
 
