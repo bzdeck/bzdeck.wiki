@@ -185,7 +185,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 Though Web applications should be cross-browser in nature, Firefox is the only browser currently supported by BzDeck due to the lack of resources. This decision won't be a problem for the meantime as the target user base of the app is Mozilla developers. We'll work on supporting other modern browsers once we implement the most of the planned features.
 
-We've got a Geeksphone Keon [Firefox OS Developer Preview Phone](https://marketplace.firefox.com/developers/dev_phone) from Mozilla for free to [port the app to Firefox OS](https://hacks.mozilla.org/2013/09/calling-all-app-ports/). Note that BzDeck doesn't follow the Firefox OS design guidelines as it's a cross-platform app.
+We've got a Geeksphone Keon [Firefox OS Developer Preview Phone](https://marketplace.firefox.com/developers/dev_phone) from Mozilla for free to [port the app to Firefox OS](https://hacks.mozilla.org/2013/09/calling-all-app-ports/). Note that BzDeck doesn't follow the [Firefox OS design guidelines](https://developer.mozilla.org/en-US/Apps/Design) as it's a cross-platform app.
 
 Firefox for Android Tablet is not officially supported at this time because we haven't tested the app on tablet devices yet.
 
