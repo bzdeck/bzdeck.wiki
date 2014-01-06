@@ -34,9 +34,11 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Unimplemented
 
+* The [`Element.contentEditable`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement.contentEditable) property — Firefox 3
 * [Online and offline events](https://developer.mozilla.org/en-US/docs/Online_and_offline_events) — Firefox 3 — A possible use case: download new bugs and commit locally edited bugs when going online.
 * [App cache](https://developer.mozilla.org/en-US/docs/HTML/Using_the_application_cache) — Firefox 3.5 — This is currently useless on Firefox due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=687758).
 * [Web Workers](https://developer.mozilla.org/en-US/docs/Web/Guide/Performance/Using_web_workers) — Firefox 3.5 — Enables multi-threaded script executions.
+* The `sandbox` attbute on the [`iframe`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe) element — Firefox 20 — For attachment browser.
 * The `transfer` option of [`window.postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/window.postMessage) — Firefox 20 — Enables a true async MVC app architecture with a [publish–subscribe pattern](http://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern).
 
 ## DOM
@@ -144,6 +146,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Flexible boxes](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes) — Firefox 22
 * [Variables](https://bugzilla.mozilla.org/show_bug.cgi?id=773296) — Firefox 29 — Finally.
 * [`position:sticky`](https://bugzilla.mozilla.org/show_bug.cgi?id=886646) — Firefox future
+* The [`filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) property — Firefox future
 
 ## Other specs
 
@@ -159,9 +162,9 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Using_full_screen_mode) — Firefox 9
 * [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, non-standard — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
 * [Microdata API](https://bugzilla.mozilla.org/show_bug.cgi?id=591467) — Firefox 16 — Manipulates Schema.org data.
-* [Notifications](https://developer.mozilla.org/en-US/docs/Web/API/Notification) — Firefox 22 — Both on desktop and mobile.
+* [Notifications](https://developer.mozilla.org/en-US/docs/Web/API/Notification) — Firefox 22 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
 * The [`template`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) element — Web Components, Firefox 22
-* [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/kyoshino/flaretail.js/blob/master/scripts/flaretail.widget.js) library including tabs, grids, menus, trees and scrollbars.
+* [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/kyoshino/flaretail.js/blob/master/scripts/flaretail.widget.js) library including tabs, grids, menus, trees and scrollbars. While some widgets have been added to HTML5, WAI-ARIA-based widgets give us maximum flexibility in design and control.
 * [Schema.org](http://schema.org/) (Microdata) — Enables structured data markup.
 
 ### Unimplemented
@@ -171,12 +174,17 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [File API](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications) — Firefox 4 — For uploading attachments.
 * [WebSockets](https://developer.mozilla.org/en-US/docs/WebSockets) — Firefox 4 — Will be used to support [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem).
 * [Touch events](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Touch_events) — Firefox 6 on Android — Enables swipe to browse bugs.
+* [Navigation Timing API](https://developer.mozilla.org/en-US/docs/Navigation_timing) — Firefox 7
+* The [`Element.insertAdjacentHTML`](https://developer.mozilla.org/en-US/docs/Web/API/Element.insertAdjacentHTML) method — Firefox 8
 * [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/Guide/User_experience/Using_the_Page_Visibility_API) — Firefox 10
-* [Vibration API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/Vibration) — Firefox 11 — Notifies new bugs.
+* [Vibration API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/Vibration) — Firefox 11 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
 * [Social API](https://developer.mozilla.org/en-US/docs/Social_API) — Firefox 17, non-standard — Creates the BzDeck Sidebar.
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
 * The [`ClipboardEvent.clipboardData`](https://developer.mozilla.org/en-US/docs/Web/API/ClipboardEvent.clipboardData) property — Firefox 22
+* [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
+* [Content Security Policy](https://developer.mozilla.org/en-US/docs/Security/CSP) — Firefox 23 (updated)
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
+* [Web Activities](https://developer.mozilla.org/en-US/docs/WebAPI/Web_Activities) — Firefox OS — Lets users open external Bugzilla links with BzDeck.
 * Other [WebAPIs](https://developer.mozilla.org/en-US/docs/WebAPI) if possible
 
 # Dependencies
