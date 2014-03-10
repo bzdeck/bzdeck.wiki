@@ -44,7 +44,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Implemented
 
-* The [`document.createDocumentFragment`](https://developer.mozilla.org/en-US/docs/Web/API/document.createDocumentFragment) method — Firefox 1
 * The [`Element.children`](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode.children) property — Firefox 3.5
 * The [`Element.firstElementChild`](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode.firstElementChild) property — Firefox 3.5
 * The [`Element.nextElementSibling`](https://developer.mozilla.org/en-US/docs/Web/API/ChildNode.nextElementSibling) property — Firefox 3.5
@@ -142,7 +141,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 ### Unimplemented
 
 * [Flexible boxes](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes) — Firefox 22
-* [Variables](https://bugzilla.mozilla.org/show_bug.cgi?id=773296) — Firefox 29 — Finally.
+* [Variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables) — Firefox 29 — Finally.
 * [`position:sticky`](https://bugzilla.mozilla.org/show_bug.cgi?id=886646) — Firefox future
 * The [`filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) property — Firefox future
 
@@ -161,6 +160,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Touch events](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Touch_events) — Firefox 6 on Android — Enables swipe browsing.
 * [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Using_full_screen_mode) — Firefox 9
 * [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, non-standard — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
+* [Web Activities](https://developer.mozilla.org/en-US/docs/WebAPI/Web_Activities) — Firefox OS — Lets users open external Bugzilla links with BzDeck.
 * [Microdata API](https://bugzilla.mozilla.org/show_bug.cgi?id=591467) — Firefox 16 — Manipulates Schema.org data.
 * [Notifications](https://developer.mozilla.org/en-US/docs/Web/API/Notification) — Firefox 22 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
 * The [`template`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) element — Web Components, Firefox 22
@@ -183,7 +183,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
 * [Content Security Policy](https://developer.mozilla.org/en-US/docs/Security/CSP) — Firefox 23 (updated)
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
-* [Web Activities](https://developer.mozilla.org/en-US/docs/WebAPI/Web_Activities) — Firefox OS — Lets users open external Bugzilla links with BzDeck.
 * Other [WebAPIs](https://developer.mozilla.org/en-US/docs/WebAPI) if possible
 
 # Dependencies
