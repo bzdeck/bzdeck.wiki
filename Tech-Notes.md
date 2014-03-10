@@ -39,13 +39,11 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [App cache](https://developer.mozilla.org/en-US/docs/HTML/Using_the_application_cache) — Firefox 3.5 — This is currently useless on Firefox due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=687758).
 * [Web Workers](https://developer.mozilla.org/en-US/docs/Web/Guide/Performance/Using_web_workers) — Firefox 3.5 — Enables multi-threaded script executions.
 * The `sandbox` attbute on the [`iframe`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe) element — Firefox 20 — For attachment browser.
-* The `transfer` option of [`window.postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/window.postMessage) — Firefox 20 — Enables a true async MVC app architecture with a [publish–subscribe pattern](http://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern).
 
 ## DOM
 
 ### Implemented
 
-* The [`Event.explicitOriginalTarget`](https://developer.mozilla.org/en-US/docs/Web/API/event.explicitOriginalTarget) property — Firefox 1, non-standard
 * The [`document.createDocumentFragment`](https://developer.mozilla.org/en-US/docs/Web/API/document.createDocumentFragment) method — Firefox 1
 * The [`Element.children`](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode.children) property — Firefox 3.5
 * The [`Element.firstElementChild`](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode.firstElementChild) property — Firefox 3.5
@@ -59,11 +57,11 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * The [`Element.scrollTopMax`](https://bugzilla.mozilla.org/show_bug.cgi?id=766937) property — Firefox 16
 * The [`wheel`](https://developer.mozilla.org/en-US/docs/Web/Reference/Events/wheel) event — Firefox 17
 * The [`Element.remove`](https://developer.mozilla.org/en-US/docs/Web/API/ChildNode.remove) method — Firefox 23
+* The [`DocumentFragment`](https://developer.mozilla.org/en-US/docs/Web/API/DocumentFragment) constructor — Firefox 24
 
 ### Unimplemented
 
 * The [`MouseEvent.buttons`](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent.buttons) property — Firefox 15
-* The [`DocumentFragment`](https://developer.mozilla.org/en-US/docs/Web/API/DocumentFragment) constructor — Firefox 24
 
 ## JavaScript and ECMAScript
 
@@ -93,21 +91,21 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Spread operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator) of array — Firefox 16
 * [`Proxy`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy) — Firefox 18 — This is really useful to observe properties in objects and arrays.
 * The [`String.contains`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/contains) method — Firefox 19
+* [Arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/arrow_functions) — Firefox 22 — This is really useful, not only making functions simpler but also avoiding the hell of the `this` keyword without having to rely on `Function.bind`.
 
 ### Unimplemented
 
 * The [`Number.isInteger`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isInteger) method — Firefox 16
 * `Map` and `Set` iteration — Firefox 17
 * `Map.keys`, `Map.values`, `Map.entries` — Firefox 20
-* [Arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/arrow_functions) — Firefox 22 — This is really useful, not only making functions simpler but also avoiding the hell of the `this` keyword without having to rely on `Function.bind`.
 * The [`Object.is`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/is) method — Firefox 22
 * The [`Array.of`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/of) method — Firefox 25
 * The [`Array.find`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find) method — Firefox 25
 * The [`Number.parseInt`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/parseInt) method — Firefox 25
 * [Spread operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator) of function calls — Firefox 27 — Replaces `Function.apply`.
-* [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) — Firefox 27
 * The [`Array.entries`](https://bugzilla.mozilla.org/show_bug.cgi?id=894658) method — Firefox 28
-* [Internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837963) — Firefox future — Still waiting for the [time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961).
+* [Internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837963) — Firefox 29 — Still waiting for the [time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961).
+* [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) — Firefox 29
 * [Modules](https://bugzilla.mozilla.org/show_bug.cgi?id=568953) — Firefox future
 * [Parallel JS](https://bugzilla.mozilla.org/show_bug.cgi?id=801869) — Firefox future — Enables multi-threaded script executions.
 
@@ -160,6 +158,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * The [`X-Frame-Options`](https://developer.mozilla.org/en-US/docs/HTTP/X-Frame-Options) HTTP response header — Firefox 3.6.9
 * [IndexedDB](https://developer.mozilla.org/en-US/docs/IndexedDB) — Firefox 4 — BzDeck uses `IDBObjectStore.mozGetAll` for a great performance. That undocumented method is being standardized.
 * [`MediaQueryList`](https://developer.mozilla.org/en-US/docs/Web/API/MediaQueryList) and the [`window.matchMedia`](https://developer.mozilla.org/en-US/docs/Web/API/window.matchMedia) method — CSSOM, Firefox 6 — Changes the layout responsively.
+* [Touch events](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Touch_events) — Firefox 6 on Android — Enables swipe browsing.
 * [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Using_full_screen_mode) — Firefox 9
 * [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, non-standard — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
 * [Microdata API](https://bugzilla.mozilla.org/show_bug.cgi?id=591467) — Firefox 16 — Manipulates Schema.org data.
@@ -174,7 +173,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Drag and drop](https://developer.mozilla.org/en-US/docs/DragDrop/Drag_and_Drop) — Firefox 3.5 — For uploading attachments.
 * [File API](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications) — Firefox 4 — For uploading attachments.
 * [WebSockets](https://developer.mozilla.org/en-US/docs/WebSockets) — Firefox 4 — Will be used to support [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem).
-* [Touch events](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Touch_events) — Firefox 6 on Android — Enables swipe to browse bugs.
 * [Navigation Timing API](https://developer.mozilla.org/en-US/docs/Navigation_timing) — Firefox 7
 * The [`Element.insertAdjacentHTML`](https://developer.mozilla.org/en-US/docs/Web/API/Element.insertAdjacentHTML) method — Firefox 8
 * [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/Guide/User_experience/Using_the_Page_Visibility_API) — Firefox 10
@@ -202,6 +200,7 @@ Firefox for Android Tablet is not officially supported at this time because we h
 
 * [Bug 687758 - Any cross-origin requests fail if instantiated from offline cache even while online](https://bugzilla.mozilla.org/show_bug.cgi?id=687758) — Unresolved
 * [Bug 706209 - have a way to style the selection in inactive windows (apply ::-moz-selection or add similar but different way)](https://bugzilla.mozilla.org/show_bug.cgi?id=706209) — Unresolved
+* [Bug 779324 - Fullscreen requests from touch events are denied](https://bugzilla.mozilla.org/show_bug.cgi?id=779324) - Unresolved, breaks fullscreen support
 * [Bug 827346 - indexedDB is deactivated in WebAppRT](https://bugzilla.mozilla.org/show_bug.cgi?id=827346) — Fixed in Firefox 25
 * [Bug 874580 - IonMonkey: Optimize for .. of](https://bugzilla.mozilla.org/show_bug.cgi?id=874580) — Unresolved
 * [Bug 894874 - document.selectedStyleSheetSet erroneously reports empty string](https://bugzilla.mozilla.org/show_bug.cgi?id=894874) — Fixed in Firefox 25, a workaround available
@@ -212,7 +211,7 @@ Firefox for Android Tablet is not officially supported at this time because we h
 
 Since the minimum requirement of BzDeck is the generally available Firefox OS (B2G) release on our Keon dev phone, the development of BzDeck depends largely on that older Firefox version instead of the latest Firefox version for desktop. And we don't use any third-party polyfills. Therefore, not all the latest technologies are implemented in BzDeck. For example, we had to [drop arrow functions](https://github.com/kyoshino/bzdeck/commit/8fc6d34) to support Firefox OS 1.0 and 1.1.
 
-The current minimum requirement is [Firefox OS 1.1](https://developer.mozilla.org/en-US/Firefox_OS/Releases/1.1) based on Firefox 18.
+The current minimum requirement is [Firefox OS 1.2](https://developer.mozilla.org/en-US/Firefox_OS/Releases/1.2) based on Firefox 26.
 
 ## Bugzilla API
 
