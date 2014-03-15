@@ -105,6 +105,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * The [`Array.entries`](https://bugzilla.mozilla.org/show_bug.cgi?id=894658) method — Firefox 28
 * [Internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837963) — Firefox 29 — Still waiting for the [time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961).
 * [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) — Firefox 29
+* ES6 [Array comprehensions](https://bugzilla.mozilla.org/show_bug.cgi?id=979865) — This replaces the [old syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Predefined_Core_Objects#Array_comprehensions).
 * [Modules](https://bugzilla.mozilla.org/show_bug.cgi?id=568953) — Firefox future
 * [Parallel JS](https://bugzilla.mozilla.org/show_bug.cgi?id=801869) — Firefox future — Enables multi-threaded script executions.
 
