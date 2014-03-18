@@ -90,8 +90,9 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Rest parameters](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions_and_function_scope/rest_parameters) — Firefox 15
 * [`Number.isNaN`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isNaN) method — Firefox 15
 * [Spread operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator) of array — Firefox 16
+* [`String.startsWith`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/startsWith) method — Firefox 17
+* [`String.contains`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/contains) method — Firefox 18
 * [`Proxy`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy) — Firefox 18 — This is really useful to observe properties in objects and arrays.
-* [`String.contains`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/contains) method — Firefox 19
 * [Arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/arrow_functions) — Firefox 22 — This is really useful, not only making functions simpler but also avoiding the hell of the `this` keyword without having to rely on `Function.bind`.
 * [`Number.parseFloat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/parseFloat) method — Firefox 25
 * [`Number.parseInt`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/parseInt) method — Firefox 25
@@ -102,6 +103,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * `Map` and `Set` iteration — Firefox 17
 * `Map.keys`, `Map.values`, `Map.entries` — Firefox 20
 * [`Object.is`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/is) method — Firefox 22
+* [`String.repeat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/repeat) method — Firefox 24
 * [`Array.of`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/of) method — Firefox 25
 * [`Array.find`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find) method — Firefox 25
 * [`Array.entries`](https://bugzilla.mozilla.org/show_bug.cgi?id=894658) method — Firefox 28
