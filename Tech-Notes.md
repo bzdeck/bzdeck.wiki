@@ -3,7 +3,7 @@ This article describes some technical background of [BzDeck](https://github.com/
 # Challenges
 
 * Making the most of modern Web standards: CSS3, DOM4, HTML5 and ECMAScript 6 Harmony
-* Using no existing wrapper libraries like jQuery
+* Using no third-party libraries and polyfills
 * Mobile support: touch friendly UI and swipe browsing for Android and [Firefox OS](https://developer.mozilla.org/en-US/Firefox_OS)
 * Offline support: App Cache, IndexedDB, etc.
 * Performance: asynchronous and multi-process architecture
@@ -25,7 +25,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * `placeholder` attribute and constraint validation on [forms](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Forms_in_HTML) — Firefox 4
 * [Sections and outlines](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Sections_and_Outlines_of_an_HTML5_document) — Firefox 4
 * [History API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Manipulating_the_browser_history) — Firefox 4 — Together, we make the history.
-* [`navigator.onLine`](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorOnLine.onLine) property — Firefox 4
+* [`navigator.onLine`](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorOnLine.onLine) property — Firefox 4 — Actualy it's not working due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=654579).
 * [`window.postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/window.postMessage) method — Firefox 6 — Used as a [zero timeout](http://dbaron.org/log/20100309-faster-timeouts) to enable multi-threaded script executions.
 * [`location.origin`](https://developer.mozilla.org/en-US/docs/Web/API/window.location) property — Firefox 21
 * [`main`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main) element — Firefox 21
@@ -35,21 +35,27 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 ### Unimplemented
 
 * [`Element.contentEditable`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement.contentEditable) property — Firefox 3
-* [Online and offline events](https://developer.mozilla.org/en-US/docs/Online_and_offline_events) — Firefox 3 — A possible use case: download new bugs and commit locally edited bugs when going online.
+* [Online and offline events](https://developer.mozilla.org/en-US/docs/Online_and_offline_events) — Firefox 3 — A possible use case: download new bugs and commit locally edited bugs when going online. This is currently useless on Firefox due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=654579).
 * [App cache](https://developer.mozilla.org/en-US/docs/HTML/Using_the_application_cache) — Firefox 3.5 — This is currently useless on Firefox due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=687758).
 * [Web Workers](https://developer.mozilla.org/en-US/docs/Web/Guide/Performance/Using_web_workers) — Firefox 3.5 — Enables multi-threaded script executions.
 * `sandbox` attbute on the [`iframe`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe) element — Firefox 20 — For attachment browser.
 
-## DOM
+## DOM, CSSOM and Selectors API
 
 ### Implemented
 
+* [`Element.getBoundingClientRect`](https://developer.mozilla.org/en-US/docs/Web/API/Element.getBoundingClientRect) method — CSSOM, Firefox 3 — Retrieves the current position of elements.
+* [`document.elementFromPoint`](https://developer.mozilla.org/en-US/docs/Web/API/document.elementFromPoint) — CSSOM, Firefox 3 — Detects an element at a specified position.
 * [`Element.children`](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode.children) property — Firefox 3.5
 * [`Element.firstElementChild`](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode.firstElementChild) property — Firefox 3.5
 * [`Element.nextElementSibling`](https://developer.mozilla.org/en-US/docs/Web/API/ChildNode.nextElementSibling) property — Firefox 3.5
 * [`Element.previousElementSibling`](https://developer.mozilla.org/en-US/docs/Web/API/ChildNode.previousElementSibling) property — Firefox 3.5
+* [`Element.querySelector`](https://developer.mozilla.org/en-US/docs/Web/API/element.querySelector) method — Selectors API, Firefox 3.5
+* [`Element.querySelectorAll`](https://developer.mozilla.org/en-US/docs/Web/API/element.querySelectorAll) method — Selectors API, Firefox 3.5
+* [`Element.mozMatchesSelector`](https://developer.mozilla.org/en-US/docs/Web/API/Element.matches) method — Selectors API, Firefox 3.6
 * [`Element.classList`](https://developer.mozilla.org/en-US/docs/Web/API/element.classList) property — Firefox 3.6
 * [`Element.dataset`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement.dataset) property — Firefox 6
+* [`MediaQueryList`](https://developer.mozilla.org/en-US/docs/Web/API/MediaQueryList) and the [`window.matchMedia`](https://developer.mozilla.org/en-US/docs/Web/API/window.matchMedia) method — CSSOM, Firefox 6 — Changes the layout responsively.
 * [`Element.parentElement`](https://developer.mozilla.org/en-US/docs/Web/API/Node.parentElement) property — Firefox 9
 * [`CustomEvent`](https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent) — Firefox 11
 * [`MutationObserver`](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver) — Firefox 14 — Used to observe item selections on list controls and adjust the height of custom scrollbars.
@@ -66,7 +72,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Implemented
 
-* [`Function.apply`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply) method — Firefox 1
 * [`Function.call`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call) method — Firefox 1
 * [`EventListener.handleEvent`](https://developer.mozilla.org/en-US/docs/Web/API/EventListener) method — Firefox 1 — This is relatively obscure but convenient "catch-all" event handler.
 * [`Date.toLocaleFormat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleFormat) method — Firefox 1, non-standard — Used to simply format dates.
@@ -155,14 +160,8 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Implemented
 
-* [`Element.getBoundingClientRect`](https://developer.mozilla.org/en-US/docs/Web/API/Element.getBoundingClientRect) method — CSSOM, Firefox 3 — Retrieves the current position of elements.
-* [`document.elementFromPoint`](https://developer.mozilla.org/en-US/docs/Web/API/document.elementFromPoint) — CSSOM, Firefox 3 — Detects an element at a specified position.
-* [`Element.querySelector`](https://developer.mozilla.org/en-US/docs/Web/API/element.querySelector) method — Selectors API, Firefox 3.5
-* [`Element.querySelectorAll`](https://developer.mozilla.org/en-US/docs/Web/API/element.querySelectorAll) method — Selectors API, Firefox 3.5
-* [`Element.mozMatchesSelector`](https://developer.mozilla.org/en-US/docs/Web/API/Element.matches) method — Selectors API, Firefox 3.6
 * [`X-Frame-Options`](https://developer.mozilla.org/en-US/docs/HTTP/X-Frame-Options) HTTP response header — Firefox 3.6.9
 * [IndexedDB](https://developer.mozilla.org/en-US/docs/IndexedDB) — Firefox 4 — BzDeck uses `IDBObjectStore.mozGetAll` for a great performance. That undocumented method is being standardized.
-* [`MediaQueryList`](https://developer.mozilla.org/en-US/docs/Web/API/MediaQueryList) and the [`window.matchMedia`](https://developer.mozilla.org/en-US/docs/Web/API/window.matchMedia) method — CSSOM, Firefox 6 — Changes the layout responsively.
 * [Touch events](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Touch_events) — Firefox 6 on Android — Enables swipe browsing.
 * [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Using_full_screen_mode) — Firefox 9
 * [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, non-standard — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
@@ -203,6 +202,7 @@ Firefox for Android Tablet is not officially supported at this time because we h
 
 ### Known bugs affecting BzDeck
 
+* [Bug 654579 - navigator.onLine status for Offline Applications](https://bugzilla.mozilla.org/show_bug.cgi?id=654579) — Unresolved
 * [Bug 687758 - Any cross-origin requests fail if instantiated from offline cache even while online](https://bugzilla.mozilla.org/show_bug.cgi?id=687758) — Unresolved
 * [Bug 706209 - have a way to style the selection in inactive windows (apply ::-moz-selection or add similar but different way)](https://bugzilla.mozilla.org/show_bug.cgi?id=706209) — Unresolved
 * [Bug 779324 - Fullscreen requests from touch events are denied](https://bugzilla.mozilla.org/show_bug.cgi?id=779324) - Unresolved, breaks fullscreen support
@@ -231,6 +231,7 @@ For now, BzDeck is optimized for the custom [BzAPI](https://wiki.mozilla.org/Bug
 
 ### Enhancement requests
 
+* [Bug 540818 - Improve include_fields and exclude_fields to accept _default, _all and _custom keywords](https://bugzilla.mozilla.org/show_bug.cgi?id=540818)
 * [Bug 866927 - Enhance Bugzilla WebServices to allow data access using REST](https://bugzilla.mozilla.org/show_bug.cgi?id=866927)
 * [Bug 880669 - Extend current BzAPI BMO extension to contain compatibility changes on top of native rest](https://bugzilla.mozilla.org/show_bug.cgi?id=880669)
 * [Bug 923849 - Prototype Bugzilla Change Notification System](https://bugzilla.mozilla.org/show_bug.cgi?id=923849)
