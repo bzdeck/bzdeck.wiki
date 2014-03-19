@@ -66,6 +66,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Unimplemented
 
+* [`Element.insertAdjacentHTML`](https://developer.mozilla.org/en-US/docs/Web/API/Element.insertAdjacentHTML) method — Firefox 8
 * [`MouseEvent.buttons`](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent.buttons) property — Firefox 15 — Always `1` on Mac?
 
 ## JavaScript and ECMAScript
@@ -179,7 +180,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [File API](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications) — Firefox 4 — For uploading attachments.
 * [WebSockets](https://developer.mozilla.org/en-US/docs/WebSockets) — Firefox 4 — Will be used to support [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem).
 * [Navigation Timing API](https://developer.mozilla.org/en-US/docs/Navigation_timing) — Firefox 7
-* [`Element.insertAdjacentHTML`](https://developer.mozilla.org/en-US/docs/Web/API/Element.insertAdjacentHTML) method — Firefox 8
 * [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/Guide/User_experience/Using_the_Page_Visibility_API) — Firefox 10
 * [Vibration API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/Vibration) — Firefox 11 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
 * [Social API](https://developer.mozilla.org/en-US/docs/Social_API) — Firefox 17, non-standard — Creates the BzDeck Sidebar.
