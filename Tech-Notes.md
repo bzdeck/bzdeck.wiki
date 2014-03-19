@@ -205,7 +205,7 @@ Firefox for Android Tablet is not officially supported at this time because we h
 * [Bug 654579 - navigator.onLine status for Offline Applications](https://bugzilla.mozilla.org/show_bug.cgi?id=654579) — Unresolved
 * [Bug 687758 - Any cross-origin requests fail if instantiated from offline cache even while online](https://bugzilla.mozilla.org/show_bug.cgi?id=687758) — Unresolved
 * [Bug 706209 - have a way to style the selection in inactive windows (apply ::-moz-selection or add similar but different way)](https://bugzilla.mozilla.org/show_bug.cgi?id=706209) — Unresolved
-* [Bug 739396 - The CSS rule "-moz-user-select: none" no longer disables text selection when using "Ctrl+a".](https://bugzilla.mozilla.org/show_bug.cgi?id=739396)
+* [Bug 739396 - The CSS rule "-moz-user-select: none" no longer disables text selection when using "Ctrl+a".](https://bugzilla.mozilla.org/show_bug.cgi?id=739396) — Unresolved
 * [Bug 779324 - Fullscreen requests from touch events are denied](https://bugzilla.mozilla.org/show_bug.cgi?id=779324) - Unresolved, breaks fullscreen support
 * [Bug 827346 - indexedDB is deactivated in WebAppRT](https://bugzilla.mozilla.org/show_bug.cgi?id=827346) — Fixed in Firefox 25
 * [Bug 874580 - IonMonkey: Optimize for .. of](https://bugzilla.mozilla.org/show_bug.cgi?id=874580) — Unresolved
