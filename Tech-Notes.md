@@ -3,8 +3,8 @@ This article describes some technical background of [BzDeck](https://github.com/
 # Challenges
 
 * Making the most of modern Web standards: CSS3, DOM4, HTML5 and ECMAScript 6 Harmony
-* Using no third-party libraries and polyfills
-* Mobile support: touch friendly UI and swipe browsing for Android and [Firefox OS](https://developer.mozilla.org/en-US/Firefox_OS)
+* No third-party libraries and polyfills
+* Mobile support: touch friendly UI and swipe browsing for Android phones and tablets as well as [Firefox OS](https://developer.mozilla.org/en-US/Firefox_OS) phones
 * Offline support: App Cache, IndexedDB, etc.
 * Performance: asynchronous and multi-process architecture
 * Accessibility: complete WAI-ARIA support, comprehensive keyboard shortcuts
@@ -68,6 +68,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 * [`Element.insertAdjacentHTML`](https://developer.mozilla.org/en-US/docs/Web/API/Element.insertAdjacentHTML) method — Firefox 8
 * [`MouseEvent.buttons`](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent.buttons) property — Firefox 15 — Always `1` on Mac?
+* [`Element.getBoxQuads`](https://hacks.mozilla.org/2014/03/introducing-the-getboxquads-api/) method — Firefox 31
 
 ## JavaScript and ECMAScript
 
@@ -201,8 +202,6 @@ Though Web applications should be cross-browser in nature, Firefox is the only b
 
 We've got a Geeksphone Keon [Firefox OS Developer Preview Phone](https://marketplace.firefox.com/developers/dev_phone) from Mozilla for free to [port the app to Firefox OS](https://hacks.mozilla.org/2013/09/calling-all-app-ports/). Note that BzDeck is not following the [Firefox OS design guidelines](https://developer.mozilla.org/en-US/Apps/Design) as it's a cross-platform app.
 
-Firefox for Android Tablet is not officially supported at this time because we haven't tested the app on tablet devices yet.
-
 ### Known bugs affecting BzDeck
 
 Those are our blocker bugs.
@@ -224,7 +223,7 @@ Those are our blocker bugs.
 
 Since the minimum requirement of BzDeck is the generally available Firefox OS (B2G) release on our Keon dev phone, the development of BzDeck depends largely on that older Firefox version instead of the latest Firefox version for desktop. And we don't use any third-party polyfills. Therefore, not all the latest technologies are implemented in BzDeck. For example, we had to [drop arrow functions](https://github.com/kyoshino/bzdeck/commit/8fc6d34) to support Firefox OS 1.0 and 1.1.
 
-The current minimum requirement is [Firefox OS 1.2](https://developer.mozilla.org/en-US/Firefox_OS/Releases/1.2) based on Firefox 26.
+The current minimum requirement is [Firefox OS 1.3](https://developer.mozilla.org/en-US/Firefox_OS/Releases/1.3) based on Firefox 28.
 
 ## Bugzilla API
 
