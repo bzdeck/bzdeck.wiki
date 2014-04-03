@@ -99,9 +99,13 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 ```js
 [
   {
-    'ui.home.layout': 'vertical',
-    'ui.theme.selected': 'Light',
-    ...
+    'name': 'ui.home.layout',  // Inline key
+    'value': 'vertical',
   },
+  {
+    'name': 'ui.theme.selected',  // Inline key
+    'value': 'Light',
+  },
+  ...
 ]
 ```
