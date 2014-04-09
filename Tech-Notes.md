@@ -155,7 +155,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 * [Flexible boxes](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes) — Firefox 22
 * [Variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables) — Firefox 31 — Finally.
-* [`position:sticky`](https://bugzilla.mozilla.org/show_bug.cgi?id=886646) — Firefox future
+* [`position:sticky`](https://bugzilla.mozilla.org/show_bug.cgi?id=886646) — Firefox OS 1.3, not yet enabled on Firefox for desktop
 * [`filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) property — Firefox future
 
 ## Misc.
