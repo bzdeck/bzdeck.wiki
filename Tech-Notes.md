@@ -243,5 +243,4 @@ For now, BzDeck is optimized for the custom [BzAPI](https://wiki.mozilla.org/Bug
 * [Bug 880669 - Extend current BzAPI BMO extension to contain compatibility changes on top of native rest](https://bugzilla.mozilla.org/show_bug.cgi?id=880669)
 * [Bug 923849 - Prototype Bugzilla Change Notification System](https://bugzilla.mozilla.org/show_bug.cgi?id=923849)
 * [Bug 930192 - add auth token/api key support to bugzilla](https://bugzilla.mozilla.org/show_bug.cgi?id=930192)
-* [Bug 969630 - Return comment tags when requesting comments via ?include_fields=comments](https://bugzilla.mozilla.org/show_bug.cgi?id=969630)
-* [Bug 987950 - Allow support for multiple IDs, since/until, and comments/attachments to REST bug-history API](https://bugzilla.mozilla.org/show_bug.cgi?id=987950)
+* [Bug 994896 - Add the ability to get comments and attachments using Bug.get](https://bugzilla.mozilla.org/show_bug.cgi?id=994896)
