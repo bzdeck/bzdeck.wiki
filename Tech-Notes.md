@@ -150,12 +150,12 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`text-overflow`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-overflow) property — Firefox 7
 * [`page-break-inside`](https://developer.mozilla.org/en-US/docs/Web/CSS/page-break-inside) property — Firefox 19 — Used in the Settings page combined with a multi-column layout.
 * [`::-moz-placeholder`](https://developer.mozilla.org/en-US/docs/Web/CSS/::-moz-placeholder) pseudo-element — Firefox 19
+* [`position:sticky`](https://bugzilla.mozilla.org/show_bug.cgi?id=886646) — Firefox OS 1.3, not yet enabled on Firefox for desktop
 
 ### Unimplemented
 
 * [Flexible boxes](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes) — Firefox 22
 * [Variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables) — Firefox 31 — Finally.
-* [`position:sticky`](https://bugzilla.mozilla.org/show_bug.cgi?id=886646) — Firefox OS 1.3, not yet enabled on Firefox for desktop
 * [`filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) property — Firefox future
 
 ## Misc.
