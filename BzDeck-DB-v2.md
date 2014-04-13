@@ -71,6 +71,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
   {
     'id': 952880, // Inline key
     'starred_comments': [7509603, ...],
+    'collapsed_comments': [8224474, ...],
     'last_viewed_time': 1396191070393,  // Used to mark unread comments
   },
 ]
@@ -83,7 +84,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 ```js
 [
   {
-    'id': '232883',  // Inline key
+    'id': 232883,  // Inline key
     'name': 'kohei.yoshino@gmail.com',  // Unique but the email address can be altered
     'real_name': 'Kohei Yoshino [:kohei]',  // Needs refresh (when?)
     'icon': 'data:image/png;base64,iVBORw0KGgoAAAANSU ...',  // Provided by Gravatar, cached as a base64 string (or blob) for offline use, needs refresh (when?)
