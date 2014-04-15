@@ -111,9 +111,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * `Map.keys`, `Map.values`, `Map.entries` — Firefox 20
 * [`Object.is`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/is) method — Firefox 22
 * [`String.repeat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/repeat) method — Firefox 24
-* [`Array.of`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/of) method — Firefox 25
-* [`Array.find`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find) method — Firefox 25
-* [`Array.entries`](https://bugzilla.mozilla.org/show_bug.cgi?id=894658) method — Firefox 28
 * [Internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837963) — Firefox 29 — Still waiting for the [time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961).
 * [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) — Firefox 29
 * ES6 [Array comprehensions](https://bugzilla.mozilla.org/show_bug.cgi?id=979865) — Firefox 30 — This replaces the [old syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Predefined_Core_Objects#Array_comprehensions).
@@ -129,6 +126,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`:-moz-window-inactive`](https://developer.mozilla.org/en-US/docs/Web/CSS/:-moz-window-inactive) pseudo-class — Firefox 1, non-standard — Behaves like native desktop apps.
 * [`::-moz-selection`](https://developer.mozilla.org/en-US/docs/Web/CSS/::selection) pseudo-element — Firefox 1, non-standard
 * [`-moz-image-rect`](https://developer.mozilla.org/en-US/docs/Web/CSS/-moz-image-rect) functional notation — Firefox 1, non-standard — Clips images easily.
+* [`:-only-child`](https://developer.mozilla.org/en-US/docs/Web/CSS/:only-child) pseudo-class — Firefox 1.5
 * [Multi-column layouts](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Using_multi-column_layouts) — Firefox 1.5 — Used in the Settings page.
 * [`rgba`](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#rgba%28%29) functional notation — Firefox 3
 * [Web fonts](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face) — Firefox 3.5 — Currently used only on Firefox OS.
@@ -214,10 +212,12 @@ Those are our blocker bugs.
 * [Bug 779324 - Fullscreen requests from touch events are denied](https://bugzilla.mozilla.org/show_bug.cgi?id=779324) - Unresolved, breaks fullscreen support
 * [Bug 827346 - indexedDB is deactivated in WebAppRT](https://bugzilla.mozilla.org/show_bug.cgi?id=827346) — Fixed in Firefox 25
 * [Bug 837961 - Add support for IANA time zone names to internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837961) — Unresolved
-* [Bug 874580 - IonMonkey: Optimize for .. of](https://bugzilla.mozilla.org/show_bug.cgi?id=874580) — Unresolved
+* [Bug 874580 - IonMonkey: Optimize for .. of](https://bugzilla.mozilla.org/show_bug.cgi?id=874580) — Unresolved, a performance issue
 * [Bug 894874 - document.selectedStyleSheetSet erroneously reports empty string](https://bugzilla.mozilla.org/show_bug.cgi?id=894874) — Fixed in Firefox 25, a workaround available
 * [Bug 895223 - Can't JSON stringify a proxy to an array](https://bugzilla.mozilla.org/show_bug.cgi?id=895223) — Unresolved, a workaround available
 * [Bug 895974 - document.firstElementChild is not defined](https://bugzilla.mozilla.org/show_bug.cgi?id=895974) — Fixed in Firefox 25, a workaround available
+* [Bug 988993 - Ion-compile scripts containing arrow functions](https://bugzilla.mozilla.org/show_bug.cgi?id=988993) — Fixed in Firefox 31, a [performance issue](http://www.jandemooij.nl/blog/2014/04/11/fast-arrow-functions-in-firefox-31/)
+* [Bug 989204 - Don't use bound functions for arrow functions](https://bugzilla.mozilla.org/show_bug.cgi?id=989204) — Fixed in Firefox 31, a [performance issue](http://www.jandemooij.nl/blog/2014/04/11/fast-arrow-functions-in-firefox-31/)
 
 ### Feature limitations
 
