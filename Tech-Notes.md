@@ -52,7 +52,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`Element.previousElementSibling`](https://developer.mozilla.org/en-US/docs/Web/API/ChildNode.previousElementSibling) property — Firefox 3.5
 * [`Element.querySelector`](https://developer.mozilla.org/en-US/docs/Web/API/element.querySelector) method — Selectors API, Firefox 3.5
 * [`Element.querySelectorAll`](https://developer.mozilla.org/en-US/docs/Web/API/element.querySelectorAll) method — Selectors API, Firefox 3.5
-* [`Element.mozMatchesSelector`](https://developer.mozilla.org/en-US/docs/Web/API/Element.matches) method — Selectors API, Firefox 3.6
+* [`Element.mozMatchesSelector`](https://developer.mozilla.org/en-US/docs/Web/API/Element.matches) method — Selectors API, Firefox 3.6 — To be [standardized](https://bugzilla.mozilla.org/show_bug.cgi?id=886308) as `Element.matches`
 * [`Element.classList`](https://developer.mozilla.org/en-US/docs/Web/API/element.classList) property — Firefox 3.6
 * [`MozScrolledAreaChanged`](https://developer.mozilla.org/en-US/docs/Web/Reference/Events/MozScrolledAreaChanged) event — Firefox 3.6, non-standard — Detect when a DOM element is resized with hidden iframes
 * [`Element.dataset`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement.dataset) property — Firefox 6
