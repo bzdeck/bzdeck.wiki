@@ -219,6 +219,7 @@ Those are our blocker bugs.
 * [Bug 895974 - document.firstElementChild is not defined](https://bugzilla.mozilla.org/show_bug.cgi?id=895974) — Fixed in Firefox 25, a workaround available
 * [Bug 988993 - Ion-compile scripts containing arrow functions](https://bugzilla.mozilla.org/show_bug.cgi?id=988993) — Fixed in Firefox 31, a [performance issue](http://www.jandemooij.nl/blog/2014/04/11/fast-arrow-functions-in-firefox-31/)
 * [Bug 989204 - Don't use bound functions for arrow functions](https://bugzilla.mozilla.org/show_bug.cgi?id=989204) — Fixed in Firefox 31, a [performance issue](http://www.jandemooij.nl/blog/2014/04/11/fast-arrow-functions-in-firefox-31/)
+* [Bug 999021 - CSS position:sticky is buggy on B2G/Keon](https://bugzilla.mozilla.org/show_bug.cgi?id=999021) — Unresolved
 
 ### Feature limitations
 
