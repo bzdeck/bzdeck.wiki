@@ -71,6 +71,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`MouseEvent.buttons`](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent.buttons) property — Firefox 15 — Always `1` on Mac?
 * [`Element.getBoxQuads`](https://hacks.mozilla.org/2014/03/introducing-the-getboxquads-api/) method — Firefox 31
 * [Iterable `document.styleSheets`](https://bugzilla.mozilla.org/show_bug.cgi?id=738196) — Firefox 31
+* [`navigator.languages`](https://bugzilla.mozilla.org/show_bug.cgi?id=889335) — Firefox 32 — for better l10n
 
 ## JavaScript and ECMAScript
 
