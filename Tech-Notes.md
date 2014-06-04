@@ -158,6 +158,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Flexible boxes](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes) — Firefox 22
 * [`box-sizing`](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing) property — Unprefixed with Firefox 29
 * [Variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables) — Firefox 31 — Finally.
+* [`mix-blend-mode`](https://bugzilla.mozilla.org/show_bug.cgi?id=952643) — Firefox 32
 * [`filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) property — Applies a SVG filter
 * [`will-change`](https://bugzilla.mozilla.org/show_bug.cgi?id=961871) property — Firefox future
 
