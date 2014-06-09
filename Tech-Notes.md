@@ -224,13 +224,13 @@ Those are our blocker bugs.
 * [Bug 895974 - document.firstElementChild is not defined](https://bugzilla.mozilla.org/show_bug.cgi?id=895974) — Fixed in Firefox 25, a workaround available
 * [Bug 988993 - Ion-compile scripts containing arrow functions](https://bugzilla.mozilla.org/show_bug.cgi?id=988993) — Fixed in Firefox 31, a [performance issue](http://www.jandemooij.nl/blog/2014/04/11/fast-arrow-functions-in-firefox-31/)
 * [Bug 989204 - Don't use bound functions for arrow functions](https://bugzilla.mozilla.org/show_bug.cgi?id=989204) — Fixed in Firefox 31, a [performance issue](http://www.jandemooij.nl/blog/2014/04/11/fast-arrow-functions-in-firefox-31/)
-* [Bug 999021 - CSS position:sticky is buggy on B2G/Keon](https://bugzilla.mozilla.org/show_bug.cgi?id=999021) — Unresolved
+* [Bug 999021 - CSS position:sticky is buggy on B2G/Keon](https://bugzilla.mozilla.org/show_bug.cgi?id=999021) — Unresolved, a workaround available
 
 ### Feature limitations
 
-Since the minimum requirement of BzDeck is the generally available Firefox OS (B2G) release on our Keon dev phone, the development of BzDeck depends largely on that older Firefox version instead of the latest Firefox version for desktop. And we don't use any third-party polyfills. Therefore, not all the latest technologies are implemented in BzDeck. For example, we had to [drop arrow functions](https://github.com/kyoshino/bzdeck/commit/8fc6d34) to support Firefox OS 1.0 and 1.1.
+Since the minimum requirement of BzDeck is the Firefox OS (B2G) beta release on our Keon dev phone, the development of BzDeck depends largely on that older Firefox version instead of the latest Firefox version for desktop. And we don't use any third-party polyfills. Therefore, not all the latest technologies are implemented in BzDeck. For example, we had to [drop arrow functions](https://github.com/kyoshino/bzdeck/commit/8fc6d34) to support Firefox OS 1.0 and 1.1.
 
-The current minimum requirement is [Firefox OS 1.3](https://developer.mozilla.org/en-US/Firefox_OS/Releases/1.3) based on Firefox 28.
+The current minimum requirement is [Firefox OS 1.4](https://developer.mozilla.org/en-US/Firefox_OS/Releases/1.4) based on Firefox 30.
 
 ## Bugzilla API
 
