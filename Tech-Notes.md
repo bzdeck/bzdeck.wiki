@@ -103,6 +103,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`String.startsWith`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/startsWith) method — Firefox 17
 * [`String.contains`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/contains) method — Firefox 18
 * [`Proxy`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy) — Firefox 18 — This is really useful to observe properties in objects and arrays.
+* [`Map.keys`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Map/keys) — Firefox 20
 * [Arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/arrow_functions) — Firefox 22 — This is really useful, not only making functions simpler but also avoiding the hell of the `this` keyword without having to rely on `Function.bind`.
 * [`Number.parseFloat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/parseFloat) method — Firefox 25
 * [`Number.parseInt`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/parseInt) method — Firefox 25
@@ -112,7 +113,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 ### Unimplemented
 
 * `Map` and `Set` iteration — Firefox 17
-* `Map.keys`, `Map.values`, `Map.entries` — Firefox 20
 * [`Object.is`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/is) method — Firefox 22
 * [`String.repeat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/repeat) method — Firefox 24
 * [Internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837963) — Firefox 29 — Still waiting for the [time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961).
@@ -228,7 +228,7 @@ Those are our blocker bugs.
 
 ### Feature limitations
 
-Since the minimum requirement of BzDeck is the Firefox OS (B2G) beta release on our Keon dev phone, the development of BzDeck depends largely on that older Firefox version instead of the latest Firefox version for desktop. And we don't use any third-party polyfills. Therefore, not all the latest technologies are implemented in BzDeck. For example, we had to [drop arrow functions](https://github.com/kyoshino/bzdeck/commit/8fc6d34) to support Firefox OS 1.0 and 1.1.
+Since the minimum requirement of BzDeck is the Firefox OS (B2G) [beta release](http://downloads.geeksphone.com/) on our Keon dev phone, the development of BzDeck depends largely on that older Firefox version instead of the latest Firefox version for desktop. And we don't use any third-party polyfills. Therefore, not all the latest technologies are implemented in BzDeck. For example, we had to [drop arrow functions](https://github.com/kyoshino/bzdeck/commit/8fc6d34) to support Firefox OS 1.0 and 1.1.
 
 The current minimum requirement is [Firefox OS 1.4](https://developer.mozilla.org/en-US/Firefox_OS/Releases/1.4) based on Firefox 30.
 
