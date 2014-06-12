@@ -191,6 +191,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/Guide/User_experience/Using_the_Page_Visibility_API) — Firefox 10
 * [Vibration API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/Vibration) — Firefox 11 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
 * [`Blob`](https://developer.mozilla.org/en-US/docs/Web/API/Blob) constructor — Firefox 13 — To [convert Gravatar images to base64](http://stackoverflow.com/a/13561775).
+* [FileHandle API](https://developer.mozilla.org/en-US/docs/WebAPI/FileHandle) — Firefox 15
 * [Social API](https://developer.mozilla.org/en-US/docs/Social_API) — Firefox 17, non-standard — Creates the BzDeck Sidebar.
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
 * [Clipboard API](https://developer.mozilla.org/en-US/docs/Web/API/ClipboardEvent.clipboardData) — Firefox 22 — The click-to-copy support is not implemented yet.
