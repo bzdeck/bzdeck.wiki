@@ -44,7 +44,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Implemented
 
-* [`Element.getBoundingClientRect`](https://developer.mozilla.org/en-US/docs/Web/API/Element.getBoundingClientRect) method — CSSOM, Firefox 3 — Retrieves the current position of elements.
 * [`document.elementFromPoint`](https://developer.mozilla.org/en-US/docs/Web/API/document.elementFromPoint) — CSSOM, Firefox 3 — Detects an element at a specified position.
 * [`Element.children`](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode.children) property — Firefox 3.5
 * [`Element.firstElementChild`](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode.firstElementChild) property — Firefox 3.5
@@ -64,7 +63,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`wheel`](https://developer.mozilla.org/en-US/docs/Web/Reference/Events/wheel) event — Firefox 17
 * [`Element.remove`](https://developer.mozilla.org/en-US/docs/Web/API/ChildNode.remove) method — Firefox 23
 * [`DocumentFragment`](https://developer.mozilla.org/en-US/docs/Web/API/DocumentFragment) constructor — Firefox 24
-* [`Element.getBoxQuads`](https://hacks.mozilla.org/2014/03/introducing-the-getboxquads-api/) method — Firefox 31
+* [`Element.getBoxQuads`](https://hacks.mozilla.org/2014/03/introducing-the-getboxquads-api/) method — Firefox 31 — Replaces [`Element.getBoundingClientRect`](https://developer.mozilla.org/en-US/docs/Web/API/Element.getBoundingClientRect)
 * [Iterable `StyleSheetList`](https://bugzilla.mozilla.org/show_bug.cgi?id=738196) — Firefox 31
 * [Iterable `CSSRuleList`](https://bugzilla.mozilla.org/show_bug.cgi?id=995664) — Firefox 32
 
@@ -82,7 +81,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`EventListener.handleEvent`](https://developer.mozilla.org/en-US/docs/Web/API/EventListener) method — Firefox 1 — This is relatively obscure but convenient "catch-all" event handler.
 * [`Date.toLocaleFormat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleFormat) method — Firefox 1, non-standard — Used to simply format dates.
 * [Destructuring assignment](https://developer.mozilla.org/en-US/docs/Web/JavaScript/New_in_JavaScript/1.7#Destructuring_assignment_%28Merge_into_own_page.2Fsection%29) — Firefox 2 — Used in an array sort function and a column reordering function.
-* [Array comprehensions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/New_in_JavaScript/1.7#Array_comprehensions_%28Merge_into_Array_comprehensions%29) — Firefox 2 — Replaces [`Array.map`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) and [`Array.filter`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter).
 * [`Iterator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Iterator) — Firefox 2 — While it's not included in the latest ECMAScript 6 spec, this constructor is really useful to make any objects iterable.
 * [`let`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let) statement — Firefox 2
 * [Expression closures](https://developer.mozilla.org/en-US/docs/Web/JavaScript/New_in_JavaScript/1.8#Expression_closures_%28Merge_into_own_page.2Fsection%29) — Firefox 3
@@ -101,6 +99,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Rest parameters](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions_and_function_scope/rest_parameters) — Firefox 15
 * [`Number.isNaN`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/isNaN) method — Firefox 15
 * [Spread operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator) of array — Firefox 16
+* `Map` and `Set` iteration — Firefox 17
 * [`String.startsWith`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/startsWith) method — Firefox 17
 * [`String.contains`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/contains) method — Firefox 18
 * [`Proxy`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy) — Firefox 18 — This is really useful to observe properties in objects and arrays.
@@ -110,13 +109,10 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`Number.parseInt`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/parseInt) method — Firefox 25
 * [Spread operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator) of function calls — Firefox 27 — Replaces `Function.apply`.
 * [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) — Firefox 29
-* ES6 [Array comprehensions](https://bugzilla.mozilla.org/show_bug.cgi?id=979865) — Firefox 30 — This replaces the [old syntax](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Predefined_Core_Objects#Array_comprehensions).
+* [Array comprehensions](https://bugzilla.mozilla.org/show_bug.cgi?id=979865) — ES6 compliant with Firefox 30 — Replaces [`Array.map`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) and [`Array.filter`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter).
 
 ### Unimplemented
 
-* `Map` and `Set` iteration — Firefox 17
-* [`Object.is`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/is) method — Firefox 22
-* [`String.repeat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/repeat) method — Firefox 24
 * [Internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837963) — Firefox 29 — Still waiting for the [time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961).
 * [Modules](https://bugzilla.mozilla.org/show_bug.cgi?id=568953) — Firefox future
 * [Parallel JS](https://bugzilla.mozilla.org/show_bug.cgi?id=801869) — Firefox future — Enables multi-threaded script executions.
@@ -131,9 +127,8 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`::-moz-selection`](https://developer.mozilla.org/en-US/docs/Web/CSS/::selection) pseudo-element — Firefox 1, non-standard
 * [`-moz-image-rect`](https://developer.mozilla.org/en-US/docs/Web/CSS/-moz-image-rect) functional notation — Firefox 1, non-standard — Clips images easily.
 * [`:-only-child`](https://developer.mozilla.org/en-US/docs/Web/CSS/:only-child) pseudo-class — Firefox 1.5
-* [Multi-column layouts](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Using_multi-column_layouts) — Firefox 1.5 — Used in the Settings page.
 * [`rgba`](https://developer.mozilla.org/en-US/docs/Web/CSS/color_value#rgba%28%29) functional notation — Firefox 3
-* [Web fonts](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face) — Firefox 3.5 — Currently used only on Firefox OS.
+* [Web fonts](https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face) — Firefox 3.5
 * [Media queries](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Media_queries) — Firefox 3.5
 * [Transforms](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Using_CSS_transforms) — Firefox 3.5
 * [`box-shadow`](https://developer.mozilla.org/en-US/docs/Web/CSS/box-shadow) property — Firefox 3.5
@@ -150,7 +145,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Animations](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Using_CSS_animations) — Firefox 4 — Used for loading icons aka throbbers.
 * [`text-decoration-color`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-decoration-color) property — Firefox 6
 * [`text-overflow`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-overflow) property — Firefox 7
-* [`page-break-inside`](https://developer.mozilla.org/en-US/docs/Web/CSS/page-break-inside) property — Firefox 19 — Used in the Settings page combined with a multi-column layout.
 * [`::-moz-placeholder`](https://developer.mozilla.org/en-US/docs/Web/CSS/::-moz-placeholder) pseudo-element — Firefox 19
 * [Flexible boxes](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes) — Firefox 22
 * [`position:sticky`](https://bugzilla.mozilla.org/show_bug.cgi?id=886646) — Firefox OS 1.3, Firefox 31 for desktop
@@ -159,6 +153,8 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Unimplemented
 
+* [Multi-column layouts](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Using_multi-column_layouts) — Firefox 1.5
+* [`page-break-inside`](https://developer.mozilla.org/en-US/docs/Web/CSS/page-break-inside) property — Firefox 19 — Can be used in the Settings page combined with a multi-column layout.
 * [`mix-blend-mode`](https://bugzilla.mozilla.org/show_bug.cgi?id=952643) — Firefox 32
 * [`filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) property — Applies a SVG filter
 * [`will-change`](https://bugzilla.mozilla.org/show_bug.cgi?id=961871) property — Firefox future
@@ -168,7 +164,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 ### Implemented
 
 * [`X-Frame-Options`](https://developer.mozilla.org/en-US/docs/HTTP/X-Frame-Options) HTTP response header — Firefox 3.6.9
-* [IndexedDB](https://developer.mozilla.org/en-US/docs/IndexedDB) — Firefox 4 — BzDeck uses `IDBObjectStore.mozGetAll` for a great performance. That undocumented method is being standardized.
+* [IndexedDB](https://developer.mozilla.org/en-US/docs/IndexedDB) — Firefox 4 — BzDeck uses `IDBObjectStore.mozGetAll` for a great performance. This undocumented method is being standardized.
 * [Touch events](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Touch_events) — Firefox 6 on Android — Enables swipe browsing.
 * [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Using_full_screen_mode) — Firefox 9
 * [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, non-standard — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
