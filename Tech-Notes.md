@@ -65,12 +65,14 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`DocumentFragment`](https://developer.mozilla.org/en-US/docs/Web/API/DocumentFragment) constructor — Firefox 24
 * [`Element.getBoxQuads`](https://hacks.mozilla.org/2014/03/introducing-the-getboxquads-api/) method — Firefox 31 — Replaces [`Element.getBoundingClientRect`](https://developer.mozilla.org/en-US/docs/Web/API/Element.getBoundingClientRect)
 * [Iterable `StyleSheetList`](https://bugzilla.mozilla.org/show_bug.cgi?id=738196) — Firefox 31
+* [`CSS.escape`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.escape) — CSSOM, Firefox 31
 * [Iterable `CSSRuleList`](https://bugzilla.mozilla.org/show_bug.cgi?id=995664) — Firefox 32
 
 ### Unimplemented
 
 * [`Element.insertAdjacentHTML`](https://developer.mozilla.org/en-US/docs/Web/API/Element.insertAdjacentHTML) method — Firefox 8
 * [`MouseEvent.buttons`](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent.buttons) property — Firefox 15 — Always `1` on Mac?
+* [`CSS.supports`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.supports) — CSSOM, Firefox 23
 * [`navigator.languages`](https://bugzilla.mozilla.org/show_bug.cgi?id=889335) — Firefox 32 — for better l10n
 
 ## JavaScript and ECMAScript
@@ -155,6 +157,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 * [Multi-column layouts](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Using_multi-column_layouts) — Firefox 1.5
 * [`page-break-inside`](https://developer.mozilla.org/en-US/docs/Web/CSS/page-break-inside) property — Firefox 19 — Can be used in the Settings page combined with a multi-column layout.
+* [`background-blend-mode`](https://bugzilla.mozilla.org/show_bug.cgi?id=952643) — Firefox 30
 * [`mix-blend-mode`](https://bugzilla.mozilla.org/show_bug.cgi?id=952643) — Firefox 32
 * [`filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) property — Applies a SVG filter
 * [`will-change`](https://bugzilla.mozilla.org/show_bug.cgi?id=961871) property — Firefox future
