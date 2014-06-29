@@ -168,6 +168,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 * [`X-Frame-Options`](https://developer.mozilla.org/en-US/docs/HTTP/X-Frame-Options) HTTP response header — Firefox 3.6.9
 * [IndexedDB](https://developer.mozilla.org/en-US/docs/IndexedDB) — Firefox 4 — BzDeck uses `IDBObjectStore.mozGetAll` for a great performance. This undocumented method is being standardized.
+* [WebSockets](https://developer.mozilla.org/en-US/docs/WebSockets) — Firefox 4 — Supports [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem).
 * [Touch events](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Touch_events) — Firefox 6 on Android — Enables swipe browsing.
 * [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Using_full_screen_mode) — Firefox 9
 * [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, non-standard — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
@@ -186,7 +187,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Drag and drop](https://developer.mozilla.org/en-US/docs/DragDrop/Drag_and_Drop) — Firefox 3.5 — To upload attachments.
 * [`FileReader`](https://developer.mozilla.org/en-US/docs/Web/API/FileReader) — Firefox 3.5 — To [convert Gravatar images to base64](http://stackoverflow.com/a/13561775).
 * [File API](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications) — Firefox 4 — To upload attachments.
-* [WebSockets](https://developer.mozilla.org/en-US/docs/WebSockets) — Firefox 4 — Will be used to support [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem).
 * [Navigation Timing API](https://developer.mozilla.org/en-US/docs/Navigation_timing) — Firefox 7
 * [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/Guide/User_experience/Using_the_Page_Visibility_API) — Firefox 10
 * [Vibration API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/Vibration) — Firefox 11 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
@@ -236,7 +236,7 @@ The current minimum requirement is [Firefox OS 1.4](https://developer.mozilla.or
 
 ## Bugzilla API
 
-For now, BzDeck is optimized for the custom [BzAPI](https://wiki.mozilla.org/Bugzilla:REST_API) of the [bugzilla.mozilla.org](https://bugzilla.mozilla.org/) instance. The app will be migrating to the [native REST API](http://www.bugzilla.org/docs/tip/en/html/api/Bugzilla/WebService/Server/REST.html) once the API gets modernized and stabilized. We also have a plan to support the real-time [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem) using WebSockets.
+For now, BzDeck is optimized for the custom [BzAPI](https://wiki.mozilla.org/Bugzilla:REST_API) of the [bugzilla.mozilla.org](https://bugzilla.mozilla.org/) instance. The app will be migrating to the [native REST API](http://www.bugzilla.org/docs/tip/en/html/api/Bugzilla/WebService/Server/REST.html) once the API gets modernized and stabilized. We also support the real-time [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem) using WebSockets.
 
 ### Known bugs affecting BzDeck
 
