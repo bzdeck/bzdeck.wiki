@@ -79,7 +79,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 
 ## users
 
-* The data is provided by Buzilla except the icon.
+* The data is provided by Buzilla.
 
 ```js
 [
@@ -87,7 +87,21 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
     'id': 232883,  // Inline key
     'name': 'kohei.yoshino@gmail.com',  // Unique but the email address can be altered
     'real_name': 'Kohei Yoshino [:kohei]',  // Needs refresh (when?)
-    'icon': 'data:image/png;base64,iVBORw0KGgoAAAANSU ...',  // Provided by Gravatar, cached as a base64 string (or blob) for offline use, needs refresh (when?)
+  },
+]
+```
+
+## user-annotations
+
+* Includes BzDeck specific data.
+* This object store will be subject to sync.
+
+```js
+[
+  {
+    'id': 232883,  // Inline key
+    'image': 'data:image/png;base64,iVBORw0KGgoAAAANSU ...',  // Provided by Gravatar, cached as a base64 string (or blob) for offline use, needs refresh (when?)
+    'starred': true, // For Address Book
   },
 ]
 ```
