@@ -116,7 +116,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 ### Unimplemented
 
 * [Internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837963) — Firefox 29 — Still waiting for the [time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961).
-* [Template Literals](https://bugzilla.mozilla.org/show_bug.cgi?id=1024748)
+* [Template Literals](https://bugzilla.mozilla.org/show_bug.cgi?id=1024748) — Firefox 33 — Pure JS template engine.
 * [Modules](https://bugzilla.mozilla.org/show_bug.cgi?id=568953) — Firefox future
 * [Parallel JS](https://bugzilla.mozilla.org/show_bug.cgi?id=801869) — Firefox future — Enables multi-threaded script executions.
 
