@@ -24,19 +24,19 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 
 ## users
 
-* The name (email address) can be used with multiple Bugzilla instances so it's not unique. A host+name conbination should be unique.
+* The name (email address) can be used with multiple Bugzilla instances so it's not unique. A host+name combination should be unique.
 
 ```js
 [
   {
     'host': 'https://bugzilla.mozilla.org',
     'name': 'kohei.yoshino@gmail.com',  // NOT unique
-    'token': '123456-mtvGu2ngDs',  // Provided by user or Buzilla
+    'token': '123456-mtvGu2ngDs',  // Provided by user or Bugzilla
   },
   {
     'host': 'https://bugzilla-dev.allizom.org/',
     'name': 'kohei.yoshino@gmail.com',  // NOT unique
-    'token': '789012-LfzS4F2RPk',  // Provided by user or Buzilla
+    'token': '789012-LfzS4F2RPk',  // Provided by user or Bugzilla
   },
 ]
 ```
@@ -49,7 +49,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 ## bugs
 
 * The content of bugs can be different depending on user's privilege. That's why bugs belong to each account, not to the instance.
-* The data is Provided by Buzilla.
+* The data is Provided by Bugzilla.
 
 ```js
 [
@@ -79,7 +79,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 
 ## users
 
-* The data is provided by Buzilla.
+* The data is provided by Bugzilla except the icon.
 
 ```js
 [
@@ -87,6 +87,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
     'id': 232883,  // Inline key
     'name': 'kohei.yoshino@gmail.com',  // Unique but the email address can be altered
     'real_name': 'Kohei Yoshino [:kohei]',  // Needs refresh (when?)
+    'image': 'data:image/png;base64,iVBORw0KGgoAAAANSU ...',  // Provided by Gravatar, cached as a base64 string (or blob) for offline use, needs refresh (when?)
   },
 ]
 ```
@@ -100,7 +101,6 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 [
   {
     'id': 232883,  // Inline key
-    'image': 'data:image/png;base64,iVBORw0KGgoAAAANSU ...',  // Provided by Gravatar, cached as a base64 string (or blob) for offline use, needs refresh (when?)
     'starred': true, // For Address Book
   },
 ]
@@ -108,7 +108,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 
 ## prefs
 
-* Users may want to have different preferences per account, depending on how they are working with that Buzilla instance.
+* Users may want to have different preferences per account, depending on how they are working with that Bugzilla instance.
 * This object store will be subject to sync.
 
 ```js
