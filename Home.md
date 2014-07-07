@@ -1,15 +1,15 @@
-**BzDeck** is a **useful experimental Bugzilla client** aiming to improve the usability of the popular bug tracking system from Mozilla, on both **desktop** and **mobile**. BzDeck also demonstrates modern Web standard technologies such as HTML5, CSS3, WAI-ARIA and ECMAScript Harmony.
+**BzDeck** is a **useful, experimental Bugzilla client** aiming to improve the usability of the popular bug tracking system from Mozilla, on both **desktop** and **mobile**. BzDeck also demonstrates modern Web standard technologies such as HTML5, CSS3, WAI-ARIA and ECMAScript Harmony.
 
 This release is at an **early stage** of the project. The features, performance, user interface, code are still all unrefined, but here are some highlights:
 
 # Features
 
-* **Your bugs at a glance**: You can quickly find bugs related to you with personalized bug lists, which you've been CCed, reported, assigned, or QA Contact. Bugs with unread changes will be highlighted on your inbox.
+* **Your bugs at a glance**: You can quickly find bugs related to you with personalized bug lists, which you've been CCed, reported, assigned, QA Contact, and requested a review/info. Bugs with unread changes will be highlighted on your Inbox.
+* **Smart Timeline**: Each bug page in a two pane layout makes it easier to follow the comments and changes while watching the metadata. Media attachments are displayed inline. You can now post a comment to a bug. Bugs opened in tabs are updated realtime so you don't have to worry about mid-air collisions.
+* **Mobile support**: BzDeck runs on the mobile and tablet versions of Firefox. You can also install the app to your desktop, Android or [Firefox OS](http://www.mozilla.org/en-US/firefox/os/) device as a standalone app.
+* **Browser**: With an Ajaxy UI, now you can browse bugs without having to leave your search results.
 * **Starring bugs**: Keep your favorite bugs.
 * **Quick Search**: Find a right bug as you type.
-* **Browser**: With an Ajaxy UI, now you can browse bugs without having to leave your search results.
-* **Timeline**: Each bug page in a two pane layout makes it easier to follow the comments and changes while watching the metadata. The attachments and history have separate tabs.
-* **Mobile support**: BzDeck runs on the mobile and tablet versions of Firefox. You can also install it to your Android or [Firefox OS](http://www.mozilla.org/en-US/firefox/os/) device as an [Open Web App](https://developer.mozilla.org/en-US/Apps/Quickstart/Build/Intro_to_open_web_apps).
 * **Settings**: Choose your preferred theme, timezone, font, sort order of comments, and more.
 
 # Background
@@ -18,7 +18,7 @@ This project was originally started in 2006 but later has been interrupted for y
 
 # Getting Started
 
-As BzDeck leverages the latest technologies as described above, it requires [Firefox](http://www.mozilla.org/en-US/firefox/) to run. BzDeck integrates [BzAPI](https://wiki.mozilla.org/Bugzilla:REST_API) thus you need an account of [Mozilla's Bugzilla instance](https://bugzilla.mozilla.org/).
+As BzDeck leverages the latest technologies as described above, it requires [Firefox Aurora](http://www.mozilla.org/en-US/firefox/channel/#aurora) to run. BzDeck integrates [BzAPI](https://wiki.mozilla.org/Bugzilla:REST_API) thus you need an account of [Mozilla's Bugzilla instance](https://bugzilla.mozilla.org/).
 
 Visit [bzdeck.com](https://www.bzdeck.com/) to sign in today. We welcome your feedback!
 
