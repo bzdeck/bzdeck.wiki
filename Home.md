@@ -1,6 +1,0 @@
-* [BzDeck](https://www.bzdeck.com/)
-* [Introducing BzDeck](https://www.bzdeck.com/about/)
-* [BzDeck FAQ](https://www.bzdeck.com/faq/)
-* [Issue and wish list](https://github.com/kyoshino/bzdeck/issues)
-* [Tech Notes](https://github.com/kyoshino/bzdeck/wiki/Tech-Notes)
-* [FlareTail.js](https://github.com/kyoshino/flaretail.js)
