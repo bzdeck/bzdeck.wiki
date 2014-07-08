@@ -20,7 +20,7 @@ BzDeck searches your user name (email address) against Bugzilla to provide a han
 
 ### Do I have to provide my Bugzilla password?
 
-No. Your email address is enough to retrieve bugs related to you. If you'd like to make changes to bugs, like leaving a comment or attaching files, you have to give BzDeck your Bugzilla Authentication Token instead of your password. It's a part of your Bugzilla login cookies and one of the ways to [authenticate against the Bugzilla API](https://wiki.mozilla.org/Bugzilla:REST_API#Authentication).
+No. Your email address is enough to retrieve bugs related to you. If you'd like to make changes to bugs, like leaving a comment or attaching files, you have to give BzDeck your Bugzilla Authentication Token instead of your password. It's a part of your Bugzilla login cookies and one of the ways to [authenticate against the Bugzilla API](https://wiki.mozilla.org/Bugzilla:BzAPI#Authentication).
 
 ### Does BzDeck store my data?
 
@@ -54,7 +54,7 @@ BzDeck currently supports English only, but Localization (l10n) and internationa
 
 ### Is BzDeck available for my Bugzilla instance?
 
-BzDeck is optimized to the [BzAPI](https://wiki.mozilla.org/Bugzilla:REST_API) extension of bugzilla.mozilla.org. Once we migrate to Bugzilla's [native REST API](https://wiki.mozilla.org/BMO/REST), the app will be able to support your own Bugzilla instance, but our priority is low.
+BzDeck is optimized to the [BzAPI](https://wiki.mozilla.org/Bugzilla:BzAPI) extension of bugzilla.mozilla.org. Once we migrate to Bugzilla's [native REST API](https://wiki.mozilla.org/Bugzilla:REST_API), the app will be able to support your own Bugzilla instance, but our priority is low.
 
 ### Where can I find the privacy policy of BzDeck?
 
