@@ -18,7 +18,7 @@ This project was originally started in 2006 but later has been interrupted for y
 
 # Getting Started
 
-As BzDeck leverages the latest technologies as described above, it requires [Firefox Aurora](http://www.mozilla.org/en-US/firefox/channel/#aurora) to run. BzDeck integrates [BzAPI](https://wiki.mozilla.org/Bugzilla:REST_API) thus you need an account of [Mozilla's Bugzilla instance](https://bugzilla.mozilla.org/).
+As BzDeck leverages the latest technologies as described above, it requires [Firefox Aurora](http://www.mozilla.org/en-US/firefox/channel/#aurora) to run. BzDeck integrates [BzAPI](https://wiki.mozilla.org/Bugzilla:BzAPI) thus you need an account of [Mozilla's Bugzilla instance](https://bugzilla.mozilla.org/).
 
 Visit [bzdeck.com](https://www.bzdeck.com/) to sign in today. We welcome your feedback!
 
