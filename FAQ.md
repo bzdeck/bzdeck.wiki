@@ -86,4 +86,4 @@ You can like us on [Facebook](https://www.facebook.com/BzDeck) and follow us on 
 
 ### How can I provide feedback to BzDeck?
 
-We'd like to improve the work flow of Bugzilla users. Your comments and suggestions are important to us, so please share your thoughts from [Facebook](https://www.facebook.com/BzDeck), [Twitter](https://twitter.com/BzDeck) or [Google+](https://www.google.com/+BzDeck). Or just drop us a line at [feedback&#64;bzdeck&#46;com](mailto:feedback&#64;bzdeck&#46;com).
+We'd like to improve the work flow of Bugzilla users. Your comments and suggestions are important to us, so please share your thoughts from [Facebook](https://www.facebook.com/BzDeck), [Twitter](https://twitter.com/BzDeck) or [Google+](https://www.google.com/+BzDeck). Or just drop us a line at [feedback@bzdeck.com](mailto:feedback@bzdeck.com).
