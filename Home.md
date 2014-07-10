@@ -1,8 +1,8 @@
-**BzDeck** is a **useful, experimental Bugzilla client** aiming to improve the usability of the popular bug tracking system from Mozilla, on both **desktop** and **mobile**. BzDeck also demonstrates modern Web standard technologies such as HTML5, CSS3, WAI-ARIA and ECMAScript Harmony.
-
-This release is at an **early stage** of the project. The features, performance, user interface, code are still all unrefined, but here are some highlights:
+**BzDeck** is a **useful, experimental Bugzilla client** aiming to improve the usability and productivity of the popular bug tracking system from Mozilla, on both **desktop** and **mobile**. BzDeck also demonstrates modern Web standard technologies such as HTML5, CSS3, WAI-ARIA and ECMAScript Harmony.
 
 # Features
+
+This release is at an **early stage** of the project. The features, performance, user interface, code are still all unrefined, but here are some highlights:
 
 * **Your bugs at a glance**: You can quickly find bugs related to you with personalized bug lists, which you've been CCed, reported, assigned, QA Contact, and requested a review/info. Bugs with unread changes will be highlighted on your Inbox.
 * **Smart Timeline**: Each bug page in a two pane layout makes it easier to follow the comments and changes while watching the metadata. Media attachments are displayed inline. You can now post a comment to a bug. Bugs opened in tabs are updated realtime so you don't have to worry about mid-air collisions.
@@ -11,6 +11,8 @@ This release is at an **early stage** of the project. The features, performance,
 * **Starring bugs**: Keep your favorite bugs.
 * **Quick Search**: Find a right bug as you type.
 * **Settings**: Choose your preferred theme, timezone, font, sort order of comments, and more.
+
+See [our issue tracker](https://github.com/kyoshino/bzdeck/issues?labels=enhancement) for our future plans.
 
 # Background
 
