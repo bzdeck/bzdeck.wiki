@@ -1,5 +1,7 @@
 **BzDeck** is a **useful, experimental Bugzilla client** aiming to improve the usability and productivity of the popular bug tracking system from Mozilla, on both **desktop** and **mobile**. BzDeck also demonstrates modern Web standard technologies such as HTML5, CSS3, WAI-ARIA and ECMAScript Harmony.
 
+![BzDeck screenshot](https://pbs.twimg.com/media/BlOQQwjCQAEfB27.png:large)
+
 # Features
 
 This release is at an **early stage** of the project. The features, performance, user interface, code are still all unrefined, but here are some highlights:
