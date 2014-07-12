@@ -112,11 +112,11 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Spread operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator) of function calls — Firefox 27 — Replaces `Function.apply`.
 * [`Array.entries`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries) — Firefox 28
 * [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) — Firefox 29
+* [Internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837963) — Firefox 29 — Still waiting for the [time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961) to implement timezone options.
 * [Array comprehensions](https://bugzilla.mozilla.org/show_bug.cgi?id=979865) — ES6 compliant with Firefox 30 — Replaces [`Array.map`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) and [`Array.filter`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter).
 
 ### Unimplemented
 
-* [Internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837963) — Firefox 29 — Still waiting for the [time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961).
 * [Template Literals](https://bugzilla.mozilla.org/show_bug.cgi?id=1024748) — Firefox 33 — Pure JS template engine.
 * [Modules](https://bugzilla.mozilla.org/show_bug.cgi?id=568953) — Firefox future
 * [Parallel JS](https://bugzilla.mozilla.org/show_bug.cgi?id=801869) — Firefox future — Enables multi-threaded script executions.
@@ -168,12 +168,17 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Implemented
 
+* [Drag and drop](https://developer.mozilla.org/en-US/docs/DragDrop/Drag_and_Drop) — Firefox 3.5 — To upload attachments.
+* [`ProgressEvent`](https://developer.mozilla.org/en-US/docs/Web/API/ProgressEvent) — Firefox 3.5 — To upload attachments.
+* [File API](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications) — Firefox 4 — To upload attachments.
 * [`X-Frame-Options`](https://developer.mozilla.org/en-US/docs/HTTP/X-Frame-Options) HTTP response header — Firefox 3.6.9
 * [IndexedDB](https://developer.mozilla.org/en-US/docs/IndexedDB) — Firefox 4 — BzDeck uses `IDBObjectStore.mozGetAll` for a great performance. This undocumented method is being standardized.
 * [WebSockets](https://developer.mozilla.org/en-US/docs/WebSockets) — Firefox 4 — Supports [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem).
+* [`URL.createObjectURL`](https://developer.mozilla.org/en-US/docs/Web/API/URL.createObjectURL) — Firefox 4
 * [Touch events](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Touch_events) — Firefox 6 on Android — Enables swipe browsing.
 * [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Using_full_screen_mode) — Firefox 9
 * [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, non-standard — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
+* [`Blob`](https://developer.mozilla.org/en-US/docs/Web/API/Blob) constructor — Firefox 13 — To upload attachments.
 * [Web Activities](https://developer.mozilla.org/en-US/docs/WebAPI/Web_Activities) — Firefox OS — Lets users open external Bugzilla links with BzDeck.
 * [Microdata API](https://bugzilla.mozilla.org/show_bug.cgi?id=591467) — Firefox 16 — Manipulates Schema.org data.
 * [Notifications](https://developer.mozilla.org/en-US/docs/Web/API/Notification) — Firefox 22 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
@@ -186,13 +191,9 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 ### Unimplemented
 
 * [SVG](https://developer.mozilla.org/en-US/docs/Web/) — Firefox 1.5 — For vector icons.
-* [Drag and drop](https://developer.mozilla.org/en-US/docs/DragDrop/Drag_and_Drop) — Firefox 3.5 — To upload attachments.
-* [`FileReader`](https://developer.mozilla.org/en-US/docs/Web/API/FileReader) — Firefox 3.5 — To [convert Gravatar images to base64](http://stackoverflow.com/a/13561775).
-* [File API](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications) — Firefox 4 — To upload attachments.
 * [Navigation Timing API](https://developer.mozilla.org/en-US/docs/Navigation_timing) — Firefox 7
 * [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/Guide/User_experience/Using_the_Page_Visibility_API) — Firefox 10
 * [Vibration API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/Vibration) — Firefox 11 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
-* [`Blob`](https://developer.mozilla.org/en-US/docs/Web/API/Blob) constructor — Firefox 13 — To [convert Gravatar images to base64](http://stackoverflow.com/a/13561775).
 * [FileHandle API](https://developer.mozilla.org/en-US/docs/WebAPI/FileHandle) — Firefox 15
 * [Social API](https://developer.mozilla.org/en-US/docs/Social_API) — Firefox 17, non-standard — Creates the BzDeck Sidebar.
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
