@@ -12,11 +12,23 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 ```js
 [
   {
-    'origin': 'https://bugzilla.mozilla.org',  // key
+    'name': 'Mozilla',
+    'url': 'https://bugzilla.mozilla.org',  // inline key
+    'endpoints': {
+      'bzapi': '/bzapi/', // BMO only, temporary
+      'rest': '/rest/',
+      'websocket': 'ws://bugzfeed.mozilla.org/' // BMO only
+    },
     'config': { ... },  // Needs refresh (when?)
   },
   {
-    'origin': 'https://bugzilla-dev.allizom.org/',  // key
+    'name': 'Mozilla Dev',
+    'url': 'https://bugzilla-dev.allizom.org',  // inline key
+    'endpoints': {
+      'bzapi': '/bzapi/', // BMO only, temporary
+      'rest': '/rest/',
+      'websocket': 'ws://bugzfeed-dev.allizom.org' // BMO only
+    },
     'config': { ... },  // Needs refresh (when?)
   },
 ]
@@ -25,6 +37,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 ## users
 
 * The name (email address) can be used with multiple Bugzilla instances so it's not unique. A host+name combination should be unique.
+* The key will be auto increment (use the `autoIncrement` flag).
 
 ```js
 [
@@ -43,7 +56,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 
 # Per-account DB
 
-* DB name: `hostname,username`, e.g. `https://bugzilla.mozilla.org,kohei.yoshino@gmail.com`
+* DB name: the key of a user (auto increment)
 * Object stores: `bugs`, `bug-annotations`, `users`, `prefs`
 
 ## bugs
