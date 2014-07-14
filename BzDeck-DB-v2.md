@@ -2,12 +2,13 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 
 # Accounts DB
 
-* DB name: BzDeck
-* Object stores: `config`, `users`
+* DB name: `BzDeck`
+* Object stores: `bugzilla`, `users`
 
-## config
+## bugzilla
 
 * The config can be found at [/bzapi/configuration](https://bugzilla-dev.allizom.org/bzapi/configuration). Not yet available in the native REST API.
+* API endpoints are subject to change, so those should not be saved, rather be in the code.
 
 ```js
 [
