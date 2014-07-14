@@ -15,9 +15,9 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
     'name': 'Mozilla',
     'url': 'https://bugzilla.mozilla.org',  // inline key
     'endpoints': {
-      'bzapi': '/bzapi/', // BMO only, temporary
+      'bzapi': '/bzapi/',  // BMO only, temporary
       'rest': '/rest/',
-      'websocket': 'ws://bugzfeed.mozilla.org/' // BMO only
+      'websocket': 'ws://bugzfeed.mozilla.org/'  // BMO only
     },
     'config': { ... },  // Needs refresh (when?)
   },
@@ -25,9 +25,9 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
     'name': 'Mozilla Dev',
     'url': 'https://bugzilla-dev.allizom.org',  // inline key
     'endpoints': {
-      'bzapi': '/bzapi/', // BMO only, temporary
+      'bzapi': '/bzapi/',  // BMO only, temporary
       'rest': '/rest/',
-      'websocket': 'ws://bugzfeed-dev.allizom.org' // BMO only
+      'websocket': 'ws://bugzfeed-dev.allizom.org'  // BMO only
     },
     'config': { ... },  // Needs refresh (when?)
   },
@@ -45,9 +45,10 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
     'host': 'https://bugzilla.mozilla.org',
     'name': 'kohei.yoshino@gmail.com',  // NOT unique
     'token': '123456-mtvGu2ngDs',  // Provided by user or Bugzilla
+    'active': true,  // Signed-in
   },
   {
-    'host': 'https://bugzilla-dev.allizom.org/',
+    'host': 'https://bugzilla-dev.allizom.org',
     'name': 'kohei.yoshino@gmail.com',  // NOT unique
     'token': '789012-LfzS4F2RPk',  // Provided by user or Bugzilla
   },
