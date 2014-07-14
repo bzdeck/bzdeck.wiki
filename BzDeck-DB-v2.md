@@ -12,23 +12,11 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 ```js
 [
   {
-    'name': 'Mozilla',
-    'url': 'https://bugzilla.mozilla.org',  // inline key
-    'endpoints': {
-      'bzapi': '/bzapi/',  // BMO only, temporary
-      'rest': '/rest/',
-      'websocket': 'ws://bugzfeed.mozilla.org/'  // BMO only
-    },
+    'id': 'mozilla',
     'config': { ... },  // Needs refresh (when?)
   },
   {
-    'name': 'Mozilla Dev',
-    'url': 'https://bugzilla-dev.allizom.org',  // inline key
-    'endpoints': {
-      'bzapi': '/bzapi/',  // BMO only, temporary
-      'rest': '/rest/',
-      'websocket': 'ws://bugzfeed-dev.allizom.org'  // BMO only
-    },
+    'id': 'mozilla-dev',
     'config': { ... },  // Needs refresh (when?)
   },
 ]
