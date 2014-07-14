@@ -1,9 +1,10 @@
 The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozilla.org/en-US/docs/IndexedDB)) that supports multiple accounts and sync.
 
-# Accounts DB
+# Global DB
 
 * DB name: `global`
 * Object stores: `bugzilla`, `users`
+* This will be `BzDeck.model.db.global` in JS
 
 ## bugzilla
 
@@ -48,6 +49,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 
 * DB name: host ID and user name, e.g. `https://bugzilla.mozilla.org::kohei.yoshino@gmail.com`
 * Object stores: `bugs`, `bug-annotations`, `users`, `prefs`
+* This will be `BzDeck.model.db.account` in JS
 
 ## bugs
 
