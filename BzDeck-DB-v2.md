@@ -2,7 +2,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 
 # Accounts DB
 
-* DB name: `BzDeck`
+* DB name: `global`
 * Object stores: `bugzilla`, `users`
 
 ## bugzilla
@@ -13,11 +13,11 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 ```js
 [
   {
-    'host': 'mozilla',
+    'host': 'https://bugzilla.mozilla.org',
     'config': { ... },  // Needs refresh (when?)
   },
   {
-    'host': 'mozilla-dev',
+    'host': 'https://bugzilla-dev.allizom.org',
     'config': { ... },  // Needs refresh (when?)
   },
 ]
@@ -31,13 +31,13 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 ```js
 [
   {
-    'host': 'mozilla',
+    'host': 'https://bugzilla.mozilla.org',
     'name': 'kohei.yoshino@gmail.com',  // NOT unique
     'token': '123456-mtvGu2ngDs',  // Provided by user or Bugzilla
     'active': true,  // Signed-in
   },
   {
-    'host': 'mozilla-dev',
+    'host': 'https://bugzilla-dev.allizom.org',
     'name': 'kohei.yoshino@gmail.com',  // NOT unique
     'token': '789012-LfzS4F2RPk',  // Provided by user or Bugzilla
   },
@@ -46,7 +46,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 
 # Per-account DB
 
-* DB name: host ID and user name, e.g. `mozilla::kohei.yoshino@gmail.com`
+* DB name: host ID and user name, e.g. `https://bugzilla.mozilla.org::kohei.yoshino@gmail.com`
 * Object stores: `bugs`, `bug-annotations`, `users`, `prefs`
 
 ## bugs
