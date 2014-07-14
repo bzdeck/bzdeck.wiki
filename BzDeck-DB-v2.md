@@ -4,21 +4,20 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 
 * DB name: `global`
 * Object stores: `bugzilla`, `users`
-* This will be `BzDeck.model.db.global` in JS
 
 ## bugzilla
 
-* The config can be found at [/bzapi/configuration](https://bugzilla-dev.allizom.org/bzapi/configuration). Not yet available in the native REST API.
-* API endpoints are subject to change, so those should not be saved, rather be in the code.
+* The config can be found at [/bzapi/configuration](https://bugzilla.mozilla.org/bzapi/configuration). Not yet available in the native REST API.
+* URLs including API endpoints are subject to change, so those should not be saved, rather be in the code.
 
 ```js
 [
   {
-    'host': 'https://bugzilla.mozilla.org',
+    'host': 'mozilla',
     'config': { ... },  // Needs refresh (when?)
   },
   {
-    'host': 'https://bugzilla-dev.allizom.org',
+    'host': 'mozilla-dev',
     'config': { ... },  // Needs refresh (when?)
   },
 ]
@@ -32,13 +31,13 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 ```js
 [
   {
-    'host': 'https://bugzilla.mozilla.org',
+    'host': 'mozilla',
     'name': 'kohei.yoshino@gmail.com',  // NOT unique
     'token': '123456-mtvGu2ngDs',  // Provided by user or Bugzilla
     'active': true,  // Signed-in
   },
   {
-    'host': 'https://bugzilla-dev.allizom.org',
+    'host': 'mozilla-dev',
     'name': 'kohei.yoshino@gmail.com',  // NOT unique
     'token': '789012-LfzS4F2RPk',  // Provided by user or Bugzilla
   },
@@ -47,7 +46,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 
 # Per-account DB
 
-* DB name: host ID and user name, e.g. `https://bugzilla.mozilla.org::kohei.yoshino@gmail.com`
+* DB name: host ID and user name, e.g. `mozilla::kohei.yoshino@gmail.com`
 * Object stores: `bugs`, `bug-annotations`, `users`, `prefs`
 * This will be `BzDeck.model.db.account` in JS
 
