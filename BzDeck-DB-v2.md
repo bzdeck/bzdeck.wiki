@@ -82,6 +82,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
     '_starred': true, // For Address Book
   },
 ]
+```
 
 ## prefs
 
