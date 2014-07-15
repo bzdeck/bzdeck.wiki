@@ -3,7 +3,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 # Global DB
 
 * DB name: `global`
-* Object stores: `bugzilla`, `users`
+* Object stores: `bugzilla`, `accounts`
 
 ## bugzilla
 
@@ -23,7 +23,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 ]
 ```
 
-## users
+## accounts
 
 * The name (email address) can be used with multiple Bugzilla instances so it's not unique. A host+name combination should be unique.
 * The key will be auto increment (use the `autoIncrement` flag).
