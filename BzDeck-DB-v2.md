@@ -47,13 +47,13 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 # Per-account DB
 
 * DB name: host ID and user name, e.g. `mozilla::kohei.yoshino@gmail.com`
-* Object stores: `bugs`, `bug-annotations`, `users`, `prefs`
+* Object stores: `bugs`, `users`, `prefs`
 * This will be `BzDeck.model.db.account` in JS
 
 ## bugs
 
 * The content of bugs can be different depending on user's privilege. That's why bugs belong to each account, not to the instance.
-* The data is Provided by Bugzilla.
+* Annotations are prefixed with `_` and subject to sync.
 
 ```js
 [
@@ -61,29 +61,16 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
     'id': 952880, // inline key
     'summary': 'Deploy production change notification system',
     ...
-  },
-]
-```
-
-## bug-annotations
-
-* Includes BzDeck specific data.
-* This object store will be subject to sync.
-
-```js
-[
-  {
-    'id': 952880, // Inline key
-    'starred_comments': [7509603, ...],
-    'collapsed_comments': [8224474, ...],
-    'last_viewed_time': 1396191070393,  // Used to mark unread comments
+    '_starred_comments': [7509603, ...],
+    '_collapsed_comments': [8224474, ...],
+    '_last_viewed_time': 1396191070393,  // Used to mark unread comments
   },
 ]
 ```
 
 ## users
 
-* The data is provided by Bugzilla except the icon.
+* Annotations are prefixed with `_` and subject to sync.
 
 ```js
 [
@@ -91,24 +78,10 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
     'id': 232883,  // Inline key
     'name': 'kohei.yoshino@gmail.com',  // Unique but the email address can be altered
     'real_name': 'Kohei Yoshino [:kohei]',  // Needs refresh (when?)
-    'image': 'data:image/png;base64,iVBORw0KGgoAAAANSU ...',  // Provided by Gravatar, cached as a base64 string (or blob) for offline use, needs refresh (when?)
+    '_image': 'data:image/png;base64,iVBORw0KGgoAAAANSU ...',  // Provided by Gravatar, cached as a base64 string (or blob) for offline use, needs refresh (when?)
+    '_starred': true, // For Address Book
   },
 ]
-```
-
-## user-annotations
-
-* Includes BzDeck specific data.
-* This object store will be subject to sync.
-
-```js
-[
-  {
-    'id': 232883,  // Inline key
-    'starred': true, // For Address Book
-  },
-]
-```
 
 ## prefs
 
