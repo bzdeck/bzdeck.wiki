@@ -14,7 +14,7 @@ This release is at an **early stage** of the project. The features, performance,
 * **Quick Search**: Find a right bug as you type.
 * **Settings**: Choose your preferred theme, timezone, font, sort order of comments, and more.
 
-See [our issue tracker](https://github.com/kyoshino/bzdeck/issues?labels=enhancement) for our future plans.
+See [our issue tracker](https://github.com/kyoshino/bzdeck/labels/enhancement) for our future plans.
 
 # Background
 
