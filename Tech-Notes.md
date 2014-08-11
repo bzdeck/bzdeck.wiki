@@ -63,8 +63,8 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`Element.remove`](https://developer.mozilla.org/en-US/docs/Web/API/ChildNode.remove) method — Firefox 23
 * [`DocumentFragment`](https://developer.mozilla.org/en-US/docs/Web/API/DocumentFragment) constructor — Firefox 24
 * [`Element.getBoxQuads`](https://hacks.mozilla.org/2014/03/introducing-the-getboxquads-api/) method — Firefox 31 — Replaces [`Element.getBoundingClientRect`](https://developer.mozilla.org/en-US/docs/Web/API/Element.getBoundingClientRect)
-* [Iterable `StyleSheetList`](https://bugzilla.mozilla.org/show_bug.cgi?id=738196) — Firefox 31
 * [`CSS.escape`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.escape) — CSSOM, Firefox 31
+* [Iterable `StyleSheetList`](https://bugzilla.mozilla.org/show_bug.cgi?id=738196) — Firefox 31
 * [Iterable `CSSRuleList`](https://bugzilla.mozilla.org/show_bug.cgi?id=995664) — Firefox 32
 * [`Element.matches`](https://developer.mozilla.org/en-US/docs/Web/API/Element.matches) method — Selectors API, unprefixed with Firefox 34
 
@@ -119,6 +119,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Unimplemented
 
+* [Classes](https://bugzilla.mozilla.org/show_bug.cgi?id=837314) — Firefox future
 * [Modules](https://bugzilla.mozilla.org/show_bug.cgi?id=568953) — Firefox future
 * [Parallel JS](https://bugzilla.mozilla.org/show_bug.cgi?id=801869) — Firefox future — Enables multi-threaded script executions.
 
