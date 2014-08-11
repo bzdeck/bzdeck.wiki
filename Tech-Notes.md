@@ -51,7 +51,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`Element.previousElementSibling`](https://developer.mozilla.org/en-US/docs/Web/API/ChildNode.previousElementSibling) property — Firefox 3.5
 * [`Element.querySelector`](https://developer.mozilla.org/en-US/docs/Web/API/element.querySelector) method — Selectors API, Firefox 3.5
 * [`Element.querySelectorAll`](https://developer.mozilla.org/en-US/docs/Web/API/element.querySelectorAll) method — Selectors API, Firefox 3.5
-* [`Element.mozMatchesSelector`](https://developer.mozilla.org/en-US/docs/Web/API/Element.matches) method — Selectors API, Firefox 3.6 — To be [standardized](https://bugzilla.mozilla.org/show_bug.cgi?id=886308) as `Element.matches`
 * [`Element.classList`](https://developer.mozilla.org/en-US/docs/Web/API/element.classList) property — Firefox 3.6
 * [`MozScrolledAreaChanged`](https://developer.mozilla.org/en-US/docs/Web/Reference/Events/MozScrolledAreaChanged) event — Firefox 3.6, non-standard — Detect when a DOM element is resized with hidden iframes
 * [`Element.dataset`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement.dataset) property — Firefox 6
@@ -67,6 +66,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Iterable `StyleSheetList`](https://bugzilla.mozilla.org/show_bug.cgi?id=738196) — Firefox 31
 * [`CSS.escape`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.escape) — CSSOM, Firefox 31
 * [Iterable `CSSRuleList`](https://bugzilla.mozilla.org/show_bug.cgi?id=995664) — Firefox 32
+* [`Element.matches`](https://developer.mozilla.org/en-US/docs/Web/API/Element.matches) method — Selectors API, unprefixed with Firefox 34
 
 ### Unimplemented
 
@@ -114,10 +114,11 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) — Firefox 29
 * [Internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837963) — Firefox 29 — Still waiting for the [time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961) to implement timezone options.
 * [Array comprehensions](https://bugzilla.mozilla.org/show_bug.cgi?id=979865) — ES6 compliant with Firefox 30 — Replaces [`Array.map`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) and [`Array.filter`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter).
+* [Shorthand properties in object literals](https://bugzilla.mozilla.org/show_bug.cgi?id=875002) — Firefox 33
+* [Template Literals](https://bugzilla.mozilla.org/show_bug.cgi?id=1024748) — Firefox 33
 
 ### Unimplemented
 
-* [Template Literals](https://bugzilla.mozilla.org/show_bug.cgi?id=1024748) — Firefox 33 — Pure JS template engine.
 * [Modules](https://bugzilla.mozilla.org/show_bug.cgi?id=568953) — Firefox future
 * [Parallel JS](https://bugzilla.mozilla.org/show_bug.cgi?id=801869) — Firefox future — Enables multi-threaded script executions.
 
@@ -168,9 +169,9 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Implemented
 
-* [Drag and drop](https://developer.mozilla.org/en-US/docs/DragDrop/Drag_and_Drop) — Firefox 3.5 — To upload attachments.
-* [`ProgressEvent`](https://developer.mozilla.org/en-US/docs/Web/API/ProgressEvent) — Firefox 3.5 — To upload attachments.
-* [File API](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications) — Firefox 3.6 — To upload attachments.
+* [Drag and drop](https://developer.mozilla.org/en-US/docs/DragDrop/Drag_and_Drop) — Firefox 3.5 — Attach files.
+* [`ProgressEvent`](https://developer.mozilla.org/en-US/docs/Web/API/ProgressEvent) — Firefox 3.5 — Attach files.
+* [File API](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications) — Firefox 3.6 — Attach files.
 * [`X-Frame-Options`](https://developer.mozilla.org/en-US/docs/HTTP/X-Frame-Options) HTTP response header — Firefox 3.6.9
 * [IndexedDB](https://developer.mozilla.org/en-US/docs/IndexedDB) — Firefox 4 — BzDeck uses `IDBObjectStore.mozGetAll` for a great performance. This undocumented method is being standardized.
 * [WebSockets](https://developer.mozilla.org/en-US/docs/WebSockets) — Firefox 4 — Supports [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem).
@@ -178,7 +179,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Touch events](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Touch_events) — Firefox 6 on Android — Enables swipe browsing.
 * [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Using_full_screen_mode) — Firefox 9
 * [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, non-standard — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
-* [`Blob`](https://developer.mozilla.org/en-US/docs/Web/API/Blob) constructor — Firefox 13 — To upload attachments.
+* [`Blob`](https://developer.mozilla.org/en-US/docs/Web/API/Blob) constructor — Firefox 13 — Attach files.
 * [Web Activities](https://developer.mozilla.org/en-US/docs/WebAPI/Web_Activities) — Firefox OS — Lets users open external Bugzilla links with BzDeck.
 * [Microdata API](https://bugzilla.mozilla.org/show_bug.cgi?id=591467) — Firefox 16 — Manipulates Schema.org data.
 * [Notifications](https://developer.mozilla.org/en-US/docs/Web/API/Notification) — Firefox 22 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
@@ -194,6 +195,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Navigation Timing API](https://developer.mozilla.org/en-US/docs/Navigation_timing) — Firefox 7
 * [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/Guide/User_experience/Using_the_Page_Visibility_API) — Firefox 10
 * [Vibration API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/Vibration) — Firefox 11 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
+* [Network Information API](https://developer.mozilla.org/en-US/docs/Web/API/Network_Information_API) — Firefox 12 — If user is on a broadband connection, an option to download all data could be offered
 * [FileHandle API](https://developer.mozilla.org/en-US/docs/WebAPI/FileHandle) — Firefox 15
 * [Social API](https://developer.mozilla.org/en-US/docs/Social_API) — Firefox 17, non-standard — Creates the BzDeck Sidebar.
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
@@ -233,20 +235,14 @@ Those are our blocker bugs.
 
 ## Bugzilla API
 
-For now, BzDeck is optimized for the [BzAPI](https://wiki.mozilla.org/Bugzilla:BzAPI) extension of the [bugzilla.mozilla.org](https://bugzilla.mozilla.org/) instance. The app will be migrating to the [native REST API](https://wiki.mozilla.org/Bugzilla:REST_API) once the API gets modernized and stabilized. We also support the real-time [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem) using WebSockets.
+BzDeck uses Bugzilla's [REST API](https://wiki.mozilla.org/Bugzilla:REST_API) and the real-time [Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem).
 
 ### Known bugs affecting BzDeck
 
 * [Bug 805770 - Add keywords to /config output](https://bugzilla.mozilla.org/show_bug.cgi?id=805770) — Unresolved
-* [Bug 850916 - BzAPI version 1.2 has a broken /user method because which looks like a problem with a redirect](https://bugzilla.mozilla.org/show_bug.cgi?id=850916) — Unresolved, a workaround available
 * [Bug 909055 - Field name mismatch in history: group vs groups](https://bugzilla.mozilla.org/show_bug.cgi?id=909055) — Unresolved, a workaround available
-* [Bug 926109 - Error when searching for many columns at once (MariaDB can only use 61 tables in a join)](https://bugzilla.mozilla.org/show_bug.cgi?id=926109) — Unresolved, a workaround available
 
 ### Enhancement requests
 
-* [Bug 540818 - Improve include_fields and exclude_fields to accept _default, _all and _custom keywords](https://bugzilla.mozilla.org/show_bug.cgi?id=540818)
-* [Bug 866927 - Enhance Bugzilla WebServices to allow data access using REST](https://bugzilla.mozilla.org/show_bug.cgi?id=866927)
-* [Bug 880669 - Extend current BzAPI BMO extension to contain compatibility changes on top of native rest](https://bugzilla.mozilla.org/show_bug.cgi?id=880669)
-* [Bug 923849 - Prototype Bugzilla Change Notification System](https://bugzilla.mozilla.org/show_bug.cgi?id=923849)
-* [Bug 930192 - add auth token/api key support to bugzilla](https://bugzilla.mozilla.org/show_bug.cgi?id=930192)
 * [Bug 994896 - Add the ability to get comments and attachments using Bug.get](https://bugzilla.mozilla.org/show_bug.cgi?id=994896)
+* [Bug 1051056 - The REST API needs to be versioned so that new changes can be made that do not break compatibility](https://bugzilla.mozilla.org/show_bug.cgi?id=1051056)
