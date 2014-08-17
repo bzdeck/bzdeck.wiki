@@ -109,6 +109,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/arrow_functions) — Firefox 22 — This is really useful, not only making functions simpler but also avoiding the hell of the `this` keyword without having to rely on `Function.bind`.
 * [`Number.parseFloat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/parseFloat) method — Firefox 25
 * [`Number.parseInt`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/parseInt) method — Firefox 25
+* [Parallel JS](https://bugzilla.mozilla.org/show_bug.cgi?id=801869) — Firefox 25 (currently Nightly only) — Enables multi-threaded script executions.
 * [Spread operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator) of function calls — Firefox 27 — Replaces `Function.apply`.
 * [`Array.entries`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries) — Firefox 28
 * [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) — Firefox 29
@@ -119,9 +120,9 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Unimplemented
 
+* [Method Definitions](https://bugzilla.mozilla.org/show_bug.cgi?id=924672) — Firefox 34
 * [Classes](https://bugzilla.mozilla.org/show_bug.cgi?id=837314) — Firefox future
 * [Modules](https://bugzilla.mozilla.org/show_bug.cgi?id=568953) — Firefox future
-* [Parallel JS](https://bugzilla.mozilla.org/show_bug.cgi?id=801869) — Firefox future — Enables multi-threaded script executions.
 
 ## CSS
 
