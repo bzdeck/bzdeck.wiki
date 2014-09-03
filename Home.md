@@ -6,8 +6,9 @@
 
 This release is at an **early stage** of the project. The features, performance, user interface, code are still all unrefined, but here are some highlights:
 
-* **Personalized Inbox**: You can quickly find bugs related to you with personalized bug lists, which you've been CCed, reported, assigned, QA Contact, and requested a review/info. Bugs with unread changes will be highlighted on your Inbox.
-* **Smart Timeline**: Each bug page in a two pane layout makes it easier to follow the comments and changes while watching the metadata. Media attachments are displayed inline. You can post a comment to a bug without page refresh. Bugs opened in tabs are updated realtime so you no longer have to worry about mid-air collisions.
+* **Personalized Inbox**: You can quickly find bugs related to you with personalized bug lists, which you've been CCed, reported, assigned, QA Contact, mentor and requested a review/info. Bugs with unread changes will be highlighted on your Inbox.
+* **Smart Timeline**: Each bug page in a two pane layout makes it easier to follow the comments and changes while watching the metadata. Media attachments are displayed inline.
+* **Easy Comments & Uploads**: You can post a comment to a bug without page refresh. You can also attach multiple files by selecting them or dragging & dropping files, text or link. Attachments can be uploaded in parallel to save your time. Bugs opened in tabs are updated realtime so you no longer have to worry about mid-air collisions.
 * **Mobile support**: BzDeck runs on the mobile and tablet versions of Firefox. You can also install the app to your desktop, Android or [Firefox OS](http://www.mozilla.org/en-US/firefox/os/) device as a standalone app.
 * **Browser**: With an Ajaxy UI, now you can browse bugs without having to leave your search results.
 * **Starring bugs**: Keep your favorite bugs.
@@ -22,7 +23,7 @@ This project was originally started in 2006 but later has been interrupted for y
 
 # Getting Started
 
-As BzDeck leverages the latest technologies as described above, it requires [Firefox Aurora](http://www.mozilla.org/en-US/firefox/channel/#aurora) to run. BzDeck integrates [BzAPI](https://wiki.mozilla.org/Bugzilla:BzAPI) thus you need an account of [Mozilla's Bugzilla instance](https://bugzilla.mozilla.org/).
+As BzDeck leverages the latest technologies as described above, it requires [Firefox Nightly](http://nightly.mozilla.org/) to run. BzDeck integrates the latest [Bugzilla REST API](https://wiki.mozilla.org/Bugzilla:REST_API) so you need an account of [Mozilla's Bugzilla instance](https://bugzilla.mozilla.org/).
 
 Visit [bzdeck.com](https://www.bzdeck.com/) to sign in today. We welcome your feedback!
 
