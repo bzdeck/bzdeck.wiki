@@ -20,7 +20,7 @@ BzDeck searches your user name (email address) against Bugzilla to provide a han
 
 ### Do I have to provide my Bugzilla password?
 
-No. Your email address is enough to retrieve bugs related to you. If you'd like to make changes to bugs, like leaving a comment or attaching files, you have to give BzDeck your Bugzilla Authentication Token instead of your password. It's a part of your Bugzilla login cookies and one of the ways to [authenticate against the Bugzilla API](https://wiki.mozilla.org/Bugzilla:BzAPI#Authentication).
+No. Your email address is enough to retrieve bugs related to you. If you'd like to make changes to bugs, like leaving a comment or attaching files, you have to give BzDeck your Bugzilla Authentication Token instead of your password. It's a part of your Bugzilla login cookies and one of the ways to [authenticate against the Bugzilla API](https://wiki.mozilla.org/Bugzilla:REST_API#with_authentication).
 
 ### Does BzDeck store my data?
 
@@ -28,7 +28,7 @@ When BzDeck retrieves bugs, Ajax requests will be directly sent from your browse
 
 ### Does BzDeck work on my browser?
 
-As BzDeck actively leverages the latest technologies, the app requires [Firefox Aurora](http://www.mozilla.org/en-US/firefox/channel/#aurora) for desktop or mobile to run. The same applies to Firefox OS; BzDeck requires the preview version of Firefox OS based on the latest Aurora build. See [our listing page](https://marketplace.firefox.com/app/bzdeck/) on the Firefox Marketplace for the current baseline.
+As BzDeck actively leverages the latest technologies, the app requires [Firefox Nightly](http://nightly.mozilla.org/) for desktop or mobile to run. The same applies to Firefox OS; BzDeck requires the preview version of Firefox OS based on the latest Nightly build. See [our listing page](https://marketplace.firefox.com/app/bzdeck/) on the Firefox Marketplace for the current baseline.
 
 BzDeck doesn't work with other browsers, because it intentionally uses Firefox-specific features for performance, including [`Iterator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Iterator), [`Date.toLocaleFormat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleFormat) and undocumented `IDBObjectStore.mozGetAll`. The main targets of the app are Mozilla developers, so it won't be a problem so far. We'd like to support other browsers in the future.
 
@@ -54,7 +54,7 @@ BzDeck currently supports English only, but Localization (l10n) and internationa
 
 ### Is BzDeck available for my Bugzilla instance?
 
-BzDeck is optimized to the [BzAPI](https://wiki.mozilla.org/Bugzilla:BzAPI) extension of bugzilla.mozilla.org. Once we migrate to Bugzilla's [native REST API](https://wiki.mozilla.org/Bugzilla:REST_API), the app will be able to support your own Bugzilla instance, but our priority is low.
+BzDeck uses the [BzAPI](https://wiki.mozilla.org/Bugzilla:BzAPI) extension of bugzilla.mozilla.org in addition to Bugzilla's [native REST API](https://wiki.mozilla.org/Bugzilla:REST_API). Once we can drop the dependency on BzAPI, the app will be able to support your own Bugzilla instance, but our priority is low.
 
 ### Where can I find the privacy policy of BzDeck?
 
@@ -70,11 +70,7 @@ See our [Tech Notes](https://github.com/kyoshino/bzdeck/wiki/Tech-Notes) for det
 
 ### The user interface is awkward. The performance is terrible.
 
-Please note that BzDeck is at a very early stage. It will be constantly improved. Thank you for your patience.
-
-### Why the CC list of bugs are not full user names?
-
-BzAPI requires a user authentication to retrieve the full user names in the CC lists. This limitation will be gone once we migrate to the native REST API.
+Please note that BzDeck is at an early stage. It will be constantly improved. Thank you for your patience.
 
 ### Who is behind BzDeck?
 
