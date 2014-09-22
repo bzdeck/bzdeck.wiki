@@ -74,6 +74,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`MouseEvent.buttons`](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent.buttons) property — Firefox 15 — Always `1` on Mac?
 * [`CSS.supports`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.supports) — CSSOM, Firefox 23
 * [`navigator.languages`](https://bugzilla.mozilla.org/show_bug.cgi?id=889335) — Firefox 32 — for better l10n
+* [`Element.closest`](https://developer.mozilla.org/en-US/docs/Web/API/Element.closest) — Firefox 35
 
 ## JavaScript and ECMAScript
 
