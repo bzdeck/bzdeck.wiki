@@ -250,3 +250,4 @@ BzDeck uses Bugzilla's [REST API](https://wiki.mozilla.org/Bugzilla:REST_API) an
 
 * [Bug 994896 - Add the ability to get comments and attachments using Bug.get](https://bugzilla.mozilla.org/show_bug.cgi?id=994896)
 * [Bug 1051056 - The REST API needs to be versioned so that new changes can be made that do not break compatibility](https://bugzilla.mozilla.org/show_bug.cgi?id=1051056)
+* [Bug 1045145 - backport upstream bug 726696 to bmo/4.2 to allow use of api keys for authentication](https://bugzilla.mozilla.org/show_bug.cgi?id=1045145)
