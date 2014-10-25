@@ -245,6 +245,8 @@ BzDeck uses Bugzilla's [REST API](https://wiki.mozilla.org/Bugzilla:REST_API) an
 
 * [Bug 805770 - Add keywords to /config output](https://bugzilla.mozilla.org/show_bug.cgi?id=805770) — Unresolved
 * [Bug 909055 - Field name mismatch in history: group vs groups](https://bugzilla.mozilla.org/show_bug.cgi?id=909055) — Unresolved, a workaround available
+* [Bug 1032307 - Bugzfeed update command returns a wrong date format](https://bugzilla.mozilla.org/show_bug.cgi?id=1032307) — Unresolved, a workaround available
+* [Bug 1078009 - Changes/history now include some wrong field names](https://bugzilla.mozilla.org/show_bug.cgi?id=1078009) — Unresolved
 
 ### Enhancement requests
 
