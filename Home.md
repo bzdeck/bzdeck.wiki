@@ -15,6 +15,19 @@ This release is at an **early stage** of the project. The features, performance,
 * **Quick Search**: Find a right bug as you type.
 * **Settings**: Choose your preferred theme, timezone, font, sort order of comments, and more.
 
+Upcoming major features:
+
+* Notification Center
+* Smart and powerful search
+* Bug editor & reporter
+* Component watching & saved search
+* Markdown support
+* Attachment browser
+* Onlne storage service integration
+* Offline support
+* Personal dashboard
+* Sync
+
 See [our issue tracker](https://github.com/kyoshino/bzdeck/labels/enhancement) for our future plans.
 
 # Background
