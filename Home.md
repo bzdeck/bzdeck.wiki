@@ -11,13 +11,13 @@ This release is at an **early stage** of the project. The features, performance,
 * **Easy Comments & Uploads**: You can post a comment to a bug without page refresh. You can also attach multiple files by selecting them or dragging & dropping files, text or link. Attachments can be uploaded in parallel to save your time. Bugs opened in tabs are updated realtime so you no longer have to worry about mid-air collisions.
 * **Mobile support**: BzDeck runs on the mobile and tablet versions of Firefox. You can also install the app to your desktop, Android or [Firefox OS](http://www.mozilla.org/en-US/firefox/os/) device as a standalone app.
 * **Browser**: With an Ajaxy UI, now you can browse bugs without having to leave your search results.
-* **Starring bugs**: Keep your favourite bugs.
+* **Starring bugs**: Keep your favorite bugs.
 * **Quick Search**: Find a right bug as you type.
 * **Settings**: Choose your preferred theme, time zone, font, sort order of comments, and more.
 
-Upcoming major features:
+A bunch of exciting features are planned, including:
 
-* Notification Centre
+* Notification Center
 * Smart and powerful search
 * Bug editor & reporter
 * Component watching & saved search
