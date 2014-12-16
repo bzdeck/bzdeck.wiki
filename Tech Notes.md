@@ -10,7 +10,7 @@ This article describes some technical background of [BzDeck](https://github.com/
 * Accessibility: complete WAI-ARIA support, comprehensive keyboard shortcuts
 * Localization (l10n) and Internationalization (i18n)
 * Enhanced usability: Ajaxy modern UI, attaching files with drag &amp; drop, push notifications, "mid-air collision" prevention
-* Complete wish list can be found on our [issue tracker](https://github.com/kyoshino/bzdeck/issues)
+* Complete wish list can be found on our [issue tracker](https://github.com/kyoshino/bzdeck/labels/enhancement)
 
 # Under the Hood
 
