@@ -180,14 +180,17 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [IndexedDB](https://developer.mozilla.org/en-US/docs/IndexedDB) — Firefox 4 — BzDeck uses `IDBObjectStore.mozGetAll` for a great performance. This undocumented method is being standardized.
 * [WebSockets](https://developer.mozilla.org/en-US/docs/WebSockets) — Firefox 4 — Supports [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem).
 * [`URL.createObjectURL`](https://developer.mozilla.org/en-US/docs/Web/API/URL.createObjectURL) — Firefox 4
+* [HTTP Strict Transport Security](https://developer.mozilla.org/en-US/docs/Web/Security/HTTP_strict_transport_security) — Firefox 4
 * [Touch events](https://developer.mozilla.org/en-US/docs/Web/Guide/Events/Touch_events) — Firefox 6 on Android — Enables swipe browsing.
 * [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Using_full_screen_mode) — Firefox 9
+* [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/Guide/User_experience/Using_the_Page_Visibility_API) — Firefox 10 — Stop the datetime updater when the document is not visible.
 * [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, non-standard — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
 * [`Blob`](https://developer.mozilla.org/en-US/docs/Web/API/Blob) constructor — Firefox 13 — Attach files.
 * [Web Activities](https://developer.mozilla.org/en-US/docs/WebAPI/Web_Activities) — Firefox OS — Lets users open external Bugzilla links with BzDeck.
 * [Microdata API](https://bugzilla.mozilla.org/show_bug.cgi?id=591467) — Firefox 16 — Manipulates Schema.org data.
 * [Notifications](https://developer.mozilla.org/en-US/docs/Web/API/Notification) — Firefox 22 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
 * [`template`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) element — Web Components, Firefox 22
+* [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/Security/CSP) — Firefox 23 (updated)
 * [`URL`](https://developer.mozilla.org/en-US/docs/Web/API/URL.URL) constructor — Firefox 26
 * [`URLSearchParams`](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams) — Firefox 29
 * [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/kyoshino/flaretail.js/blob/master/scripts/flaretail.widget.js) library including tabs, grids, menus, trees and scrollbars. While some widgets have been added to HTML5, WAI-ARIA-driven widgets give us maximum flexibility in design and control.
@@ -197,7 +200,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 * [SVG](https://developer.mozilla.org/en-US/docs/Web/) — Firefox 1.5 — For vector icons.
 * [Navigation Timing API](https://developer.mozilla.org/en-US/docs/Navigation_timing) — Firefox 7
-* [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/Guide/User_experience/Using_the_Page_Visibility_API) — Firefox 10
 * [Vibration API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/Vibration) — Firefox 11 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
 * [Network Information API](https://developer.mozilla.org/en-US/docs/Web/API/Network_Information_API) — Firefox 12 — If user is on a broadband connection, an option to download all data could be offered
 * [FileHandle API](https://developer.mozilla.org/en-US/docs/WebAPI/FileHandle) — Firefox 15
@@ -205,7 +207,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
 * [Clipboard API](https://developer.mozilla.org/en-US/docs/Web/API/ClipboardEvent.clipboardData) — Firefox 22 — The click-to-copy support is not implemented yet.
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
-* [Content Security Policy](https://developer.mozilla.org/en-US/docs/Security/CSP) — Firefox 23 (updated)
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
 * [ServiceWorker API](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorker_API) — Firefox future — A better offline experience?
 * Other [WebAPIs](https://developer.mozilla.org/en-US/docs/WebAPI) if possible
