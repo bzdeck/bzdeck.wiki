@@ -36,7 +36,7 @@ This project was originally started in 2006 but later has been interrupted for y
 
 # Getting Started
 
-As BzDeck leverages the latest technologies as described above, it requires [Firefox Nightly](http://nightly.mozilla.org/) to run. BzDeck integrates the latest [Bugzilla REST API](https://wiki.mozilla.org/Bugzilla:REST_API) so you need an account of [Mozilla's Bugzilla instance](https://bugzilla.mozilla.org/).
+As BzDeck leverages the latest technologies as described above, it requires [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) or [Firefox Nightly](http://nightly.mozilla.org/) to run. BzDeck integrates the latest [Bugzilla REST API](https://wiki.mozilla.org/Bugzilla:REST_API) so you need an account of [Mozilla's Bugzilla instance](https://bugzilla.mozilla.org/).
 
 Visit [bzdeck.com](https://www.bzdeck.com/) to sign in today. We welcome your feedback!
 
