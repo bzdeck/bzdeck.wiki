@@ -28,7 +28,7 @@ When BzDeck retrieves bugs, Ajax requests will be directly sent from your browse
 
 ### Does BzDeck work on my browser?
 
-As BzDeck actively leverages the latest technologies, the app requires [Firefox Nightly](http://nightly.mozilla.org/) for desktop or mobile to run. The same applies to Firefox OS; BzDeck requires the preview version of Firefox OS based on the latest Nightly build. See [our listing page](https://marketplace.firefox.com/app/bzdeck/) on the Firefox Marketplace for the current baseline.
+As BzDeck actively leverages the latest technologies, the app requires [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) or [Firefox Nightly](http://nightly.mozilla.org/) for desktop or mobile to run. The same applies to Firefox OS; BzDeck requires the preview version of Firefox OS based on the latest Nightly build.
 
 BzDeck doesn't work with other browsers, because it intentionally uses Firefox-specific features for performance, including [`Iterator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Iterator), [`Date.toLocaleFormat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleFormat) and undocumented `IDBObjectStore.mozGetAll`. The main targets of the app are Mozilla developers, so it won't be a problem so far. We'd like to support other browsers in the future.
 
