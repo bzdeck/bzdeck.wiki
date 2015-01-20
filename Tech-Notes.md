@@ -118,10 +118,10 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Shorthand properties in object literals](https://bugzilla.mozilla.org/show_bug.cgi?id=875002) — Firefox 33
 * [Template Literals](https://bugzilla.mozilla.org/show_bug.cgi?id=1024748) — Firefox 33
 * [`Object.assign`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign) — Firefox 34
+* [`Symbol.iterator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol) — Firefox 36
 
 ### Unimplemented
 
-* [Parallel JS](https://bugzilla.mozilla.org/show_bug.cgi?id=801869) — Firefox 25 (currently Nightly only) — Enables multi-threaded script executions.
 * [Method Definitions](https://bugzilla.mozilla.org/show_bug.cgi?id=924672) — Firefox 34
 * [Classes](https://bugzilla.mozilla.org/show_bug.cgi?id=837314) — Firefox future
 * [Modules](https://bugzilla.mozilla.org/show_bug.cgi?id=568953) — Firefox future
