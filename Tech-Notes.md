@@ -67,6 +67,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Iterable `StyleSheetList`](https://bugzilla.mozilla.org/show_bug.cgi?id=738196) — Firefox 31
 * [Iterable `CSSRuleList`](https://bugzilla.mozilla.org/show_bug.cgi?id=995664) — Firefox 32
 * [`Element.matches`](https://developer.mozilla.org/en-US/docs/Web/API/Element.matches) method — Selectors API, unprefixed with Firefox 34
+* `element.style` property accessor — CSSOM extension, Firefox 35
 
 ### Unimplemented
 
@@ -75,6 +76,8 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`CSS.supports`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.supports) — CSSOM, Firefox 23
 * [`navigator.languages`](https://bugzilla.mozilla.org/show_bug.cgi?id=889335) — Firefox 32 — for better l10n
 * [`Element.closest`](https://developer.mozilla.org/en-US/docs/Web/API/Element.closest) — Firefox 35
+* Font Loading API — Firefox 35
+* [`element.scrollIntoView`](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollIntoView) options — Firefox 36
 
 ## JavaScript and ECMAScript
 
@@ -166,8 +169,10 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`page-break-inside`](https://developer.mozilla.org/en-US/docs/Web/CSS/page-break-inside) property — Firefox 19 — Can be used in the Settings page combined with a multi-column layout.
 * [`background-blend-mode`](https://bugzilla.mozilla.org/show_bug.cgi?id=952643) — Firefox 30
 * [`mix-blend-mode`](https://bugzilla.mozilla.org/show_bug.cgi?id=952643) — Firefox 32
-* [`filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) property — Applies a SVG filter
-* [`will-change`](https://bugzilla.mozilla.org/show_bug.cgi?id=961871) property — Firefox future
+* [`filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) property — Firefox 35
+* [`will-change`](https://developer.mozilla.org/en-US/docs/Web/CSS/will-change) property — Firefox 36
+* [`object-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) property — Firefox 36
+* [`display:content`](https://bugzilla.mozilla.org/show_bug.cgi?id=907396) — Firefox 37
 * [`attr`](https://developer.mozilla.org/en-US/docs/Web/CSS/attr) function — Firefox future — the CSS3 syntax allows replacing inline styles with `data` attributes.
 
 ## Misc.
