@@ -168,6 +168,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`mix-blend-mode`](https://bugzilla.mozilla.org/show_bug.cgi?id=952643) — Firefox 32
 * [`filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) property — Applies a SVG filter
 * [`will-change`](https://bugzilla.mozilla.org/show_bug.cgi?id=961871) property — Firefox future
+* [`attr`](https://developer.mozilla.org/en-US/docs/Web/CSS/attr) function — Firefox future — the CSS3 syntax allows replacing inline styles with `data` attributes.
 
 ## Misc.
 
