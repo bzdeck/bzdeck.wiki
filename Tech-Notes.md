@@ -213,6 +213,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
 * [Clipboard API](https://developer.mozilla.org/en-US/docs/Web/API/ClipboardEvent.clipboardData) — Firefox 22 — The click-to-copy support is not implemented yet.
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
+* [Broadcast Channel API](https://developer.mozilla.org/en-US/docs/Web/API/Broadcast_Channel_API) — Firefox 38 — 
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
 * [ServiceWorker API](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorker_API) — Firefox future — A better offline experience?
 * Other [WebAPIs](https://developer.mozilla.org/en-US/docs/WebAPI) if possible
