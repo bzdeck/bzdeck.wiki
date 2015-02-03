@@ -20,7 +20,7 @@ BzDeck searches your user name (email address) against Bugzilla to provide a han
 
 ### Do I have to provide my Bugzilla password?
 
-No. Your email address is enough to retrieve bugs related to you. If you'd like to make changes to bugs, like leaving a comment or attaching files, you have to give BzDeck your Bugzilla Authentication Token instead of your password. It's a part of your Bugzilla login cookies and one of the ways to [authenticate against the Bugzilla API](https://wiki.mozilla.org/Bugzilla:REST_API#with_authentication).
+No. Your email address is enough to retrieve bugs related to you. If you'd like to make changes to bugs, like leaving a comment or attaching files, you have to give BzDeck your [Bugzilla API Key](https://bugzilla.mozilla.org/userprefs.cgi?tab=apikey) to [authenticate against the Bugzilla API](http://bugzilla.readthedocs.org/en/latest/api/core/v1/general.html#authentication).
 
 ### Does BzDeck store my data?
 
