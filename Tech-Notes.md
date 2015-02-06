@@ -255,6 +255,7 @@ BzDeck uses Bugzilla's [REST API](https://wiki.mozilla.org/Bugzilla:REST_API) an
 
 * [Bug 1032307 - Bugzfeed update command returns a wrong date format](https://bugzilla.mozilla.org/show_bug.cgi?id=1032307) — Unresolved, a workaround available
 * [Bug 1078009 - Changes/history now include some wrong field names](https://bugzilla.mozilla.org/show_bug.cgi?id=1078009) — Unresolved
+* [Bug 1079596 - bugzfeed seems broken](https://bugzilla.mozilla.org/show_bug.cgi?id=1079596) — Unresolved
 
 ### Enhancement requests
 
