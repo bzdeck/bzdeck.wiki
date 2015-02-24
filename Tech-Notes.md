@@ -27,6 +27,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [History API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Manipulating_the_browser_history) — Firefox 4 — Together, we make the history.
 * [`navigator.onLine`](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorOnLine.onLine) property — Firefox 4 — Actualy it's not working due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=654579).
 * [`window.postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/window.postMessage) method — Firefox 6 — Used as a [zero timeout](http://dbaron.org/log/20100309-faster-timeouts) to enable multi-threaded script executions.
+* [`HTMLCanvasElement.toBlob`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob) method — Firefox 19
 * [`location.origin`](https://developer.mozilla.org/en-US/docs/Web/API/window.location) property — Firefox 21
 * [`main`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main) element — Firefox 21
 * [`time`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/time) element — Firefox 22
@@ -67,6 +68,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Iterable `StyleSheetList`](https://bugzilla.mozilla.org/show_bug.cgi?id=738196) — Firefox 31
 * [Iterable `CSSRuleList`](https://bugzilla.mozilla.org/show_bug.cgi?id=995664) — Firefox 32
 * [`Element.matches`](https://developer.mozilla.org/en-US/docs/Web/API/Element.matches) method — Selectors API, unprefixed with Firefox 34
+* [`Element.closest`](https://developer.mozilla.org/en-US/docs/Web/API/Element.closest) — Firefox 35
 * `element.style` property accessor — CSSOM extension, Firefox 35
 
 ### Unimplemented
@@ -75,7 +77,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`MouseEvent.buttons`](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent.buttons) property — Firefox 15 — Always `1` on Mac?
 * [`CSS.supports`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.supports) — CSSOM, Firefox 23
 * [`navigator.languages`](https://bugzilla.mozilla.org/show_bug.cgi?id=889335) — Firefox 32 — for better l10n
-* [`Element.closest`](https://developer.mozilla.org/en-US/docs/Web/API/Element.closest) — Firefox 35
 * Font Loading API — Firefox 35
 * [`element.scrollIntoView`](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollIntoView) options — Firefox 36
 
