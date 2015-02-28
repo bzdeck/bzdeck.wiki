@@ -216,7 +216,8 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
 * [Broadcast Channel API](https://developer.mozilla.org/en-US/docs/Web/API/Broadcast_Channel_API) — Firefox 38 — Replace the current message events. 
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
-* [ServiceWorker API](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorker_API) — Firefox future — A better offline experience?
+* [Service Worker API](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorker_API) — Firefox future — A better offline experience?
+* [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) — Firefox future
 * Other [WebAPIs](https://developer.mozilla.org/en-US/docs/WebAPI) if possible
 
 # Dependencies
@@ -244,6 +245,7 @@ Those are our blocker bugs.
 * [Bug 894874 - document.selectedStyleSheetSet erroneously reports empty string](https://bugzilla.mozilla.org/show_bug.cgi?id=894874) — Fixed with Firefox 25, a workaround available
 * [Bug 895223 - Can't JSON stringify a proxy to an array](https://bugzilla.mozilla.org/show_bug.cgi?id=895223) — Unresolved, a workaround available
 * [Bug 895974 - document.firstElementChild is not defined](https://bugzilla.mozilla.org/show_bug.cgi?id=895974) — Fixed with Firefox 25, a workaround available
+* [Bug 927349 - Delay effective start of CSS animations and transitions till after the rendering of their first frame](https://bugzilla.mozilla.org/show_bug.cgi?id=927349) — Fixed with Firefox 37, a performance issue
 * [Bug 988993 - Ion-compile scripts containing arrow functions](https://bugzilla.mozilla.org/show_bug.cgi?id=988993) — Fixed with Firefox 31, a [performance issue](http://www.jandemooij.nl/blog/2014/04/11/fast-arrow-functions-in-firefox-31/)
 * [Bug 989204 - Don't use bound functions for arrow functions](https://bugzilla.mozilla.org/show_bug.cgi?id=989204) — Fixed with Firefox 31, a [performance issue](http://www.jandemooij.nl/blog/2014/04/11/fast-arrow-functions-in-firefox-31/)
 * [Bug 999021 - CSS position:sticky is buggy on B2G/Keon](https://bugzilla.mozilla.org/show_bug.cgi?id=999021) — Unresolved, a workaround available
