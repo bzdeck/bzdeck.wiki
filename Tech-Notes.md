@@ -200,6 +200,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/Security/CSP) — Firefox 23 (updated)
 * [`URL`](https://developer.mozilla.org/en-US/docs/Web/API/URL.URL) constructor — Firefox 26
 * [`URLSearchParams`](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams) — Firefox 29
+* [WOFF 2.0](https://developer.mozilla.org/en-US/docs/Web/Guide/WOFF) — Firefox 35
 * [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/kyoshino/flaretail.js/blob/master/scripts/flaretail.widget.js) library including tabs, grids, menus, trees and scrollbars. While some widgets have been added to HTML5, WAI-ARIA-driven widgets give us maximum flexibility in design and control.
 * [Schema.org](http://schema.org/) (Microdata) — Enables structured data markup.
 
