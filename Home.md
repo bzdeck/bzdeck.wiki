@@ -43,7 +43,7 @@ Visit [bzdeck.com](https://www.bzdeck.com/) to sign in today. We welcome your fe
 # See Also
 
 * [FAQ](https://github.com/kyoshino/bzdeck/wiki/FAQ)
-* [Screenshots](https://www.facebook.com/media/set/?set=a.271135819678801.63434.240285432763840&type=1)
+* [Screenshots](https://www.facebook.com/BzDeck/photos_stream)
 * [Issue and wish list](https://github.com/kyoshino/bzdeck/issues)
 * [Tech Notes](https://github.com/kyoshino/bzdeck/wiki/Tech-Notes)
 * [FlareTail.js](https://github.com/kyoshino/flaretail.js)
