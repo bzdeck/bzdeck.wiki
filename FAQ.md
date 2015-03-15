@@ -16,7 +16,7 @@ No, BzDeck is not affiliated with or endorsed by Mozilla. It's just one of third
 
 ### Why Bzdeck asks my Bugzilla user name?
 
-BzDeck searches your user name (email address) against Bugzilla to provide a handy list of bugs you're involved: CCed, reported, assigned, and QA Contact. See our [screenshots](https://www.facebook.com/media/set/?set=a.271135819678801.63434.240285432763840&type=1) in action. The sign-in process is not a user authentication, thus you don't have to provide your password.
+BzDeck searches your user name (email address) against Bugzilla to provide a handy list of bugs you're involved: CCed, reported, assigned, and QA Contact. See our [screenshots](https://www.facebook.com/BzDeck/photos_stream) in action. The sign-in process is not a user authentication, thus you don't have to provide your password.
 
 ### Do I have to provide my Bugzilla password?
 
