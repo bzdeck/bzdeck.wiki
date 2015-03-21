@@ -1,4 +1,4 @@
-**BzDeck** is a **useful, experimental Bugzilla client** aiming to improve the usability and productivity of the popular bug tracking system from Mozilla, on both **desktop** and **mobile**. BzDeck also demonstrates modern Web standard technologies such as HTML5, CSS3, WAI-ARIA and ECMAScript Harmony.
+**BzDeck** is a **useful, experimental Bugzilla client** aiming to improve the usability and productivity of the popular bug tracking system from Mozilla, on both **desktop** and **mobile**. BzDeck also demonstrates modern Web standard technologies such as HTML5, CSS3, WAI-ARIA 1.1 and ECMAScript 6.
 
 ![BzDeck screenshot](https://pbs.twimg.com/media/BlOQQwjCQAEfB27.png:large)
 
@@ -32,7 +32,7 @@ See [our issue tracker](https://github.com/kyoshino/bzdeck/labels/enhancement) f
 
 # Background
 
-This project was originally started in 2006 but later has been interrupted for years. The recent technology breakthrough enables to build modern Web applications much easier, that made us decide to resume the development. Actually we've rebuilt the app from scratch. Our code uses no JavaScript library because we'd like to take full advantage of those technologies especially [ECMAScript Harmony](https://developer.mozilla.org/en-US/docs/Web/JavaScript/ECMAScript_6_support_in_Mozilla). It's worth mentioning that we also have been inspired by the [Make Bugzilla Pretty Contest](https://wiki.mozilla.org/Bugzilla:Pretty) in 2011.
+This project was originally started in 2006 but later has been interrupted for years. The recent technology breakthrough enables to build modern Web applications much easier, that made us decide to resume the development. Actually we've rebuilt the app from scratch. Our code uses no JavaScript library because we'd like to take full advantage of those technologies especially [ECMAScript 6](https://developer.mozilla.org/en-US/docs/Web/JavaScript/ECMAScript_6_support_in_Mozilla). It's worth mentioning that we also have been inspired by the [Make Bugzilla Pretty Contest](https://wiki.mozilla.org/Bugzilla:Pretty) in 2011.
 
 # Getting Started
 
