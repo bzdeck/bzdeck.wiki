@@ -59,10 +59,13 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`Element.parentElement`](https://developer.mozilla.org/en-US/docs/Web/API/Node.parentElement) property — Firefox 9
 * [`CustomEvent`](https://developer.mozilla.org/en-US/docs/Web/API/CustomEvent) — Firefox 11
 * [`MutationObserver`](https://developer.mozilla.org/en-US/docs/Web/API/MutationObserver) — Firefox 14 — Used to observe item selections on list controls and adjust the height of custom scrollbars.
+* [`MouseEvent.buttons`](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent.buttons) property — Firefox 15
+* [`KeyboardEvent.getModifierState`](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/getModifierState) — Firefox 15
 * [`Element.scrollTopMax`](https://bugzilla.mozilla.org/show_bug.cgi?id=766937) property — Firefox 16
 * [`wheel`](https://developer.mozilla.org/en-US/docs/Web/Reference/Events/wheel) event — Firefox 17
 * [`Element.remove`](https://developer.mozilla.org/en-US/docs/Web/API/ChildNode.remove) method — Firefox 23
 * [`DocumentFragment`](https://developer.mozilla.org/en-US/docs/Web/API/DocumentFragment) constructor — Firefox 24
+* [`KeyboardEvent.key`](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key) — Firefox 29
 * [`Element.getBoxQuads`](https://hacks.mozilla.org/2014/03/introducing-the-getboxquads-api/) method — Firefox 31 — Replaces [`Element.getBoundingClientRect`](https://developer.mozilla.org/en-US/docs/Web/API/Element.getBoundingClientRect)
 * [`CSS.escape`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.escape) — CSSOM, Firefox 31
 * [Iterable `StyleSheetList`](https://bugzilla.mozilla.org/show_bug.cgi?id=738196) — Firefox 31
@@ -70,16 +73,14 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`Element.matches`](https://developer.mozilla.org/en-US/docs/Web/API/Element.matches) method — Selectors API, unprefixed with Firefox 34
 * [`Element.closest`](https://developer.mozilla.org/en-US/docs/Web/API/Element.closest) — Firefox 35
 * `element.style` property accessor — CSSOM extension, Firefox 35
+* [`element.scrollIntoView`](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollIntoView) options — Firefox 36
 
 ### Unimplemented
 
 * [`Element.insertAdjacentHTML`](https://developer.mozilla.org/en-US/docs/Web/API/Element.insertAdjacentHTML) method — Firefox 8
-* [`MouseEvent.buttons`](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent.buttons) property — Firefox 15
 * [`CSS.supports`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.supports) — CSSOM, Firefox 23
-* [`KeyboardEvent.key`](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key) — Firefox 29
 * [`navigator.languages`](https://bugzilla.mozilla.org/show_bug.cgi?id=889335) — Firefox 32 — for better l10n
 * Font Loading API — Firefox 35
-* [`element.scrollIntoView`](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollIntoView) options — Firefox 36
 
 ## JavaScript and ECMAScript
 
