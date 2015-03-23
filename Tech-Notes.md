@@ -74,8 +74,9 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 ### Unimplemented
 
 * [`Element.insertAdjacentHTML`](https://developer.mozilla.org/en-US/docs/Web/API/Element.insertAdjacentHTML) method — Firefox 8
-* [`MouseEvent.buttons`](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent.buttons) property — Firefox 15 — Always `1` on Mac?
+* [`MouseEvent.buttons`](https://developer.mozilla.org/en-US/docs/Web/API/MouseEvent.buttons) property — Firefox 15
 * [`CSS.supports`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.supports) — CSSOM, Firefox 23
+* [`KeyboardEvent.key`](https://developer.mozilla.org/en-US/docs/Web/API/KeyboardEvent/key) — Firefox 29
 * [`navigator.languages`](https://bugzilla.mozilla.org/show_bug.cgi?id=889335) — Firefox 32 — for better l10n
 * Font Loading API — Firefox 35
 * [`element.scrollIntoView`](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollIntoView) options — Firefox 36
