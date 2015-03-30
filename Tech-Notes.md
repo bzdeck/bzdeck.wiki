@@ -21,6 +21,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 ### Implemented
 
 * [Canvas](https://developer.mozilla.org/en-US/docs/HTML/Canvas) — Firefox 1.5 — Used in conjunction with CSS `-moz-element` to draw reordering table columns.
+* [`Element.contentEditable`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement.contentEditable) property — Firefox 3
 * [`hashchange`](https://developer.mozilla.org/en-US/docs/Web/Reference/Events/hashchange) event — Firefox 3.6 — Enables history support.
 * `placeholder` attribute and constraint validation on [forms](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Forms_in_HTML) — Firefox 4
 * [Sections and outlines](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Sections_and_Outlines_of_an_HTML5_document) — Firefox 4
@@ -35,7 +36,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Unimplemented
 
-* [`Element.contentEditable`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement.contentEditable) property — Firefox 3
 * [Online and offline events](https://developer.mozilla.org/en-US/docs/Online_and_offline_events) — Firefox 3 — A possible use case: download new bugs and commit locally edited bugs when going online. This is currently useless on Firefox due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=654579).
 * [App cache](https://developer.mozilla.org/en-US/docs/HTML/Using_the_application_cache) — Firefox 3.5 — This is currently useless on Firefox due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=687758).
 * [Web Workers](https://developer.mozilla.org/en-US/docs/Web/Guide/Performance/Using_web_workers) — Firefox 3.5 — Enables multi-threaded script executions.
