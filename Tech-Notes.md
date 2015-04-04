@@ -203,6 +203,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`URL`](https://developer.mozilla.org/en-US/docs/Web/API/URL.URL) constructor — Firefox 26
 * [`URLSearchParams`](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams) — Firefox 29
 * [WOFF 2.0](https://developer.mozilla.org/en-US/docs/Web/Guide/WOFF) — Firefox 35
+* [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) — Firefox 39
 * [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/kyoshino/flaretail.js) library including tabs, grids, menus, trees and scrollbars. While some widgets have been added to HTML5, WAI-ARIA-driven widgets give us maximum flexibility in design and control.
 * [Schema.org](http://schema.org/) (Microdata) — Enables structured data markup.
 
@@ -218,7 +219,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Clipboard API](https://developer.mozilla.org/en-US/docs/Web/API/ClipboardEvent.clipboardData) — Firefox 22 — The click-to-copy support is not implemented yet.
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
 * [Broadcast Channel API](https://developer.mozilla.org/en-US/docs/Web/API/Broadcast_Channel_API) — Firefox 38 — Replace the current message events. 
-* [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) — Firefox 39
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
 * [Service Worker API](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorker_API) — Firefox future — A better offline experience?
 * Other [WebAPIs](https://developer.mozilla.org/en-US/docs/WebAPI) if possible
