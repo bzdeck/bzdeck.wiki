@@ -10,7 +10,7 @@ This release is at an **early stage** of the project. The features, performance,
 
 * **Personalized Inbox**: You can quickly find bugs related to you with personalized bug lists, which you've been CCed, reported, assigned, QA Contact, mentor and requested a review/info. Bugs with unread changes will be highlighted on your Inbox.
 * **Smart Timeline**: Each bug page in a two pane layout makes it easier to follow the comments and changes while watching the metadata. Media attachments are displayed inline.
-* **Easy Comments & Uploads**: You can post a comment to a bug without page refresh. You can also attach multiple files by selecting them or dragging & dropping files, text or link. Attachments can be uploaded in parallel to save your time. <!-- Bugs opened in tabs are updated realtime so you no longer have to worry about mid-air collisions. -->
+* **Easy Comments & Uploads**: You can post a comment to a bug without page refresh. You can also attach multiple files by selecting them or dragging & dropping files, text or link. Attachments can be uploaded in parallel to save your time.
 * **Mobile support**: BzDeck runs on the mobile and tablet versions of Firefox. You can also install the app to your desktop, Android or [Firefox OS](http://www.mozilla.org/en-US/firefox/os/) device as a standalone app.
 * **Browser**: With an Ajaxy UI, now you can browse bugs without having to leave your search results.
 * **Starring bugs**: Keep your favorite bugs.
