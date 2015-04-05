@@ -29,6 +29,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`navigator.onLine`](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorOnLine.onLine) property — Firefox 4 — Actualy it's not working due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=654579).
 * [`window.postMessage`](https://developer.mozilla.org/en-US/docs/Web/API/window.postMessage) method — Firefox 6 — Used as a [zero timeout](http://dbaron.org/log/20100309-faster-timeouts) to enable multi-threaded script executions.
 * [`HTMLCanvasElement.toBlob`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLCanvasElement/toBlob) method — Firefox 19
+* `sandbox` attbute on the [`iframe`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe) element — Firefox 20 — For attachment browser.
 * [`location.origin`](https://developer.mozilla.org/en-US/docs/Web/API/window.location) property — Firefox 21
 * [`main`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main) element — Firefox 21
 * [`time`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/time) element — Firefox 22
@@ -39,7 +40,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Online and offline events](https://developer.mozilla.org/en-US/docs/Online_and_offline_events) — Firefox 3 — A possible use case: download new bugs and commit locally edited bugs when going online. This is currently useless on Firefox due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=654579).
 * [App cache](https://developer.mozilla.org/en-US/docs/HTML/Using_the_application_cache) — Firefox 3.5 — This is currently useless on Firefox due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=687758).
 * [Web Workers](https://developer.mozilla.org/en-US/docs/Web/Guide/Performance/Using_web_workers) — Firefox 3.5 — Enables multi-threaded script executions.
-* `sandbox` attbute on the [`iframe`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe) element — Firefox 20 — For attachment browser.
 
 ## DOM, CSSOM and Selectors API
 
