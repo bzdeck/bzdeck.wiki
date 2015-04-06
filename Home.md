@@ -27,7 +27,7 @@ A bunch of exciting features are planned, including:
 * Attachment browser
 * Online storage service integration
 * Offline support
-* Personal dashboard
+* Personal and Project Dashboard
 * Sync
 
 See [our issue tracker](https://github.com/kyoshino/bzdeck/labels/enhancement) for our future plans.
