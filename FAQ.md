@@ -50,7 +50,7 @@ Yes, you can get the app from the [Firefox Marketplace](http://mzl.la/BzDeck).
 
 ### Is BzDeck available in my language?
 
-BzDeck currently supports English only, but Localization (l10n) and internationalization (i18n) are planned. The developer of BzDeck is a Japanese guy who is experienced in l10n.
+BzDeck currently supports English only, but Localization (l10n) and internationalization (i18n) are planned. The main developer of BzDeck is a Japanese guy who is experienced in l10n.
 
 ### Is BzDeck available for my Bugzilla instance?
 
