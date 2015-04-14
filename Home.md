@@ -48,7 +48,7 @@ Visit [bzdeck.com](https://www.bzdeck.com/) to sign in today. We welcome your fe
 * [Screenshots](https://www.facebook.com/BzDeck/photos_stream)
 * [Issue and wish list](https://github.com/bzdeck/bzdeck/issues)
 * [Tech Notes](https://github.com/bzdeck/bzdeck/wiki/Tech-Notes)
-* [FlareTail.js](https://github.com/britegrid/flaretail.js)
+* [FlareTail.js](https://github.com/bzdeck/flaretail.js)
 
 # Keep in Touch
 
