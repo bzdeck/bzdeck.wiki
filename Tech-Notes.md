@@ -1,4 +1,4 @@
-This article describes some technical background of [BzDeck](https://github.com/kyoshino/bzdeck).
+This article describes some technical background of [BzDeck](https://github.com/bzdeck/bzdeck).
 
 # Challenges
 
@@ -10,11 +10,11 @@ This article describes some technical background of [BzDeck](https://github.com/
 * Accessibility: complete WAI-ARIA support, comprehensive keyboard shortcuts
 * Localization (l10n) and Internationalization (i18n)
 * Enhanced usability: Ajaxy modern UI, attaching files with drag &amp; drop, push notifications, "mid-air collision" prevention
-* Complete wish list can be found on our [issue tracker](https://github.com/kyoshino/bzdeck/labels/enhancement)
+* Complete wish list can be found on our [issue tracker](https://github.com/bzdeck/bzdeck/labels/enhancement)
 
 # Under the Hood
 
-So, what makes BzDeck awesome? Here's a comprehensive list of what and how modern Web technologies are implemented in the demonstrating BzDeck app and the underlying [FlareTail.js](https://github.com/kyoshino/flaretail.js) library.
+So, what makes BzDeck awesome? Here's a comprehensive list of what and how modern Web technologies are implemented in the demonstrating BzDeck app and the underlying [FlareTail.js](https://github.com/bzdeck/flaretail.js) library.
 
 ## HTML5
 
@@ -205,7 +205,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`URLSearchParams`](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams) — Firefox 29
 * [WOFF 2.0](https://developer.mozilla.org/en-US/docs/Web/Guide/WOFF) — Firefox 35
 * [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) — Firefox 39
-* [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/kyoshino/flaretail.js) library including tabs, grids, menus, trees and scrollbars. While some widgets have been added to HTML5, WAI-ARIA-driven widgets give us maximum flexibility in design and control.
+* [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/bzdeck/flaretail.js) library including tabs, grids, menus, trees and scrollbars. While some widgets have been added to HTML5, WAI-ARIA-driven widgets give us maximum flexibility in design and control.
 * [Schema.org](http://schema.org/) (Microdata) — Enables structured data markup.
 
 ### Unimplemented
