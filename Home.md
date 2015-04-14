@@ -30,7 +30,7 @@ A bunch of exciting features are planned, including:
 * Personal and Project Dashboard
 * Sync
 
-See [our issue tracker](https://github.com/kyoshino/bzdeck/labels/enhancement) for our future plans.
+See [our issue tracker](https://github.com/bzdeck/bzdeck/labels/enhancement) for our future plans.
 
 # Background
 
@@ -44,11 +44,11 @@ Visit [bzdeck.com](https://www.bzdeck.com/) to sign in today. We welcome your fe
 
 # See Also
 
-* [FAQ](https://github.com/kyoshino/bzdeck/wiki/FAQ)
+* [FAQ](https://github.com/bzdeck/bzdeck/wiki/FAQ)
 * [Screenshots](https://www.facebook.com/BzDeck/photos_stream)
-* [Issue and wish list](https://github.com/kyoshino/bzdeck/issues)
-* [Tech Notes](https://github.com/kyoshino/bzdeck/wiki/Tech-Notes)
-* [FlareTail.js](https://github.com/kyoshino/flaretail.js)
+* [Issue and wish list](https://github.com/bzdeck/bzdeck/issues)
+* [Tech Notes](https://github.com/bzdeck/bzdeck/wiki/Tech-Notes)
+* [FlareTail.js](https://github.com/bzdeck/flaretail.js)
 
 # Keep in Touch
 
