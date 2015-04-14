@@ -4,7 +4,7 @@ BzDeck is an experimental Web application in the form of a Bugzilla client. It a
 
 ### What features are in BzDeck?
 
-BzDeck provides a handy list of bugs related to you, smart timeline, Ajaxy bug browser, quick search, mobile support and more. See our [introduction](https://github.com/kyoshino/bzdeck/wiki) for more details on the features, wish list, and under the hood.
+BzDeck provides a handy list of bugs related to you, smart timeline, Ajaxy bug browser, quick search, mobile support and more. See our [introduction](https://github.com/bzdeck/bzdeck/wiki) for more details on the features, wish list, and under the hood.
 
 ### What's the difference from other Bugzilla clients?
 
@@ -42,7 +42,7 @@ Offline browsing was in an earlier version of BzDeck but has been disabled due t
 
 ### Is BzDeck available for free?
 
-Yes. In the future, we might have an affordable [premium version](https://github.com/kyoshino/bzdeck/issues/261) in order to cover our hosting, domain and SSL certificate costs, but anyway we have no plan to monetize the app.
+Yes. In the future, we might have an affordable [premium version](https://github.com/bzdeck/bzdeck/issues/261) in order to cover our hosting, domain and SSL certificate costs, but anyway we have no plan to monetize the app.
 
 ### Is BzDeck available from The Firefox Marketplace?
 
@@ -62,11 +62,11 @@ We have our basic privacy policy in the [Firefox Marketplace](https://marketplac
 
 ### Where can I find the source of BzDeck?
 
-The source code can be found on [GitHub](https://github.com/kyoshino/bzdeck).
+The source code can be found on [GitHub](https://github.com/bzdeck/bzdeck).
 
 ### What kind of technologies are used in BzDeck?
 
-See our [Tech Notes](https://github.com/kyoshino/bzdeck/wiki/Tech-Notes) for details.
+See our [Tech Notes](https://github.com/bzdeck/bzdeck/wiki/Tech-Notes) for details.
 
 ### The user interface is awkward. The performance is terrible.
 
