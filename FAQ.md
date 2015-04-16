@@ -12,7 +12,7 @@ First of all, BzDeck is a Web application. It makes the best use of modern Web t
 
 ### Is BzDeck a Mozilla project?
 
-No, BzDeck is not affiliated with or endorsed by Mozilla. It's just one of third-party Bugzilla clients, not a prototype of a future version of Bugzilla. We thank Mozilla Labs for Keon, a [Firefox OS developer phone](https://marketplace.firefox.com/developers/dev_phone), that they gave us as part of the [HTML5 app porting program](https://hacks.mozilla.org/2013/09/calling-all-app-ports/).
+No, BzDeck is not affiliated with or endorsed by Mozilla. It's just one of third-party Bugzilla clients, not a prototype of a future version of Bugzilla. We thank Mozilla for Keon and Flame, [Firefox OS developer phones](https://developer.mozilla.org/en-US/Firefox_OS/Phone_guide) we have received for free.
 
 ### Why Bzdeck asks my Bugzilla user name?
 
