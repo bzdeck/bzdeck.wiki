@@ -79,6 +79,7 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 [Version 2, proposal]
 
 * Previously a star was an annotation of each bug. Version 2 makes it a subscription type so we can manage tags and saved searches in the same way. This change removes the capability of adding a star to each comment.
+* In the future, we can hopefully remove this local dataset and sync the subscription list between multiple devices using the Bugzilla API, if the API allows to update the user's saved search list. Currently it's a read-only list provided by the [`user`](http://bugzilla.readthedocs.org/en/latest/api/core/v1/user.html#get-user) method.
 
 ```js
 [
