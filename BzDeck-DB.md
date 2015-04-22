@@ -7,6 +7,8 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 
 ## bugzilla
 
+[Version 1]
+
 * The config can be found at [/bzapi/configuration](https://bugzilla.mozilla.org/bzapi/configuration). Not yet available in the native REST API.
 * URLs including API endpoints are subject to change, so those should not be saved, rather be in the code.
 
@@ -24,6 +26,8 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 ```
 
 ## accounts
+
+[Version 1]
 
 * The name (email address) can be used with multiple Bugzilla instances so it's not unique. A host+name combination should be unique.
 * The key will be auto increment (use the `autoIncrement` flag).
@@ -52,6 +56,8 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 
 ## bugs
 
+[Version 1]
+
 * The content of bugs can be different depending on user's privilege. That's why bugs belong to each account, not to the instance.
 * Annotations are prefixed with `_` and subject to sync.
 
@@ -68,7 +74,38 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 ]
 ```
 
+## subscriptions
+
+[Version 2, proposal]
+
+* Previously a star was an annotation of each bug. Version 2 makes it a subscription type so we can manage tags and saved searches in the same way. This change removes the capability of adding a star to each comment.
+
+```js
+[
+  {
+    'id': 1, // inline key
+    'type': 'star', // The star-typed subscription cannot be removed by the user
+    // 'label': 'Star', // The label is defined and later localized in the code
+    'ids': new Set([1157405, 504937, ...]),
+  },
+  {
+    'id': 1429739599732, // Date.now()
+    'type': 'tag', // A tag is an ID-based, user-defined subscription similar to the Star subscription
+    'label': 'Site Compatibility',
+    'ids': new Set([1102219, 1083498, ...]),
+  },
+  {
+    'id': 1429740096551, // Date.now()
+    'type': 'search', // A saved search is query-based subscription
+    'label': 'Site Compatibility bugs',
+    'query': new Map([['product', 'core'], ['keywords', 'site-compat']]),
+  },
+]
+```
+
 ## users
+
+[Version 1]
 
 * Annotations are prefixed with `_` and subject to sync.
 
@@ -85,6 +122,8 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
 ```
 
 ## prefs
+
+[Version 1]
 
 * Users may want to have different preferences per account, depending on how they are working with that Bugzilla instance.
 * This object store will be subject to sync.
