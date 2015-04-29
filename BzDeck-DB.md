@@ -67,8 +67,9 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
     'id': 952880, // inline key
     'summary': 'Deploy production change notification system',
     ...
-    '_starred_comments': [7509603, ...],
-    '_collapsed_comments': [8224474, ...],
+    '_tags': new Set(['compatibility', 'gaia']), // DB Version 2
+    '_starred_comments': new Set([7509603, ...]),
+    '_collapsed_comments': new Set([8224474, ...]),
     '_last_viewed_time': 1396191070393,  // Used to mark unread comments
   },
 ]
@@ -87,13 +88,11 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
     'id': 1, // inline key
     'type': 'star', // The star-typed subscription cannot be removed by the user
     // 'label': 'Star', // The label is defined and later localized in the code
-    'ids': new Set([1157405, 504937, ...]),
   },
   {
     'id': 1429739599732, // Date.now()
     'type': 'tag', // A tag is an ID-based, user-defined subscription similar to the Star subscription
     'label': 'Site Compatibility',
-    'ids': new Set([1102219, 1083498, ...]),
   },
   {
     'id': 1429740096551, // Date.now()
