@@ -67,9 +67,9 @@ The design of the new BzDeck key-value store ([IndexedDB](https://developer.mozi
     'id': 952880, // inline key
     'summary': 'Deploy production change notification system',
     ...
-    '_tags': new Set(['compatibility', 'gaia']), // DB Version 2
-    '_starred_comments': new Set([7509603, ...]),
-    '_collapsed_comments': new Set([8224474, ...]),
+    '_tags': new Set(['compatibility', 'gaia']),
+    '_starred': true, // Previously this was the Set-typed _starred_comments property
+    '_unread': false,
     '_last_viewed_time': 1396191070393,  // Used to mark unread comments
   },
 ]
