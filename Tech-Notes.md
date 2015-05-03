@@ -235,25 +235,25 @@ We've got a Geeksphone Keon [Firefox OS Developer Preview Phone](https://marketp
 
 Those are our blocker bugs.
 
-* [Bug 654579 - navigator.onLine status for Offline Applications](https://bugzilla.mozilla.org/show_bug.cgi?id=654579) — Unresolved
-* [Bug 687758 - Any cross-origin requests fail if instantiated from offline cache even while online](https://bugzilla.mozilla.org/show_bug.cgi?id=687758) — Unresolved
-* [Bug 706209 - have a way to style the selection in inactive windows (apply ::-moz-selection or add similar but different way)](https://bugzilla.mozilla.org/show_bug.cgi?id=706209) — Unresolved
+* [Bug 654579 - navigator.onLine status for Offline Applications](https://bugzilla.mozilla.org/show_bug.cgi?id=654579) — **Unresolved**
+* [Bug 687758 - Any cross-origin requests fail if instantiated from offline cache even while online](https://bugzilla.mozilla.org/show_bug.cgi?id=687758) — **Unresolved**
+* [Bug 706209 - have a way to style the selection in inactive windows (apply ::-moz-selection or add similar but different way)](https://bugzilla.mozilla.org/show_bug.cgi?id=706209) — **Unresolved**
 * [Bug 739396 - The CSS rule "-moz-user-select: none" no longer disables text selection when using "Ctrl+a".](https://bugzilla.mozilla.org/show_bug.cgi?id=739396) — Fixed with Firefox 35, a workaround available
-* [Bug 756364 - onoffline and ononline events should fire when connection status changes](https://bugzilla.mozilla.org/show_bug.cgi?id=756364) — Unresolved
-* [Bug 779324 - Fullscreen requests from touch events are denied](https://bugzilla.mozilla.org/show_bug.cgi?id=779324) - Unresolved, breaks fullscreen support, a workaround available
-* [Bug 781982 - IndexedDB does not function in private browsing mode](https://bugzilla.mozilla.org/show_bug.cgi?id=781982) - Unresolved
+* [Bug 756364 - onoffline and ononline events should fire when connection status changes](https://bugzilla.mozilla.org/show_bug.cgi?id=756364) — **Unresolved**
+* [Bug 779324 - Fullscreen requests from touch events are denied](https://bugzilla.mozilla.org/show_bug.cgi?id=779324) - **Unresolved**, breaks fullscreen support, a workaround available
+* [Bug 781982 - IndexedDB does not function in private browsing mode](https://bugzilla.mozilla.org/show_bug.cgi?id=781982) - **Unresolved**
 * [Bug 827346 - indexedDB is deactivated in WebAppRT](https://bugzilla.mozilla.org/show_bug.cgi?id=827346) — Fixed with Firefox 25
-* [Bug 837961 - Add support for IANA time zone names to internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837961) — Unresolved
-* [Bug 874580 - IonMonkey: Optimize for .. of](https://bugzilla.mozilla.org/show_bug.cgi?id=874580) — Unresolved, a performance issue
+* [Bug 837961 - Add support for IANA time zone names to internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837961) — **Unresolved**
+* [Bug 874580 - IonMonkey: Optimize for .. of](https://bugzilla.mozilla.org/show_bug.cgi?id=874580) — **Unresolved**, a performance issue
 * [Bug 894874 - document.selectedStyleSheetSet erroneously reports empty string](https://bugzilla.mozilla.org/show_bug.cgi?id=894874) — Fixed with Firefox 25, a workaround available
-* [Bug 895223 - Can't JSON stringify a proxy to an array](https://bugzilla.mozilla.org/show_bug.cgi?id=895223) — Unresolved, a workaround available
+* [Bug 895223 - Can't JSON stringify a proxy to an array](https://bugzilla.mozilla.org/show_bug.cgi?id=895223) — **Unresolved**, a workaround available
 * [Bug 895974 - document.firstElementChild is not defined](https://bugzilla.mozilla.org/show_bug.cgi?id=895974) — Fixed with Firefox 25, a workaround available
 * [Bug 927349 - Delay effective start of CSS animations and transitions till after the rendering of their first frame](https://bugzilla.mozilla.org/show_bug.cgi?id=927349) — Fixed with Firefox 37, a performance issue
 * [Bug 988993 - Ion-compile scripts containing arrow functions](https://bugzilla.mozilla.org/show_bug.cgi?id=988993) — Fixed with Firefox 31, a [performance issue](http://www.jandemooij.nl/blog/2014/04/11/fast-arrow-functions-in-firefox-31/)
 * [Bug 989204 - Don't use bound functions for arrow functions](https://bugzilla.mozilla.org/show_bug.cgi?id=989204) — Fixed with Firefox 31, a [performance issue](http://www.jandemooij.nl/blog/2014/04/11/fast-arrow-functions-in-firefox-31/)
-* [Bug 999021 - CSS position:sticky is buggy on B2G/Keon](https://bugzilla.mozilla.org/show_bug.cgi?id=999021) — Unresolved, a workaround available
+* [Bug 999021 - CSS position:sticky is buggy on B2G/Keon](https://bugzilla.mozilla.org/show_bug.cgi?id=999021) — **Unresolved**, a workaround available
 * [Bug 1089095 - CSS transition is interrupted](https://bugzilla.mozilla.org/show_bug.cgi?id=1089095) — Fixed with Firefox 37?
-* [Bug 1160418 - B2G: MouseEvent.buttons now returns 0 instead of 1](https://bugzilla.mozilla.org/show_bug.cgi?id=1160418) — Unresolved, a workaround available
+* [Bug 1160418 - B2G: MouseEvent.buttons now returns 0 instead of 1](https://bugzilla.mozilla.org/show_bug.cgi?id=1160418) — **Unresolved**, a workaround available
 
 ## Bugzilla API
 
@@ -261,9 +261,9 @@ BzDeck uses Bugzilla's [REST API](https://wiki.mozilla.org/Bugzilla:REST_API) an
 
 ### Known bugs affecting BzDeck
 
-* [Bug 1032307 - Bugzfeed update command returns a wrong date format](https://bugzilla.mozilla.org/show_bug.cgi?id=1032307) — Unresolved, a workaround available
-* [Bug 1078009 - Changes/history now include some wrong field names](https://bugzilla.mozilla.org/show_bug.cgi?id=1078009) — Unresolved
-* [Bug 1079596 - bugzfeed seems broken](https://bugzilla.mozilla.org/show_bug.cgi?id=1079596) — Unresolved
+* [Bug 1032307 - Bugzfeed update command returns a wrong date format](https://bugzilla.mozilla.org/show_bug.cgi?id=1032307) — **Unresolved**, a workaround available
+* [Bug 1078009 - Changes/history now include some wrong field names](https://bugzilla.mozilla.org/show_bug.cgi?id=1078009) — **Unresolved**, a workaround available
+* [Bug 1079596 - bugzfeed seems broken](https://bugzilla.mozilla.org/show_bug.cgi?id=1079596) — **Unresolved**
 
 ### Enhancement requests
 
