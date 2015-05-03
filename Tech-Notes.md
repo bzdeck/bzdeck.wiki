@@ -253,6 +253,7 @@ Those are our blocker bugs.
 * [Bug 989204 - Don't use bound functions for arrow functions](https://bugzilla.mozilla.org/show_bug.cgi?id=989204) — Fixed with Firefox 31, a [performance issue](http://www.jandemooij.nl/blog/2014/04/11/fast-arrow-functions-in-firefox-31/)
 * [Bug 999021 - CSS position:sticky is buggy on B2G/Keon](https://bugzilla.mozilla.org/show_bug.cgi?id=999021) — Unresolved, a workaround available
 * [Bug 1089095 - CSS transition is interrupted](https://bugzilla.mozilla.org/show_bug.cgi?id=1089095) — Fixed with Firefox 37?
+* [Bug 1160418 - B2G: MouseEvent.buttons now returns 0 instead of 1](https://bugzilla.mozilla.org/show_bug.cgi?id=1160418) — Unresolved, a workaround available
 
 ## Bugzilla API
 
