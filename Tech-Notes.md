@@ -121,14 +121,15 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) — Firefox 29
 * [Internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837963) — Firefox 29 — Still waiting for the [time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961) to implement timezone options.
 * [Array comprehensions](https://bugzilla.mozilla.org/show_bug.cgi?id=979865) — ES6 compliant with Firefox 30 — Replaces [`Array.map`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) and [`Array.filter`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter).
-* [Shorthand properties in object literals](https://bugzilla.mozilla.org/show_bug.cgi?id=875002) — Firefox 33
+* [Object initializer: shorthand property names](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer#Property_definitions) — Firefox 33
+* [Object initializer: computed property names](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer#Computed_property_names) — Firefox 34
 * [Template Literals](https://bugzilla.mozilla.org/show_bug.cgi?id=1024748) — Firefox 33
 * [`Object.assign`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign) — Firefox 34
 * [`Symbol.iterator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol) — Firefox 36
 
 ### Unimplemented
 
-* [Method Definitions](https://bugzilla.mozilla.org/show_bug.cgi?id=924672) — Firefox 34
+* [Object initializer: shorthand method names](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer#Method_definitions) — Firefox 34
 * [Classes](https://bugzilla.mozilla.org/show_bug.cgi?id=837314) — Firefox future
 * [Modules](https://bugzilla.mozilla.org/show_bug.cgi?id=568953) — Firefox future
 
