@@ -1,6 +1,6 @@
 **BzDeck** is a **useful, experimental Bugzilla client** aiming to improve the usability and productivity of the popular bug tracking system from Mozilla, on both **desktop** and **mobile**, by bringing various UX enhancements. BzDeck also demonstrates modern Web standard technologies such as HTML5, CSS3, WAI-ARIA 1.1 and ECMAScript 6.
 
-We bring Bugzilla to the 21st century.
+We bring Bugzilla to the 21st century!
 
 ![BzDeck screenshot](https://pbs.twimg.com/media/BlOQQwjCQAEfB27.png:large)
 
@@ -13,7 +13,7 @@ This release is at an **early stage** of the project. The features, performance,
 * **Easy comments & uploads**: You can post a comment to a bug without page refresh. You can also attach multiple files by selecting them or dragging & dropping files, text or link. Attachments can be uploaded in parallel to save your time.
 * **Mobile support**: BzDeck runs on the mobile and tablet versions of Firefox. You can also install the app to your desktop, Android or [Firefox OS](http://www.mozilla.org/en-US/firefox/os/) device as a standalone app.
 * **Attachment browser**: You can now spot attached files at a glance with the enhanced UI and colored Patch Viewer.
-* **Easy Browsing**: With an Ajaxy UI, now you can browse bugs without having to leave your search results.
+* **Easy browsing**: With an Ajaxy UI, now you can browse bugs without having to leave your search results.
 * **Starring bugs**: Keep your favorite bugs.
 * **Quick Search**: Find a right bug as you type.
 * **Settings**: Choose your preferred theme, time zone, font, sort order of comments, and more.
