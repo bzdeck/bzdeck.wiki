@@ -2,7 +2,7 @@ This article describes some technical background of [BzDeck](https://github.com/
 
 # Challenges
 
-* Making the most of modern Web standards: CSS3, DOM4, HTML5 and ECMAScript 6
+* Making the most of modern Web standards: HTML5, WAI-ARIA 1.1, Microdata, CSS3, DOM4, ECMAScript 6, Web Components and more
 * No third-party frameworks nor polyfills
 * Mobile support: touch friendly UI and swipe browsing for Android phones and tablets as well as [Firefox OS](https://developer.mozilla.org/en-US/Firefox_OS) phones
 * Offline support: App Cache, IndexedDB, etc.
