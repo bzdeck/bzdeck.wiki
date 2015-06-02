@@ -179,6 +179,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`object-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) property — Firefox 36
 * [`display:content`](https://bugzilla.mozilla.org/show_bug.cgi?id=907396) — Firefox 37
 * [`attr`](https://developer.mozilla.org/en-US/docs/Web/CSS/attr) function — Firefox future — the CSS3 syntax allows replacing inline styles with `data` attributes.
+* [`:has`](https://bzdeck.com/bug/418039) pseudo class
 
 ## Misc.
 
