@@ -21,7 +21,6 @@ This release is at an **early stage** of the project. The features, performance,
 
 A bunch of exciting features are planned, including:
 
-* Easier authentication
 * Notification Center
 * Smart and powerful search
 * Bug editor & reporter
@@ -31,6 +30,7 @@ A bunch of exciting features are planned, including:
 * Offline support
 * Personal and Project Dashboard
 * Sync
+* Better accessibility, performance and mobile support
 
 See [our issue tracker](https://github.com/bzdeck/bzdeck/labels/enhancement) for our future plans.
 
