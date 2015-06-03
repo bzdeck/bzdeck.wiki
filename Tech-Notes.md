@@ -167,6 +167,8 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`position:sticky`](https://bugzilla.mozilla.org/show_bug.cgi?id=886646) — Firefox OS 1.3, Firefox 31 for desktop
 * [`box-sizing`](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing) property — Unprefixed with Firefox 29
 * [Variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables) — Firefox 31
+* [`filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) property — Firefox 35
+* [`object-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) property — Firefox 36
 
 ### Unimplemented
 
@@ -174,9 +176,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`page-break-inside`](https://developer.mozilla.org/en-US/docs/Web/CSS/page-break-inside) property — Firefox 19 — Can be used in the Settings page combined with a multi-column layout.
 * [`background-blend-mode`](https://bugzilla.mozilla.org/show_bug.cgi?id=952643) — Firefox 30
 * [`mix-blend-mode`](https://bugzilla.mozilla.org/show_bug.cgi?id=952643) — Firefox 32
-* [`filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) property — Firefox 35
 * [`will-change`](https://developer.mozilla.org/en-US/docs/Web/CSS/will-change) property — Firefox 36
-* [`object-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) property — Firefox 36
 * [`display:content`](https://bugzilla.mozilla.org/show_bug.cgi?id=907396) — Firefox 37
 * [`attr`](https://developer.mozilla.org/en-US/docs/Web/CSS/attr) function — Firefox future — the CSS3 syntax allows replacing inline styles with `data` attributes.
 * [`:has`](https://bugzilla.mozilla.org/show_bug.cgi?id=418039) pseudo class
@@ -207,6 +207,8 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`URL`](https://developer.mozilla.org/en-US/docs/Web/API/URL.URL) constructor — Firefox 26
 * [`URLSearchParams`](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams) — Firefox 29
 * [WOFF 2.0](https://developer.mozilla.org/en-US/docs/Web/Guide/WOFF) — Firefox 35
+* [`MediaDevices.getUserMedia`](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia) — Firefox 36 — Access camera to scan QR code for a seamless sign-in experience on mobile
+* [Broadcast Channel API](https://developer.mozilla.org/en-US/docs/Web/API/Broadcast_Channel_API) — Firefox 38
 * [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) — Firefox 39
 * [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/bzdeck/flaretail.js) library including tabs, grids, menus, trees and scrollbars. While some widgets have been added to HTML5, WAI-ARIA-driven widgets give us maximum flexibility in design and control.
 * [Schema.org](http://schema.org/) (Microdata) — Enables structured data markup.
@@ -221,8 +223,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Social API](https://developer.mozilla.org/en-US/docs/Social_API) — Firefox 17, non-standard — Creates the BzDeck Sidebar.
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
-* [`MediaDevices.getUserMedia`](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia) — Firefox 36 — Access camera to scan [QR code](https://github.com/bzdeck/bzdeck/issues/230)
-* [Broadcast Channel API](https://developer.mozilla.org/en-US/docs/Web/API/Broadcast_Channel_API) — Firefox 38 — Replace the current message events. 
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
 * [Service Worker API](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorker_API) — Firefox future — A better offline experience?
 * Other [WebAPIs](https://developer.mozilla.org/en-US/docs/WebAPI) if possible
