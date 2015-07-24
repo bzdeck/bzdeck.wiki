@@ -24,7 +24,7 @@ No. Your email address is enough to retrieve bugs related to you. If you'd like 
 
 ### Does BzDeck store my data?
 
-When BzDeck retrieves bugs, Ajax requests will be directly sent from your browser to the Bugzilla API server, and downloaded data will be locally stored in your browser using IndexedDB. **Your personal information and credentials will never be sent to the BzDeck server** or any other third parties.
+When you sign into the app, your Bugzilla account name (email address) and API key will be sent from Bugzilla to the BzDeck server through URL parameters as a result of the [Bugzilla Authentication Delegation](http://bugzilla.readthedocs.org/en/latest/integrating/auth-delegation.html) flow, and the information along with your IP address will be logged as part of the server's access log. We will never use or disclose your personally identifiable information to anyone else. You can revoke your API key anytime on [Bugzilla](https://bugzilla.mozilla.org/userprefs.cgi?tab=apikey).
 
 ### Does BzDeck work on my browser?
 
