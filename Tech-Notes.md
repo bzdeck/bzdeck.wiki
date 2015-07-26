@@ -79,8 +79,8 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 * [`Element.insertAdjacentHTML`](https://developer.mozilla.org/en-US/docs/Web/API/Element.insertAdjacentHTML) method — Firefox 8
 * [`CSS.supports`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.supports) — CSSOM, Firefox 23
-* [`navigator.languages`](https://bugzilla.mozilla.org/show_bug.cgi?id=889335) — Firefox 32 — for better l10n
-* Font Loading API — Firefox 35
+* [`navigator.languages`](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/languages) — Firefox 32 — for better l10n
+* [Font Loading API](https://developer.mozilla.org/en-US/docs/Web/API/CSSFontLoading_API) — Firefox 35
 
 ## JavaScript and ECMAScript
 
@@ -124,7 +124,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Array comprehensions](https://bugzilla.mozilla.org/show_bug.cgi?id=979865) — ES6 compliant with Firefox 30 — Replaces [`Array.map`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) and [`Array.filter`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter).
 * [Object initializer: shorthand property names](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer#Property_definitions) — Firefox 33
 * [Object initializer: computed property names](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer#Computed_property_names) — Firefox 34
-* [Template Literals](https://bugzilla.mozilla.org/show_bug.cgi?id=1024748) — Firefox 33
+* [Template Literals](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/template_strings) — Firefox 33
 * [`Object.assign`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign) — Firefox 34
 * [`Symbol.iterator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol) — Firefox 36
 
@@ -174,8 +174,8 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 * [Multi-column layouts](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Using_multi-column_layouts) — Firefox 1.5
 * [`page-break-inside`](https://developer.mozilla.org/en-US/docs/Web/CSS/page-break-inside) property — Firefox 19 — Can be used in the Settings page combined with a multi-column layout.
-* [`background-blend-mode`](https://bugzilla.mozilla.org/show_bug.cgi?id=952643) — Firefox 30
-* [`mix-blend-mode`](https://bugzilla.mozilla.org/show_bug.cgi?id=952643) — Firefox 32
+* [`background-blend-mode`](https://developer.mozilla.org/en-US/docs/Web/CSS/background-blend-mode) — Firefox 30
+* [`mix-blend-mode`](https://developer.mozilla.org/en-US/docs/Web/CSS/mix-blend-mode) — Firefox 32
 * [`will-change`](https://developer.mozilla.org/en-US/docs/Web/CSS/will-change) property — Firefox 36
 * [`display:content`](https://bugzilla.mozilla.org/show_bug.cgi?id=907396) — Firefox 37
 * [`attr`](https://developer.mozilla.org/en-US/docs/Web/CSS/attr) function — Firefox future — the CSS3 syntax allows replacing inline styles with `data` attributes.
@@ -223,6 +223,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Social API](https://developer.mozilla.org/en-US/docs/Social_API) — Firefox 17, non-standard — Creates the BzDeck Sidebar.
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
+* [FileSystem API](https://bugzilla.mozilla.org/show_bug.cgi?id=1164310) — Firefox 42 — Select a directory to upload all files in it.
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
 * [Service Worker API](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorker_API) — Firefox future — A better offline experience?
 * Other [WebAPIs](https://developer.mozilla.org/en-US/docs/WebAPI) if possible
@@ -239,8 +240,8 @@ We've got a Geeksphone Keon [Firefox OS Developer Preview Phone](https://marketp
 
 Those are our blocker bugs.
 
-* [Bug 654579 - navigator.onLine status for Offline Applications](https://bugzilla.mozilla.org/show_bug.cgi?id=654579) — **Unresolved**
-* [Bug 687758 - Any cross-origin requests fail if instantiated from offline cache even while online](https://bugzilla.mozilla.org/show_bug.cgi?id=687758) — **Unresolved**
+* [Bug 654579 - navigator.onLine status for Offline Applications (navigator.onLine always returns true for desktop Firefox unless "work offline" is manually selected)](https://bugzilla.mozilla.org/show_bug.cgi?id=654579) — Fixed with Firefox 41
+* [Bug 687758 - Any cross-origin requests fail if instantiated from offline cache even while online](https://bugzilla.mozilla.org/show_bug.cgi?id=687758) — Fixed with Firefox 37
 * [Bug 706209 - have a way to style the selection in inactive windows (apply ::-moz-selection or add similar but different way)](https://bugzilla.mozilla.org/show_bug.cgi?id=706209) — **Unresolved**
 * [Bug 739396 - The CSS rule "-moz-user-select: none" no longer disables text selection when using "Ctrl+a".](https://bugzilla.mozilla.org/show_bug.cgi?id=739396) — Fixed with Firefox 35, a workaround available
 * [Bug 756364 - onoffline and ononline events should fire when connection status changes](https://bugzilla.mozilla.org/show_bug.cgi?id=756364) — **Unresolved**
@@ -250,7 +251,7 @@ Those are our blocker bugs.
 * [Bug 837961 - Add support for IANA time zone names to internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837961) — **Unresolved**
 * [Bug 874580 - IonMonkey: Optimize for .. of](https://bugzilla.mozilla.org/show_bug.cgi?id=874580) — **Unresolved**, a performance issue
 * [Bug 894874 - document.selectedStyleSheetSet erroneously reports empty string](https://bugzilla.mozilla.org/show_bug.cgi?id=894874) — Fixed with Firefox 25, a workaround available
-* [Bug 895223 - Can't JSON stringify a proxy to an array](https://bugzilla.mozilla.org/show_bug.cgi?id=895223) — **Unresolved**, a workaround available
+* [Bug 895223 - Can't JSON stringify a proxy to an array](https://bugzilla.mozilla.org/show_bug.cgi?id=895223) — Fixed with Firefox 40, a workaround available
 * [Bug 895974 - document.firstElementChild is not defined](https://bugzilla.mozilla.org/show_bug.cgi?id=895974) — Fixed with Firefox 25, a workaround available
 * [Bug 927349 - Delay effective start of CSS animations and transitions till after the rendering of their first frame](https://bugzilla.mozilla.org/show_bug.cgi?id=927349) — Fixed with Firefox 37, a performance issue
 * [Bug 988993 - Ion-compile scripts containing arrow functions](https://bugzilla.mozilla.org/show_bug.cgi?id=988993) — Fixed with Firefox 31, a [performance issue](http://www.jandemooij.nl/blog/2014/04/11/fast-arrow-functions-in-firefox-31/)
@@ -258,6 +259,7 @@ Those are our blocker bugs.
 * [Bug 999021 - CSS position:sticky is buggy on B2G/Keon](https://bugzilla.mozilla.org/show_bug.cgi?id=999021) — **Unresolved**, a workaround available
 * [Bug 1089095 - CSS transition is interrupted](https://bugzilla.mozilla.org/show_bug.cgi?id=1089095) — Fixed with Firefox 37?
 * [Bug 1160418 - B2G: MouseEvent.buttons now returns 0 instead of 1](https://bugzilla.mozilla.org/show_bug.cgi?id=1160418) — **Unresolved**, a workaround available
+* [Bug 1183897 - window.open() doesn't work on Android WebAppRT](https://bugzilla.mozilla.org/show_bug.cgi?id=1183897) — **Unresolved**
 
 ## Bugzilla API
 
@@ -268,8 +270,12 @@ BzDeck uses Bugzilla's [REST API](https://wiki.mozilla.org/Bugzilla:REST_API) an
 * [Bug 1032307 - Bugzfeed update command returns a wrong date format](https://bugzilla.mozilla.org/show_bug.cgi?id=1032307) — **Unresolved**, a workaround available
 * [Bug 1078009 - Changes/history now include some wrong field names](https://bugzilla.mozilla.org/show_bug.cgi?id=1078009) — **Unresolved**, a workaround available
 * [Bug 1079596 - bugzfeed seems broken](https://bugzilla.mozilla.org/show_bug.cgi?id=1079596) — **Unresolved**
+* [Bug 1169040 - Cannot retrieve multiple bugs/users when one or more entries are private or not found](https://bugzilla.mozilla.org/show_bug.cgi?id=1169040) — **Unresolved**
+* [Bug 1169181 - The bug_user_last_visit method returns an empty array for old bugs](https://bugzilla.mozilla.org/show_bug.cgi?id=1169181) — **Unresolved**
 
 ### Enhancement requests
 
 * [Bug 994896 - Add the ability to get comments and attachments using Bug.get](https://bugzilla.mozilla.org/show_bug.cgi?id=994896)
 * [Bug 1051056 - The REST API needs to be versioned so that new changes can be made that do not break compatibility](https://bugzilla.mozilla.org/show_bug.cgi?id=1051056)
+* [Bug 1138772 - Support QR code authentication](https://bugzilla.mozilla.org/show_bug.cgi?id=1138772)
+* [Bug 1175643 - Rewrite auth delegation to use a server-side POST instead of a client-side GET to delegate API Key](https://bugzilla.mozilla.org/show_bug.cgi?id=1175643)
