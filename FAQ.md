@@ -42,7 +42,7 @@ Offline browsing was in an earlier version of BzDeck but has been disabled due t
 
 ### Is BzDeck available for free?
 
-Yes. In the future, we might have an affordable [premium version](https://github.com/bzdeck/bzdeck/issues/261) in order to cover our hosting, domain and SSL certificate costs, but anyway we have no plan to monetize the app.
+Yes. In the future, we might have an affordable [premium version](https://github.com/bzdeck/bzdeck/issues/261) in order to cover our hosting, domain and other costs, but anyway we have no plan to monetize the app. The basic features are always free.
 
 ### Is BzDeck available from The Firefox Marketplace?
 
