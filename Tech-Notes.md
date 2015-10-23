@@ -74,6 +74,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`Element.closest`](https://developer.mozilla.org/en-US/docs/Web/API/Element.closest) — Firefox 35
 * `element.style` property accessor — CSSOM extension, Firefox 35
 * [`element.scrollIntoView`](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollIntoView) options — Firefox 36
+* [Iterable `URLSearchParams`](https://bugzilla.mozilla.org/show_bug.cgi?id=1085284) — Firefox 44
 
 ### Unimplemented
 
