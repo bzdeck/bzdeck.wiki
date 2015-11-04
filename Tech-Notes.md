@@ -38,7 +38,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 ### Unimplemented
 
 * [Online and offline events](https://developer.mozilla.org/en-US/docs/Online_and_offline_events) — Firefox 3 — A possible use case: download new bugs and commit locally edited bugs when going online. This is currently useless on Firefox due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=654579).
-* [App cache](https://developer.mozilla.org/en-US/docs/HTML/Using_the_application_cache) — Firefox 3.5 — This is currently useless on Firefox due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=687758).
 * [Web Workers](https://developer.mozilla.org/en-US/docs/Web/Guide/Performance/Using_web_workers) — Firefox 3.5 — Enables multi-threaded script executions.
 
 ## DOM, CSSOM and Selectors API
@@ -211,6 +210,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`MediaDevices.getUserMedia`](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia) — Firefox 36 — Access camera to scan QR code for a seamless sign-in experience on mobile
 * [Broadcast Channel API](https://developer.mozilla.org/en-US/docs/Web/API/Broadcast_Channel_API) — Firefox 38
 * [Fetch API](https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API) — Firefox 39
+* [Service Worker API](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorker_API) — Firefox 41 — Re-enable the offline support.
 * [Directory Upload API](https://bugzilla.mozilla.org/show_bug.cgi?id=1164310) — Firefox 42 — Select a folder to upload all files in it.
 * [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/bzdeck/flaretail.js) library including tabs, grids, menus, trees and scrollbars. While some widgets have been added to HTML5, WAI-ARIA-driven widgets give us maximum flexibility in design and control.
 * [Schema.org](http://schema.org/) (Microdata) — Enables structured data markup.
@@ -226,7 +226,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
 * [Web Animation API](https://developer.mozilla.org/en-US/docs/Web/API/animation) — Firefox 40 — Replace the CSS-based tricky marquee effect on the threads.
-* [Service Worker API](https://developer.mozilla.org/en-US/docs/Web/API/ServiceWorker_API) — Firefox 41
 * [Permissions API](https://developer.mozilla.org/en-US/docs/Web/API/Permissions_API) — Firefox 43
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
 * Other [WebAPIs](https://developer.mozilla.org/en-US/docs/WebAPI) if possible
