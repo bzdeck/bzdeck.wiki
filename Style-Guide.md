@@ -18,4 +18,17 @@
 
 # CSS
 
+* Use single quotations.
+
 # ECMAScript
+
+* Never use camel case for variables.
+* Use single quotations for strings. Use backticks for [template strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/template_strings). Use double quotations for selectors.
+* Object property names are *not* quoted so [shorthand property names](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer#Property_definitions) can be easily combined.
+
+```js
+// Bad
+let obj = { 'foo': 1, 'bar': 2 };
+// Good
+let obj = { foo: 1, bar: 2 };
+```
