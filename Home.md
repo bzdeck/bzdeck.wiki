@@ -11,10 +11,10 @@ This release is at an **early stage** of the project. The features, performance,
 * **Quick Sign-in**: Thanks to the [Bugzilla Auth Delegation](http://bugzilla.readthedocs.org/en/latest/integrating/auth-delegation.html) and QR code authentication on mobile, you can easily get started with the app.
 * **Personalized Inbox**: Quickly find bugs related to you with personalized bug lists, which you've been CCed, reported, assigned, QA Contact, mentor and requested a review/info. Bugs with unread changes will be highlighted on your Inbox.
 * **Smart timeline**: Each bug page in a two pane layout makes it easier to follow the comments and changes while watching the metadata. Media attachments are displayed inline. Timelines are updated realtime so you don't have to worry about "mid-air collisions", thanks to Bugzilla's Bugzfeed push notification service.
-* **Easy comments & uploads**: Post a comment to a bug without page refresh. You can also attach multiple files by selecting them or dragging & dropping a folder, files, text or link.
+* **Easy comments & uploads**: Post a comment to a bug without page refresh. Attach multiple files by selecting them or dragging & dropping a folder, files, text or link.
 * **Mobile support**: BzDeck runs on the mobile and tablet versions of Firefox. You can also install the app to your desktop, Android or [Firefox OS](http://www.mozilla.org/en-US/firefox/os/) device as a standalone app.
 * **Attachment browser**: Spot attached files at a glance with the enhanced UI and colored Patch Viewer.
-* **Easy browsing**: With an Ajaxy UI, now you can browse bugs without having to leave your search results.
+* **Easy browsing**: With an Ajaxy UI, browse bugs without having to leave your search results.
 * **Starring bugs**: Keep your favorite bugs.
 * **Quick Search**: Find a right bug as you type.
 * **Offline support**: Browse bugs even when your device is not connected to the Internet. We'll provide a richer offline experience in the future.
