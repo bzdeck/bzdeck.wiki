@@ -22,6 +22,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 * [Canvas](https://developer.mozilla.org/en-US/docs/HTML/Canvas) — Firefox 1.5 — Used in conjunction with CSS `-moz-element` to draw reordering table columns.
 * [`Element.contentEditable`](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement.contentEditable) property — Firefox 3
+* [Online and offline events](https://developer.mozilla.org/en-US/docs/Online_and_offline_events) — Firefox 3
 * [`hashchange`](https://developer.mozilla.org/en-US/docs/Web/Reference/Events/hashchange) event — Firefox 3.6 — Enables history support.
 * `placeholder` attribute and constraint validation on [forms](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Forms_in_HTML) — Firefox 4
 * [Sections and outlines](https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/Sections_and_Outlines_of_an_HTML5_document) — Firefox 4
@@ -37,7 +38,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Unimplemented
 
-* [Online and offline events](https://developer.mozilla.org/en-US/docs/Online_and_offline_events) — Firefox 3 — A possible use case: download new bugs and commit locally edited bugs when going online. This is currently useless on Firefox due to a [bug](https://bugzilla.mozilla.org/show_bug.cgi?id=654579).
 * [Web Workers](https://developer.mozilla.org/en-US/docs/Web/Guide/Performance/Using_web_workers) — Firefox 3.5 — Enables multi-threaded script executions.
 
 ## DOM, CSSOM and Selectors API
@@ -199,7 +199,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, non-standard — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
 * [`Blob`](https://developer.mozilla.org/en-US/docs/Web/API/Blob) constructor — Firefox 13 — Attach files.
 * [Web Activities](https://developer.mozilla.org/en-US/docs/WebAPI/Web_Activities) — Firefox OS — Lets users open external Bugzilla links with BzDeck.
-* [Microdata API](https://bugzilla.mozilla.org/show_bug.cgi?id=591467) — Firefox 16 — Manipulates Schema.org data.
 * [Clipboard API](https://developer.mozilla.org/en-US/docs/Web/API/ClipboardEvent.clipboardData) — Firefox 22
 * [Notifications](https://developer.mozilla.org/en-US/docs/Web/API/Notification) — Firefox 22 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
 * [`template`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) element — Web Components, Firefox 22
@@ -225,8 +224,9 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Social API](https://developer.mozilla.org/en-US/docs/Social_API) — Firefox 17, non-standard — Creates the BzDeck Sidebar.
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
-* [Web Animation API](https://developer.mozilla.org/en-US/docs/Web/API/animation) — Firefox 40 — Replace the CSS-based tricky marquee effect on the threads.
 * [Permissions API](https://developer.mozilla.org/en-US/docs/Web/API/Permissions_API) — Firefox 43
+* [Web Animation API](https://developer.mozilla.org/en-US/docs/Web/API/animation) — Firefox future — Replace the CSS-based tricky marquee effect on the threads.
+* [Pointer Events API](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) — Firefox future
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
 * Other [WebAPIs](https://developer.mozilla.org/en-US/docs/WebAPI) if possible
 
