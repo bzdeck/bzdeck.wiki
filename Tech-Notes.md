@@ -5,7 +5,7 @@ This article describes some technical background of [BzDeck](https://github.com/
 * Making the most of modern Web standards: HTML5, WAI-ARIA 1.1, Microdata, CSS3, DOM4, ECMAScript 6, Web Components and more
 * No third-party frameworks nor polyfills
 * Mobile support: touch friendly UI and swipe browsing for Android phones and tablets as well as [Firefox OS](https://developer.mozilla.org/en-US/Firefox_OS) phones
-* Offline support: App Cache, IndexedDB, etc.
+* Offline support: Service Workers, IndexedDB, etc.
 * Performance: asynchronous and multi-process architecture
 * Accessibility: complete WAI-ARIA support, comprehensive keyboard shortcuts
 * Localization (l10n) and Internationalization (i18n)
