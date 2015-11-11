@@ -38,7 +38,7 @@ Yes, BzDeck runs on the mobile and tablet versions of Firefox. You can also inst
 
 ### Does BzDeck work in offline mode?
 
-Offline browsing was in an earlier version of BzDeck but has been disabled due to a [networking bug in Firefox](https://bugzil.la/687758). We'll enable and enhance our offline support once this bug is fixed, as we think it's one of the essential features of BzDeck.
+Yes. You can browse bugs you have already downloaded. We'll deliver a [richer offline experience](https://github.com/bzdeck/bzdeck/issues/228) in the future, including offline bug editing.
 
 ### Is BzDeck available for free?
 
