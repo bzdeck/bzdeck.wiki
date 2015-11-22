@@ -224,7 +224,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Social API](https://developer.mozilla.org/en-US/docs/Social_API) — Firefox 17, non-standard — Creates the BzDeck Sidebar.
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
-* [Permissions API](https://developer.mozilla.org/en-US/docs/Web/API/Permissions_API) — Firefox 43
+* [Permissions API](https://developer.mozilla.org/en-US/docs/Web/API/Permissions_API) — Firefox 45
 * [Web Animation API](https://developer.mozilla.org/en-US/docs/Web/API/animation) — Firefox future — Replace the CSS-based tricky marquee effect on the threads.
 * [Pointer Events API](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) — Firefox future
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
