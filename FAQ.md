@@ -30,7 +30,7 @@ When you sign into the app, your Bugzilla account name (email address) and API k
 
 As BzDeck actively leverages the latest technologies, the app requires [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) or [Firefox Nightly](http://nightly.mozilla.org/) for desktop or mobile to run. The same applies to Firefox OS; BzDeck requires the preview version of Firefox OS based on the latest Nightly build.
 
-BzDeck doesn't work with other browsers, because it intentionally uses Firefox-specific features for performance, including the [`Iterator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Iterator) object, the [`MozScrolledAreaChanged`](https://developer.mozilla.org/en-US/docs/Web/Events/MozScrolledAreaChanged) event, the [`Date.toLocaleFormat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleFormat) method and the undocumented `IDBObjectStore.mozGetAll` method. The main targets of the app are Mozilla developers, so it won't be a problem so far. We'd like to support other browsers in the future.
+BzDeck doesn't work with other browsers, because it intentionally uses Firefox-specific features for performance, including the [`MozScrolledAreaChanged`](https://developer.mozilla.org/en-US/docs/Web/Events/MozScrolledAreaChanged) event and the [`Date.toLocaleFormat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleFormat) method. The main targets of the app are Mozilla developers, so it won't be a problem so far. We'd like to support other browsers in the future.
 
 ### Does BzDeck work on mobile?
 
