@@ -189,7 +189,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Web Workers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers) — Firefox 3.5 — Enable multi-threaded script executions. Read local files for upload; decode attachments; send XHR requests.
 * [File API](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications) — Firefox 3.6 — Attach files.
 * [`X-Frame-Options`](https://developer.mozilla.org/en-US/docs/HTTP/X-Frame-Options) HTTP response header — Firefox 3.6.9
-* [IndexedDB](https://developer.mozilla.org/en-US/docs/IndexedDB) — Firefox 4 — BzDeck uses `IDBObjectStore.mozGetAll` for a great performance. This undocumented method is being standardized.
+* [IndexedDB](https://developer.mozilla.org/en-US/docs/IndexedDB) — Firefox 4
 * [WebSockets](https://developer.mozilla.org/en-US/docs/WebSockets) — Firefox 4 — Supports [Bugzilla Change Notification System](https://wiki.mozilla.org/BMO/ChangeNotificationSystem).
 * [`URL.createObjectURL`](https://developer.mozilla.org/en-US/docs/Web/API/URL.createObjectURL) — Firefox 4
 * [HTTP Strict Transport Security](https://developer.mozilla.org/en-US/docs/Web/Security/HTTP_strict_transport_security) — Firefox 4
