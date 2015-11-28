@@ -80,7 +80,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`navigator.languages`](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/languages) — Firefox 32 — for better l10n
 * [Font Loading API](https://developer.mozilla.org/en-US/docs/Web/API/CSSFontLoading_API) — Firefox 35
 
-## JavaScript and ECMAScript
+## ECMAScript
 
 ### Implemented
 
@@ -125,6 +125,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Template Literals](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/template_strings) — Firefox 33
 * [`Object.assign`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign) — Firefox 34
 * [`Symbol.iterator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol) — Firefox 36
+* [`Object.entries`](https://bugzilla.mozilla.org/show_bug.cgi?id=1208464) — Firefox 45
 
 ### Unimplemented
 
