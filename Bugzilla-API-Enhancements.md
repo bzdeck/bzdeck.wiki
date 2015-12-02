@@ -1,9 +1,9 @@
 [All API bugs](https://bugzilla.mozilla.org/buglist.cgi?product=Bugzilla&component=WebService&resolution=---)
 
-* everything on /bug/ including the comments, history and attachments ([Bug 994896](https://bugzilla.mozilla.org/show_bug.cgi?id=994896))
-* configurations ([Bug 504937](https://bugzilla.mozilla.org/show_bug.cgi?id=504937))
-* duplicates list on /bug/ ([Bug 880163](https://bugzilla.mozilla.org/show_bug.cgi?id=880163))
-* Markdown support ([Bug 1080840](https://bugzilla.mozilla.org/show_bug.cgi?id=1080840))
+* Put everything on /bug/ including the comments, history and attachments, like the legacy BzAPI ([Bug 994896](https://bugzilla.mozilla.org/show_bug.cgi?id=994896))
+* Provide comprehensive Bugzilla configurations, like the legacy BzAPI ([Bug 504937](https://bugzilla.mozilla.org/show_bug.cgi?id=504937))
+* Provide duplicates list on /bug/ ([Bug 880163](https://bugzilla.mozilla.org/show_bug.cgi?id=880163))
+* Support Markdown syntax ([Bug 1080840](https://bugzilla.mozilla.org/show_bug.cgi?id=1080840))
 
 Bug fixes:
 * Cannot retrieve multiple bugs/users when one or more entries are private or not found ([Bug 1169040](https://bugzilla.mozilla.org/show_bug.cgi?id=1169040))
