@@ -2,7 +2,7 @@
 
 We bring Bugzilla to the 21st century!
 
-![BzDeck screenshot](https://pbs.twimg.com/media/BlOQQwjCQAEfB27.png:large)
+![BzDeck screenshot](https://pbs.twimg.com/media/CVQb0NbUEAAOIkT.png:large)
 
 # Features
 
