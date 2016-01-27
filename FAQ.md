@@ -1,6 +1,6 @@
 ### What is BzDeck?
 
-BzDeck is an experimental Web application in the form of a Bugzilla client. It aims to improve the usability of Bugzilla, a popular bug tracking system from Mozilla, on both desktop and mobile. Our mission is increasing the productivity of Mozilla developers by offering a premier Bugzilla client and eliminating spam-ish bug mails. BzDeck also demonstrates the modern Web standard technologies such as HTML5, CSS3, WAI-ARIA and ECMAScript Harmony.
+BzDeck is an experimental Web application in the form of a Bugzilla client. It aims to improve the usability of Bugzilla, a popular bug tracking system from Mozilla, on both desktop and mobile. Our mission is increasing the productivity of Mozilla developers by offering a premier Bugzilla client and eliminating spammy bug mails. BzDeck also demonstrates the modern Web standard technologies such as HTML5, CSS3, WAI-ARIA and ECMAScript Harmony.
 
 ### What features are in BzDeck?
 
@@ -8,11 +8,11 @@ BzDeck provides a handy list of bugs related to you, smart timeline, Ajaxy bug b
 
 ### What's the difference from other Bugzilla clients?
 
-First of all, BzDeck is a Web application. It makes the best use of modern Web technologies instead of relying any existing JavaScript library or framework. BzDeck seeks better user experience especially for Mozilla developers by providing a personalized bug list and streamlining their workflow. It supports Firefox OS as well.
+First of all, BzDeck is a Web application. It makes the best use of modern Web technologies instead of relying any existing JavaScript library or framework. BzDeck seeks better user experience especially for Mozilla developers by providing a personalized bug list and streamlining their workflow.
 
 ### Is BzDeck a Mozilla project?
 
-No, BzDeck is not affiliated with or endorsed by Mozilla. It's just one of third-party Bugzilla clients, not a prototype of a future version of Bugzilla. We thank Mozilla for Keon and Flame, [Firefox OS developer phones](https://developer.mozilla.org/en-US/Firefox_OS/Phone_guide) we have received for free.
+No, BzDeck is not affiliated with or endorsed by Mozilla. It's just one of third-party Bugzilla clients, not a prototype of a future version of Bugzilla.
 
 ### Why Bzdeck asks my Bugzilla user name?
 
@@ -28,13 +28,13 @@ When you sign into the app, your Bugzilla account name (email address) and API k
 
 ### Does BzDeck work on my browser?
 
-As BzDeck actively leverages the latest technologies, the app requires [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) or [Firefox Nightly](http://nightly.mozilla.org/) for desktop or mobile to run. The same applies to Firefox OS; BzDeck requires the preview version of Firefox OS based on the latest Nightly build.
+As BzDeck actively leverages the latest technologies, the app requires [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) or [Firefox Nightly](http://nightly.mozilla.org/) for desktop or mobile to run.
 
 BzDeck doesn't work with other browsers, because it intentionally uses Firefox-specific features for performance, including the [`MozScrolledAreaChanged`](https://developer.mozilla.org/en-US/docs/Web/Events/MozScrolledAreaChanged) event and the [`Date.toLocaleFormat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleFormat) method. The main targets of the app are Mozilla developers, so it won't be a problem so far. We'd like to support other browsers in the future.
 
 ### Does BzDeck work on mobile?
 
-Yes, BzDeck runs on the mobile and tablet versions of Firefox. You can also install it to your Android or Firefox OS device as an Open Web App. Further mobile optimization is coming.
+Yes, BzDeck runs on Firefox for Android, both on mobile and tablet.
 
 ### Does BzDeck work in offline mode?
 
@@ -43,10 +43,6 @@ Yes. You can browse bugs you have already downloaded. We'll deliver a [richer of
 ### Is BzDeck available for free?
 
 Yes. In the future, we might have an affordable [premium version](https://github.com/bzdeck/bzdeck/issues/261) in order to cover our hosting, domain and other costs, but anyway we have no plan to monetize the app. The basic features are always free.
-
-### Is BzDeck available from The Firefox Marketplace?
-
-Yes, you can get the app from the [Firefox Marketplace](http://mzl.la/BzDeck).
 
 ### Is BzDeck available in my language?
 
@@ -58,7 +54,7 @@ BzDeck uses the [BzAPI](https://wiki.mozilla.org/Bugzilla:BzAPI) extension of bu
 
 ### Where can I find the privacy policy of BzDeck?
 
-We have our basic privacy policy in the [Firefox Marketplace](https://marketplace.firefox.com/app/bzdeck/privacy).
+We currently have a [basic privacy](https://marketplace.firefox.com/app/bzdeck/privacy) policy. Our full policy will be provided once the app hits 1.0.
 
 ### Where can I find the source of BzDeck?
 
