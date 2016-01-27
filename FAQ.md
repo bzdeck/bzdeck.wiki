@@ -34,7 +34,7 @@ BzDeck doesn't work with other browsers, because it intentionally uses Firefox-s
 
 ### Does BzDeck work on mobile?
 
-Yes, BzDeck runs on Firefox for Android, both on mobile and tablet.
+Yes, BzDeck runs on [Firefox for Android](https://www.mozilla.org/firefox/android/), both on mobile and tablet. BzDeck is not compatible with Firefox for iOS because the browser is based on WebKit. Firefox OS is currently not supported due to the lack of the Service Worker API.
 
 ### Does BzDeck work in offline mode?
 
