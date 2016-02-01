@@ -186,7 +186,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 * [Drag and drop](https://developer.mozilla.org/en-US/docs/DragDrop/Drag_and_Drop) — Firefox 3.5 — Attach files.
 * [`ProgressEvent`](https://developer.mozilla.org/en-US/docs/Web/API/ProgressEvent) — Firefox 3.5 — Attach files.
-* [Web Workers](https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers) — Firefox 3.5 — Enable multi-threaded script executions. Read local files for upload; decode attachments; send XHR requests.
 * [File API](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications) — Firefox 3.6 — Attach files.
 * [`X-Frame-Options`](https://developer.mozilla.org/en-US/docs/HTTP/X-Frame-Options) HTTP response header — Firefox 3.6.9
 * [IndexedDB](https://developer.mozilla.org/en-US/docs/IndexedDB) — Firefox 4
@@ -205,6 +204,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Content Security Policy](https://developer.mozilla.org/en-US/docs/Web/Security/CSP) — Firefox 23 (updated)
 * [`URL`](https://developer.mozilla.org/en-US/docs/Web/API/URL.URL) constructor — Firefox 26
 * [`URLSearchParams`](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams) — Firefox 29
+* [Shared Worker](https://developer.mozilla.org/en-US/docs/Web/API/SharedWorker) — Firefox 29 — Read local files for upload; decode attachments; send XHR requests. Separate the business logic from the UI (in-progress).
 * [WOFF 2.0](https://developer.mozilla.org/en-US/docs/Web/Guide/WOFF) — Firefox 35
 * [`MediaDevices.getUserMedia`](https://developer.mozilla.org/en-US/docs/Web/API/MediaDevices/getUserMedia) — Firefox 36 — Access camera to scan QR code for a seamless sign-in experience on mobile
 * [Broadcast Channel API](https://developer.mozilla.org/en-US/docs/Web/API/Broadcast_Channel_API) — Firefox 38
