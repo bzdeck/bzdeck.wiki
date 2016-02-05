@@ -54,7 +54,7 @@ BzDeck uses the [BzAPI](https://wiki.mozilla.org/Bugzilla:BzAPI) extension of bu
 
 ### Where can I find the privacy policy of BzDeck?
 
-We currently have a [basic privacy](https://marketplace.firefox.com/app/bzdeck/privacy) policy. Our full policy will be provided once the app hits 1.0.
+We currently have a [basic privacy policy](https://github.com/bzdeck/bzdeck/wiki/Privacy-Policy). Our full policy will be provided once the app hits 1.0.
 
 ### Where can I find the source of BzDeck?
 
