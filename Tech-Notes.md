@@ -245,10 +245,11 @@ We've got a Geeksphone Keon [Firefox OS Developer Preview Phone](https://marketp
 Those are our blocker bugs.
 
 * [Bug 654579 - navigator.onLine status for Offline Applications (navigator.onLine always returns true for desktop Firefox unless "work offline" is manually selected)](https://bugzilla.mozilla.org/show_bug.cgi?id=654579) — Fixed with Firefox 41
+* [Bug 656164 - dragleave/dragexit not fired when dragging leaves the window](https://bugzilla.mozilla.org/show_bug.cgi?id=656164) — **Unresolved**
 * [Bug 687758 - Any cross-origin requests fail if instantiated from offline cache even while online](https://bugzilla.mozilla.org/show_bug.cgi?id=687758) — Fixed with Firefox 37
 * [Bug 706209 - have a way to style the selection in inactive windows (apply ::-moz-selection or add similar but different way)](https://bugzilla.mozilla.org/show_bug.cgi?id=706209) — **Unresolved**
 * [Bug 739396 - The CSS rule "-moz-user-select: none" no longer disables text selection when using "Ctrl+a".](https://bugzilla.mozilla.org/show_bug.cgi?id=739396) — Fixed with Firefox 35, a workaround available
-* [Bug 756364 - onoffline and ononline events should fire when connection status changes](https://bugzilla.mozilla.org/show_bug.cgi?id=756364) — **Unresolved**
+* [Bug 756364 - onoffline and ononline events should fire when connection status changes](https://bugzilla.mozilla.org/show_bug.cgi?id=756364) — Fixed with Firefox 40
 * [Bug 779324 - Fullscreen requests from touch events are denied](https://bugzilla.mozilla.org/show_bug.cgi?id=779324) - **Unresolved**, breaks fullscreen support, a workaround available
 * [Bug 781982 - IndexedDB does not function in private browsing mode](https://bugzilla.mozilla.org/show_bug.cgi?id=781982) - **Unresolved**
 * [Bug 827346 - indexedDB is deactivated in WebAppRT](https://bugzilla.mozilla.org/show_bug.cgi?id=827346) — Fixed with Firefox 25
