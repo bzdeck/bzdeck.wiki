@@ -1,5 +1,7 @@
 The BzDeck team respects your privacy.
 
+## Things you should know
+
 BzDeck requires your Bugzilla user name to offer you a personalized Bugzilla experience. When BzDeck retrieves bugs, Ajax requests will be directly sent from your browser to the Bugzilla API server, and downloaded data will be locally stored in your browser using [IndexedDB](https://developer.mozilla.org/docs/IndexedDB/Using_IndexedDB). 
 
 If you'd like to make changes to bugs, like leaving a comment or attaching files, you have to give BzDeck your [Bugzilla API Key](https://bugzilla.mozilla.org/userprefs.cgi?tab=apikey) to [authenticate against the Bugzilla API](http://bugzilla.readthedocs.org/en/latest/api/core/v1/general.html#authentication).
