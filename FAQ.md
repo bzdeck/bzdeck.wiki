@@ -26,6 +26,10 @@ No. Your email address is enough to retrieve bugs related to you. If you'd like 
 
 When you sign into the app, your Bugzilla account name (email address) and API key will be sent from Bugzilla to the BzDeck server through URL parameters as a result of the [Bugzilla Authentication Delegation](http://bugzilla.readthedocs.org/en/latest/integrating/auth-delegation.html) flow, and the information along with your IP address will be logged as part of the server's access log. We will never use or disclose your personally identifiable information to anyone else. You can revoke your API key anytime on [Bugzilla](https://bugzilla.mozilla.org/userprefs.cgi?tab=apikey).
 
+### How can I delete my data?
+
+Though there is no UI in the app at this moment, you can delete your data in your browser. Open BzDeck in Firefox first. Select Tools &gt; Page Info in the Firefox menu, select the Permissions tab, then click the Clear Storage button. That's it.
+
 ### Does BzDeck work on my browser?
 
 As BzDeck actively leverages the latest technologies, the app requires [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) or [Firefox Nightly](https://nightly.mozilla.org/) for desktop or mobile to run.
