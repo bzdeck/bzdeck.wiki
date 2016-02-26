@@ -6,7 +6,7 @@
 * Support Markdown syntax ([Bug 1080840](https://bugzilla.mozilla.org/show_bug.cgi?id=1080840))
 
 Bug fixes:
-* Cannot retrieve multiple bugs/users when one or more entries are private or not found ([Bug 1169040](https://bugzilla.mozilla.org/show_bug.cgi?id=1169040))
+* Cannot retrieve multiple bugs/users when one or more entries are private or not found ([Bug 1169040](https://bugzilla.mozilla.org/show_bug.cgi?id=1169040)) - [workaround](https://github.com/bzdeck/bzdeck/issues/361)
 * The bug_user_last_visit method returns an empty array for old bugs ([Bug 1169181](https://bugzilla.mozilla.org/show_bug.cgi?id=1169181))
 * Loading /rest/bug/field takes too long ([Bug 1251047](https://bugzilla.mozilla.org/show_bug.cgi?id=1251047))
 * Loading /rest/product takes too long ([Bug 1251064](https://bugzilla.mozilla.org/show_bug.cgi?id=1251064))
