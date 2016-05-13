@@ -22,13 +22,25 @@
 
 # ECMAScript
 
+* Use `let` per variable. Don't use `const` for variables because it's confusing.
 * Never use camel case for variables.
 * Use single quotations for strings. Use backticks for [template strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/template_strings). Use double quotations for selectors.
 * Object property names are *not* quoted so [shorthand property names](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer#Property_definitions) can be easily combined.
 
 ```js
 // Bad
-let obj = { 'foo': 1, 'bar': 2 };
+let obj = { 'foo': 1, 'bar': 2 'baz': baz },
+    arr = [];
+    str = 'a',
+    num = 1,
+    a, b;
+```
+```js
 // Good
-let obj = { foo: 1, bar: 2 };
+let obj = { foo: 1, bar: 2, baz };
+let arr = [];
+let str = 'a';
+let num = 1;
+let a;
+let b;
 ```
