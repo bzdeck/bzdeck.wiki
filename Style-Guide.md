@@ -30,7 +30,7 @@
 ```js
 // Bad
 let obj = { 'foo': 1, 'bar': 2 'baz': baz },
-    arr = [];
+    arr = [],
     str = 'a',
     num = 1,
     a, b;
