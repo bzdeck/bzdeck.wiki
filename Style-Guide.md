@@ -22,6 +22,7 @@
 
 # ECMAScript
 
+* Use `const` for namespaces.
 * Use `let` per variable for a better readability and *diffability*. Don't use `const` for variables because it's confusing.
 * Never use camel case for variables.
 * Use single quotations for strings. Use backticks for [template strings](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/template_strings). Use double quotations for selectors.
