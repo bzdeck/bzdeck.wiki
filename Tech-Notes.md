@@ -245,7 +245,7 @@ We've got a Geeksphone Keon [Firefox OS Developer Preview Phone](https://marketp
 Those are our blocker bugs.
 
 * [Bug 654579 - navigator.onLine status for Offline Applications (navigator.onLine always returns true for desktop Firefox unless "work offline" is manually selected)](https://bugzilla.mozilla.org/show_bug.cgi?id=654579) — Fixed with Firefox 41
-* [Bug 656164 - dragleave/dragexit not fired when dragging leaves the window](https://bugzilla.mozilla.org/show_bug.cgi?id=656164) — **Unresolved**
+* [Bug 656164 - dragleave/dragexit not fired when dragging leaves the window](https://bugzilla.mozilla.org/show_bug.cgi?id=656164) — **Unresolved**, a workaround available
 * [Bug 687758 - Any cross-origin requests fail if instantiated from offline cache even while online](https://bugzilla.mozilla.org/show_bug.cgi?id=687758) — Fixed with Firefox 37
 * [Bug 706209 - have a way to style the selection in inactive windows (apply ::-moz-selection or add similar but different way)](https://bugzilla.mozilla.org/show_bug.cgi?id=706209) — **Unresolved**
 * [Bug 739396 - The CSS rule "-moz-user-select: none" no longer disables text selection when using "Ctrl+a".](https://bugzilla.mozilla.org/show_bug.cgi?id=739396) — Fixed with Firefox 35, a workaround available
@@ -254,6 +254,7 @@ Those are our blocker bugs.
 * [Bug 781982 - IndexedDB does not function in private browsing mode](https://bugzilla.mozilla.org/show_bug.cgi?id=781982) - **Unresolved**
 * [Bug 827346 - indexedDB is deactivated in WebAppRT](https://bugzilla.mozilla.org/show_bug.cgi?id=827346) — Fixed with Firefox 25
 * [Bug 837961 - Add support for IANA time zone names to internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837961) — **Unresolved**
+* [Bug 841920 - SVG inside of a Blob cannot access local references via <use> and paint-servers](https://bugzilla.mozilla.org/show_bug.cgi?id=841920) — **Unresolved**
 * [Bug 874580 - IonMonkey: Optimize for .. of](https://bugzilla.mozilla.org/show_bug.cgi?id=874580) — **Unresolved**, a performance issue
 * [Bug 894874 - document.selectedStyleSheetSet erroneously reports empty string](https://bugzilla.mozilla.org/show_bug.cgi?id=894874) — Fixed with Firefox 25, a workaround available
 * [Bug 895223 - Can't JSON stringify a proxy to an array](https://bugzilla.mozilla.org/show_bug.cgi?id=895223) — Fixed with Firefox 40, a workaround available
