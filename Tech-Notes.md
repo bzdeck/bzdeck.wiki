@@ -2,11 +2,11 @@ This article describes some technical background of [BzDeck](https://github.com/
 
 # Challenges
 
-* Making the most of modern Web standards: HTML5, WAI-ARIA 1.1, Microdata, CSS3, DOM4, ECMAScript 6, Web Components and more
+* Making the most of modern Web standards: HTML5, WAI-ARIA 1.1, Microdata, CSS3, DOM4, ECMAScript 6/7, Web Components and more
 * No third-party frameworks nor polyfills
-* Mobile support: touch friendly UI and swipe browsing for Android phones and tablets as well as [Firefox OS](https://developer.mozilla.org/en-US/Firefox_OS) phones
+* Mobile support: touch friendly UI and swipe browsing for Android phones and tablets
 * Offline support: Service Workers, IndexedDB, etc.
-* Performance: asynchronous and multi-process architecture
+* Performance: asynchronous and multi-process architecture using Promise and Workers
 * Accessibility: complete WAI-ARIA support, comprehensive keyboard shortcuts
 * Localization (l10n) and Internationalization (i18n)
 * Enhanced usability: Ajaxy modern UI, attaching files with drag &amp; drop, push notifications, "mid-air collision" prevention
@@ -163,8 +163,8 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`text-overflow`](https://developer.mozilla.org/en-US/docs/Web/CSS/text-overflow) property — Firefox 7
 * [`::-moz-placeholder`](https://developer.mozilla.org/en-US/docs/Web/CSS/::-moz-placeholder) pseudo-element — Firefox 19
 * [Flexible boxes](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes) — Firefox 22
-* [`position:sticky`](https://bugzilla.mozilla.org/show_bug.cgi?id=886646) — Firefox OS 1.3, Firefox 31 for desktop
 * [`box-sizing`](https://developer.mozilla.org/en-US/docs/Web/CSS/box-sizing) property — Unprefixed with Firefox 29
+* [`position:sticky`](https://bugzilla.mozilla.org/show_bug.cgi?id=886646) — Firefox 31
 * [Variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables) — Firefox 31
 * [`filter`](https://developer.mozilla.org/en-US/docs/Web/CSS/filter) property — Firefox 35
 * [`object-fit`](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit) property — Firefox 36
@@ -197,7 +197,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/Guide/User_experience/Using_the_Page_Visibility_API) — Firefox 10 — Stop the datetime updater when the document is not visible.
 * [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, non-standard — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
 * [`Blob`](https://developer.mozilla.org/en-US/docs/Web/API/Blob) constructor — Firefox 13 — Attach files.
-* [Web Activities](https://developer.mozilla.org/en-US/docs/WebAPI/Web_Activities) — Firefox OS — Lets users open external Bugzilla links with BzDeck.
 * [Clipboard API](https://developer.mozilla.org/en-US/docs/Web/API/ClipboardEvent.clipboardData) — Firefox 22
 * [Notifications](https://developer.mozilla.org/en-US/docs/Web/API/Notification) — Firefox 22 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
 * [`template`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) element — Web Components, Firefox 22
@@ -237,8 +236,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 ## Firefox
 
 Though Web applications should be cross-browser in nature, Firefox is the only browser currently supported by BzDeck due to the lack of resources. This decision won't be a problem for the meantime as the target user base of the app is Mozilla developers. We'll work on supporting other modern browsers once we implement the most of the planned features.
-
-We've got a Geeksphone Keon [Firefox OS Developer Preview Phone](https://marketplace.firefox.com/developers/dev_phone) from Mozilla for free to [port the app to Firefox OS](https://hacks.mozilla.org/2013/09/calling-all-app-ports/). Note that BzDeck is not following the [Firefox OS design guidelines](https://developer.mozilla.org/en-US/Apps/Design) as it's a cross-platform app.
 
 ### Known bugs affecting BzDeck
 
