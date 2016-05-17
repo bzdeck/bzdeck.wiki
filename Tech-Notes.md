@@ -128,6 +128,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`Symbol.iterator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol) — Firefox 36
 * [`Object.entries`](https://bugzilla.mozilla.org/show_bug.cgi?id=1208464) — Firefox 45
 * [Classes](https://bugzilla.mozilla.org/show_bug.cgi?id=837314) — Firefox 45
+* [Default values in destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment#Setting_a_function_parameter%27s_default_value) — [Firefox 47](https://bugzilla.mozilla.org/show_bug.cgi?id=932080)
 
 ### Unimplemented
 
