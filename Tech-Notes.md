@@ -72,10 +72,10 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * `element.style` property accessor — CSSOM extension, Firefox 35
 * [`element.scrollIntoView`](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollIntoView) options — Firefox 36
 * [Iterable `URLSearchParams`](https://bugzilla.mozilla.org/show_bug.cgi?id=1085284) — Firefox 44
+* [`Element.insertAdjacentElement`](https://developer.mozilla.org/en-US/docs/Web/API/Element.insertAdjacentElement) method — Firefox 48
 
 ### Unimplemented
 
-* [`Element.insertAdjacentHTML`](https://developer.mozilla.org/en-US/docs/Web/API/Element.insertAdjacentHTML) method — Firefox 8
 * [`CSS.supports`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.supports) — CSSOM, Firefox 23
 * [`navigator.languages`](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/languages) — Firefox 32 — for better l10n
 * [Font Loading API](https://developer.mozilla.org/en-US/docs/Web/API/CSSFontLoading_API) — Firefox 35
