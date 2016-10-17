@@ -214,6 +214,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Directory Upload API](https://bugzilla.mozilla.org/show_bug.cgi?id=1164310) — Firefox 42 — Select a folder to upload all files in it.
 * [Permissions API](https://developer.mozilla.org/en-US/docs/Web/API/Permissions_API) — Firefox 45
 * [`FileReader`](https://developer.mozilla.org/en-US/docs/Web/API/FileReader) on worker — Firefox 46
+* [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API) — Firefox 48 — Replace the CSS-based tricky marquee effect on the threads.
 * [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/bzdeck/flaretail.js) library including tabs, grids, menus, trees and scrollbars. While some widgets have been added to HTML5, WAI-ARIA-driven widgets give us maximum flexibility in design and control.
 * [Schema.org](http://schema.org/) (Microdata) — Enables structured data markup.
 
@@ -224,11 +225,9 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Vibration API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/Vibration) — Firefox 11 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
 * [Network Information API](https://developer.mozilla.org/en-US/docs/Web/API/Network_Information_API) — Firefox 12 — If user is on a broadband connection, an option to download all data could be offered
 * [FileHandle API](https://developer.mozilla.org/en-US/docs/WebAPI/FileHandle) — Firefox 15
-* [Social API](https://developer.mozilla.org/en-US/docs/Social_API) — Firefox 17, non-standard — Creates the BzDeck Sidebar.
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
 * [Canvas 2D API on worker](https://bugzilla.mozilla.org/show_bug.cgi?id=801176) — Firefox 47, behind a pref
-* [Web Animation API](https://developer.mozilla.org/en-US/docs/Web/API/animation) — Firefox 48 — Replace the CSS-based tricky marquee effect on the threads.
 * [Resize Observer API](https://bugzilla.mozilla.org/show_bug.cgi?id=1272409) — Firefox future — [for the custom scrollbar widget](https://github.com/bzdeck/flaretail.js/issues/44).
 * [Intersection Observer API](https://bugzilla.mozilla.org/show_bug.cgi?id=1243846) — Firefox future — [for deferred loading of attachments](https://github.com/bzdeck/bzdeck/issues/247).
 * [Pointer Events API](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) — Firefox future
