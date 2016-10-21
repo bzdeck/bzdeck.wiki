@@ -10,6 +10,7 @@ Bug fixes:
 * The bug_user_last_visit method returns an empty array for old bugs ([Bug 1169181](https://bugzilla.mozilla.org/show_bug.cgi?id=1169181))
 * Loading /rest/bug/field takes too long ([Bug 1251047](https://bugzilla.mozilla.org/show_bug.cgi?id=1251047))
 * Loading /rest/product takes too long ([Bug 1251064](https://bugzilla.mozilla.org/show_bug.cgi?id=1251064))
+* Bugzfeed update command returns a wrong date format ([Bug 1032307](https://bugzilla.mozilla.org/show_bug.cgi?id=1032307))
 
 For personal preference sync:
 
