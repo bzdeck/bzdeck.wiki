@@ -118,7 +118,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Spread operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_operator) of function calls — Firefox 27 — Replaces `Function.apply`.
 * [`Array.entries`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/entries) — Firefox 28
 * [`Promise`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise) — Firefox 29
-* [Internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837963) — Firefox 29 — Still waiting for the [time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961) to implement timezone options.
+* [Internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837963) — Firefox 29
 * [Array comprehensions](https://bugzilla.mozilla.org/show_bug.cgi?id=979865) — ES6 compliant with Firefox 30 — Replaces [`Array.map`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) and [`Array.filter`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/filter).
 * [Object initializer: shorthand property names](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer#Property_definitions) — Firefox 33
 * [Template Literals](https://developer.mozilla.org/en/docs/Web/JavaScript/Reference/template_strings) — Firefox 33
@@ -129,6 +129,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`Object.entries`](https://bugzilla.mozilla.org/show_bug.cgi?id=1208464) — Firefox 45
 * [Classes](https://bugzilla.mozilla.org/show_bug.cgi?id=837314) — Firefox 45
 * [Default values in destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment#Setting_a_function_parameter%27s_default_value) — [Firefox 47](https://bugzilla.mozilla.org/show_bug.cgi?id=932080)
+* [Internationalization API time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961) — Firefox 52
 
 ### Unimplemented
 
@@ -253,7 +254,6 @@ Those are our blocker bugs.
 * [Bug 779324 - Fullscreen requests from touch events are denied](https://bugzilla.mozilla.org/show_bug.cgi?id=779324) - **Unresolved**, breaks fullscreen support, a workaround available
 * [Bug 781982 - IndexedDB does not function in private browsing mode](https://bugzilla.mozilla.org/show_bug.cgi?id=781982) - **Unresolved**
 * [Bug 827346 - indexedDB is deactivated in WebAppRT](https://bugzilla.mozilla.org/show_bug.cgi?id=827346) — Fixed with Firefox 25
-* [Bug 837961 - Add support for IANA time zone names to internationalization API](https://bugzilla.mozilla.org/show_bug.cgi?id=837961) — **Unresolved**
 * [Bug 841920 - SVG inside of a Blob cannot access local references via <use> and paint-servers](https://bugzilla.mozilla.org/show_bug.cgi?id=841920) — **Unresolved**
 * [Bug 874580 - IonMonkey: Optimize for .. of](https://bugzilla.mozilla.org/show_bug.cgi?id=874580) — **Unresolved**, a performance issue
 * [Bug 894874 - document.selectedStyleSheetSet erroneously reports empty string](https://bugzilla.mozilla.org/show_bug.cgi?id=894874) — Fixed with Firefox 25, a workaround available
