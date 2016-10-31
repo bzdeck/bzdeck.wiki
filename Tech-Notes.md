@@ -230,8 +230,8 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
 * [Canvas 2D API on worker](https://bugzilla.mozilla.org/show_bug.cgi?id=801176) — Firefox 47, behind a pref
-* [Resize Observer API](https://bugzilla.mozilla.org/show_bug.cgi?id=1272409) — Firefox future — [for the custom scrollbar widget](https://github.com/bzdeck/flaretail.js/issues/44).
-* [Intersection Observer API](https://bugzilla.mozilla.org/show_bug.cgi?id=1243846) — Firefox future — [for deferred loading of attachments](https://github.com/bzdeck/bzdeck/issues/247).
+* [Intersection Observer API](https://bugzilla.mozilla.org/show_bug.cgi?id=1243846) — Firefox 52 — [for deferred loading of attachments](https://github.com/bzdeck/bzdeck/issues/247).
+* [Resize Observer API](https://bugzilla.mozilla.org/show_bug.cgi?id=1272409) — Firefox 53 — [for the custom scrollbar widget](https://github.com/bzdeck/flaretail.js/issues/44).
 * [Pointer Events API](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) — Firefox future
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
 * Other [WebAPIs](https://developer.mozilla.org/en-US/docs/WebAPI) if possible
