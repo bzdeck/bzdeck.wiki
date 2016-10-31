@@ -133,6 +133,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Unimplemented
 
+* [Async functions](https://bugzilla.mozilla.org/show_bug.cgi?id=1185106) — Firefox 52
 * [Modules](https://bugzilla.mozilla.org/show_bug.cgi?id=568953) — Firefox future
 
 ## CSS
