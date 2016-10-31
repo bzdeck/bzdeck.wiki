@@ -256,7 +256,7 @@ Those are our blocker bugs.
 * [Bug 781982 - IndexedDB does not function in private browsing mode](https://bugzilla.mozilla.org/show_bug.cgi?id=781982) - **Unresolved**
 * [Bug 827346 - indexedDB is deactivated in WebAppRT](https://bugzilla.mozilla.org/show_bug.cgi?id=827346) — Fixed with Firefox 25
 * [Bug 841920 - SVG inside of a Blob cannot access local references via <use> and paint-servers](https://bugzilla.mozilla.org/show_bug.cgi?id=841920) — **Unresolved**
-* [Bug 874580 - IonMonkey: Optimize for .. of](https://bugzilla.mozilla.org/show_bug.cgi?id=874580) — **Unresolved**, a performance issue
+* [Bug 874580 - IonMonkey: Optimize for .. of](https://bugzilla.mozilla.org/show_bug.cgi?id=874580) — Fixed with Firefox 25, a performance issue
 * [Bug 894874 - document.selectedStyleSheetSet erroneously reports empty string](https://bugzilla.mozilla.org/show_bug.cgi?id=894874) — Fixed with Firefox 25, a workaround available
 * [Bug 895223 - Can't JSON stringify a proxy to an array](https://bugzilla.mozilla.org/show_bug.cgi?id=895223) — Fixed with Firefox 40, a workaround available
 * [Bug 895974 - document.firstElementChild is not defined](https://bugzilla.mozilla.org/show_bug.cgi?id=895974) — Fixed with Firefox 25, a workaround available
