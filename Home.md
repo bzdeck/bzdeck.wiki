@@ -17,7 +17,7 @@ This release is at an **early stage** of the project. The features, performance,
 * **Attachment browser**: Spot attached files at a glance with the enhanced UI and colored Patch Viewer.
 * **Easy browsing**: With an Ajaxy UI, browse bugs without having to leave your search results.
 * **Starring bugs**: Keep your favorite bugs.
-* **Quick Search**: Find a right bug or person as you type.
+* **Quick Search**: Find a bug as you type.
 * **Offline support**: Browse bugs even when your device is not connected to the Internet. We'll provide a richer offline experience in the future.
 * **Settings**: Choose your preferred theme, time zone, font, sort order of comments, and more.
 
@@ -25,7 +25,7 @@ A bunch of exciting features are planned, including:
 
 * Notification Center
 * Smart and powerful search
-* Bug editor & reporter
+* Bug reporter
 * Component watching & saved search
 * Markdown support
 * Online storage service integration
