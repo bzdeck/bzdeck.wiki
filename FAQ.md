@@ -66,7 +66,7 @@ The source code can be found on [GitHub](https://github.com/bzdeck/bzdeck).
 
 ### What kind of technologies are used in BzDeck?
 
-See our [Tech Notes](https://github.com/bzdeck/bzdeck/wiki/Tech-Notes) for details.
+A bunch of the latest cool stuff! See our [Tech Notes](https://github.com/bzdeck/bzdeck/wiki/Tech-Notes) for details.
 
 ### The user interface is awkward. The performance is terrible.
 
