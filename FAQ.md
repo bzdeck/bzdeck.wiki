@@ -1,6 +1,6 @@
 ### What is BzDeck?
 
-BzDeck is an experimental Web application in the form of a Bugzilla client. It aims to improve the usability of Bugzilla, a popular bug tracking system from Mozilla, on both desktop and mobile. Our mission is increasing the productivity of Mozilla developers by offering a premier Bugzilla client and eliminating spammy bug mails. BzDeck also demonstrates the modern Web standard technologies such as HTML5, CSS3, WAI-ARIA and ECMAScript Harmony.
+BzDeck is an experimental Web application in the form of a Bugzilla client. It aims to improve the usability of Bugzilla, a popular bug tracking system from Mozilla, on both desktop and mobile. Our mission is increasing the productivity of Mozilla developers by offering a premier Bugzilla client and eliminating spammy bug mails. BzDeck also demonstrates the modern Web standard technologies such as HTML5, CSS3, WAI-ARIA and ECMAScript 7.
 
 ### What features are in BzDeck?
 
@@ -34,11 +34,11 @@ Though there is no UI in the app at this moment, you can delete your data in you
 
 As BzDeck actively leverages the latest technologies, the app requires [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) or [Firefox Nightly](https://nightly.mozilla.org/) for desktop or mobile to run.
 
-BzDeck doesn't work with other browsers, because it intentionally uses Firefox-specific features for performance, including the [`MozScrolledAreaChanged`](https://developer.mozilla.org/en-US/docs/Web/Events/MozScrolledAreaChanged) event and the [`Date.toLocaleFormat`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date/toLocaleFormat) method. The main targets of the app are Mozilla developers, so it won't be a problem so far. We'd like to support other browsers in the future.
+BzDeck may not work with other browsers, because it uses some Firefox-specific CSS features. The main targets of the app are Mozilla developers, so it won't be a problem so far. We'd like to support other browsers in the future.
 
 ### Does BzDeck work on mobile?
 
-Yes, BzDeck runs on [Firefox for Android](https://www.mozilla.org/firefox/android/), both on mobile and tablet. BzDeck is not compatible with Firefox for iOS because the browser is based on WebKit. Firefox OS is currently not supported due to the lack of the Service Worker API.
+Yes, BzDeck runs on [Firefox for Android](https://www.mozilla.org/firefox/android/), both on mobile and tablet. BzDeck is not compatible with Firefox for iOS because the browser is based on WebKit.
 
 ### Does BzDeck work in offline mode?
 
