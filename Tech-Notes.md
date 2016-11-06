@@ -130,10 +130,10 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Classes](https://bugzilla.mozilla.org/show_bug.cgi?id=837314) — Firefox 45
 * [Default values in destructuring](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment#Setting_a_function_parameter%27s_default_value) — [Firefox 47](https://bugzilla.mozilla.org/show_bug.cgi?id=932080)
 * [Internationalization API time zone support](https://bugzilla.mozilla.org/show_bug.cgi?id=837961) — Firefox 52
+* [Async functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function) — Firefox 52
 
 ### Unimplemented
 
-* [Async functions](https://bugzilla.mozilla.org/show_bug.cgi?id=1185106) — Firefox 52
 * [Modules](https://bugzilla.mozilla.org/show_bug.cgi?id=568953) — Firefox future
 
 ## CSS
@@ -217,6 +217,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Permissions API](https://developer.mozilla.org/en-US/docs/Web/API/Permissions_API) — Firefox 45
 * [`FileReader`](https://developer.mozilla.org/en-US/docs/Web/API/FileReader) on worker — Firefox 46
 * [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API) — Firefox 48 — Replace the CSS-based tricky marquee effect on the threads.
+* [Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) — Firefox 52 — Defer loading of avatars and attachments.
 * [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/bzdeck/flaretail.js) library including tabs, grids, menus, trees and scrollbars. While some widgets have been added to HTML5, WAI-ARIA-driven widgets give us maximum flexibility in design and control.
 * [Schema.org](http://schema.org/) (Microdata) — Enables structured data markup.
 
@@ -230,7 +231,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
 * [Canvas 2D API on worker](https://bugzilla.mozilla.org/show_bug.cgi?id=801176) — Firefox 47, behind a pref
-* [Intersection Observer API](https://bugzilla.mozilla.org/show_bug.cgi?id=1243846) — Firefox 52 — [for deferred loading of attachments](https://github.com/bzdeck/bzdeck/issues/247).
 * [Resize Observer API](https://bugzilla.mozilla.org/show_bug.cgi?id=1272409) — Firefox 53 — [for the custom scrollbar widget](https://github.com/bzdeck/flaretail.js/issues/44).
 * [Pointer Events API](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) — Firefox future
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
