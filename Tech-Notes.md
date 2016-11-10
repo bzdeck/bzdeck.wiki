@@ -125,6 +125,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Object initializer: computed property names](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer#Computed_property_names) — Firefox 34
 * [Object initializer: shorthand method names](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer#Method_definitions) — Firefox 34 — in classes
 * [`Object.assign`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign) — Firefox 34
+* ES6 compatible [`const`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/const)
 * [`Symbol.iterator`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol) — Firefox 36
 * [`Object.entries`](https://bugzilla.mozilla.org/show_bug.cgi?id=1208464) — Firefox 45
 * [Classes](https://bugzilla.mozilla.org/show_bug.cgi?id=837314) — Firefox 45
@@ -187,6 +188,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Implemented
 
+* [SVG](https://developer.mozilla.org/en-US/docs/Web/) — Firefox 1.5 — For fallback avatar images.
 * [Drag and drop](https://developer.mozilla.org/en-US/docs/DragDrop/Drag_and_Drop) — Firefox 3.5 — Attach files.
 * [`ProgressEvent`](https://developer.mozilla.org/en-US/docs/Web/API/ProgressEvent) — Firefox 3.5 — Attach files.
 * [File API](https://developer.mozilla.org/en-US/docs/Using_files_from_web_applications) — Firefox 3.6 — Attach files.
@@ -199,6 +201,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Fullscreen API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/DOM/Using_full_screen_mode) — Firefox 9
 * [Page Visibility API](https://developer.mozilla.org/en-US/docs/Web/Guide/User_experience/Using_the_Page_Visibility_API) — Firefox 10 — Stop the datetime updater when the document is not visible.
 * [App manifest](https://developer.mozilla.org/en-US/Apps/Developing/Manifest) and the [`navigator.mozApps`](https://developer.mozilla.org/en-US/docs/Web/API/navigator.mozApps) property — Firefox 11, non-standard — Makes BzDeck an [Open Web App](https://developer.mozilla.org/en-US/Apps).
+* [Network Information API](https://developer.mozilla.org/en-US/docs/Web/API/Network_Information_API) — Firefox 12 — Provides an option to show attachments inline only over Wi-Fi
 * [`Blob`](https://developer.mozilla.org/en-US/docs/Web/API/Blob) constructor — Firefox 13 — Attach files.
 * [Clipboard API](https://developer.mozilla.org/en-US/docs/Web/API/ClipboardEvent.clipboardData) — Firefox 22
 * [Notifications](https://developer.mozilla.org/en-US/docs/Web/API/Notification) — Firefox 22 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
@@ -223,12 +226,10 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 
 ### Unimplemented
 
-* [SVG](https://developer.mozilla.org/en-US/docs/Web/) — Firefox 1.5 — For vector icons.
 * [Navigation Timing API](https://developer.mozilla.org/en-US/docs/Navigation_timing) — Firefox 7
 * [Vibration API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/Vibration) — Firefox 11 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
-* [Network Information API](https://developer.mozilla.org/en-US/docs/Web/API/Network_Information_API) — Firefox 12 — If user is on a broadband connection, an option to download all data could be offered
 * [FileHandle API](https://developer.mozilla.org/en-US/docs/WebAPI/FileHandle) — Firefox 15
-* [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20
+* [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20, behind a pref
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
 * [Canvas 2D API on worker](https://bugzilla.mozilla.org/show_bug.cgi?id=801176) — Firefox 47, behind a pref
 * [Resize Observer API](https://bugzilla.mozilla.org/show_bug.cgi?id=1272409) — Firefox 53 — [for the custom scrollbar widget](https://github.com/bzdeck/flaretail.js/issues/44).
