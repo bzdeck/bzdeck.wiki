@@ -229,7 +229,6 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Navigation Timing API](https://developer.mozilla.org/en-US/docs/Navigation_timing) — Firefox 7
 * [Vibration API](https://developer.mozilla.org/en-US/docs/Web/Guide/API/Vibration) — Firefox 11 — [Notifies](https://developer.mozilla.org/en-US/Apps/Developing/Control_the_display/Notifying_users_via_the_Notification_and_Vibration) new bugs.
 * [FileHandle API](https://developer.mozilla.org/en-US/docs/WebAPI/FileHandle) — Firefox 15
-* [Undo Manager](https://bugzilla.mozilla.org/show_bug.cgi?id=617532) — Firefox 20, behind a pref
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
 * [Canvas 2D API on worker](https://bugzilla.mozilla.org/show_bug.cgi?id=801176) — Firefox 47, behind a pref
 * [Resize Observer API](https://bugzilla.mozilla.org/show_bug.cgi?id=1272409) — Firefox 53 — [for the custom scrollbar widget](https://github.com/bzdeck/flaretail.js/issues/44).
