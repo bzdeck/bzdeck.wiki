@@ -14,7 +14,7 @@ First of all, BzDeck is a Web application. It makes the best use of modern Web t
 
 No, BzDeck is not affiliated with or endorsed by Mozilla. It's just one of third-party Bugzilla clients, not a prototype of a future version of Bugzilla.
 
-### Why Bzdeck asks my Bugzilla user name?
+### Why BzDeck asks my Bugzilla user name?
 
 BzDeck searches your user name (email address) against Bugzilla to provide a handy list of bugs you're involved: CCed, reported, assigned, and QA Contact. See our [screenshots](https://www.facebook.com/BzDeck/photos_stream) in action. The sign-in process is not a user authentication, thus you don't have to provide your password.
 
