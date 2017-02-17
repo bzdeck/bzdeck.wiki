@@ -75,12 +75,14 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`Element.insertAdjacentElement`](https://developer.mozilla.org/en-US/docs/Web/API/Element/insertAdjacentElement) method — Firefox 48
 * [`rel=noopener`](https://bugzilla.mozilla.org/show_bug.cgi?id=1222516) — Firefox 52
 * [`focusin`/`focusout` events](https://bugzilla.mozilla.org/show_bug.cgi?id=687787) — Firefox 52
+* [Construct `URLSearchParams` from array](https://bugzilla.mozilla.org/show_bug.cgi?id=1330678) — Firefox 53
 
 ### Unimplemented
 
 * [`CSS.supports`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.supports) — CSSOM, Firefox 23
 * [`navigator.languages`](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/languages) — Firefox 32 — for better l10n
 * [Font Loading API](https://developer.mozilla.org/en-US/docs/Web/API/CSSFontLoading_API) — Firefox 35
+* [Construct `URLSearchParams` from object](https://bugzilla.mozilla.org/show_bug.cgi?id=1331580) — Firefox future
 
 ## ECMAScript
 
@@ -183,6 +185,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`mix-blend-mode`](https://developer.mozilla.org/en-US/docs/Web/CSS/mix-blend-mode) — Firefox 32
 * [`will-change`](https://developer.mozilla.org/en-US/docs/Web/CSS/will-change) property — Firefox 36
 * [`display:content`](https://bugzilla.mozilla.org/show_bug.cgi?id=907396) — Firefox 37
+* [`@media (pointer: coarse)`](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/pointer) — Firefox future — Detect touch devices, can replace non-standard `(-moz-touch-enabled: 1)`
 * [`attr`](https://developer.mozilla.org/en-US/docs/Web/CSS/attr) function — Firefox future — the CSS3 syntax allows replacing inline styles with `data` attributes.
 * [`:has`](https://bugzilla.mozilla.org/show_bug.cgi?id=418039) pseudo class
 
@@ -222,7 +225,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Permissions API](https://developer.mozilla.org/en-US/docs/Web/API/Permissions_API) — Firefox 45
 * [`FileReader`](https://developer.mozilla.org/en-US/docs/Web/API/FileReader) on worker — Firefox 46
 * [Web Animations API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Animations_API) — Firefox 48 — Replace the CSS-based tricky marquee effect on the threads.
-* [Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) — Firefox 52 — Defer loading of avatars and attachments.
+* [Intersection Observer API](https://developer.mozilla.org/en-US/docs/Web/API/Intersection_Observer_API) — Firefox 54 — Defer loading of avatars and attachments.
 * [WAI-ARIA](https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA) — This is not just an accessibility spec but also a kind of a Web application markup language. It's the heart of BzDeck. We have a variety of app widgets in the [FlareTail.js](https://github.com/bzdeck/flaretail.js) library including tabs, grids, menus, trees and scrollbars. While some widgets have been added to HTML5, WAI-ARIA-driven widgets give us maximum flexibility in design and control.
 * [Schema.org](http://schema.org/) (Microdata) — Enables structured data markup.
 
@@ -234,7 +237,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
 * [Canvas 2D API on worker](https://bugzilla.mozilla.org/show_bug.cgi?id=801176) — Firefox 47, behind a pref
 * [Selection Events API](https://bugzilla.mozilla.org/show_bug.cgi?id=1309612) — Firefox 52
-* [Resize Observer API](https://bugzilla.mozilla.org/show_bug.cgi?id=1272409) — Firefox 53 — [for the custom scrollbar widget](https://github.com/bzdeck/flaretail.js/issues/44).
+* [Resize Observer API](https://bugzilla.mozilla.org/show_bug.cgi?id=1272409) — Firefox future — [for the custom scrollbar widget](https://github.com/bzdeck/flaretail.js/issues/44).
 * [Pointer Events API](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) — Firefox future
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
 * Other [WebAPIs](https://developer.mozilla.org/en-US/docs/WebAPI) if possible
