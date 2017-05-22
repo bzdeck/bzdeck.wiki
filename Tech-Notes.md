@@ -82,7 +82,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`CSS.supports`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.supports) — CSSOM, Firefox 23
 * [`navigator.languages`](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/languages) — Firefox 32 — for better l10n
 * [Font Loading API](https://developer.mozilla.org/en-US/docs/Web/API/CSSFontLoading_API) — Firefox 35
-* [Construct `URLSearchParams` from object](https://bugzilla.mozilla.org/show_bug.cgi?id=1331580) — Firefox future
+* [Construct `URLSearchParams` from object](https://bugzilla.mozilla.org/show_bug.cgi?id=1331580) — Firefox 54
 
 ## ECMAScript
 
@@ -237,6 +237,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [Web Audio API](https://developer.mozilla.org/en-US/docs/Web_Audio_API) — Firefox 23 — Notifies new bugs.
 * [Canvas 2D API on worker](https://bugzilla.mozilla.org/show_bug.cgi?id=801176) — Firefox 47, behind a pref
 * [Selection Events API](https://bugzilla.mozilla.org/show_bug.cgi?id=1309612) — Firefox 52
+* [`requestIdleCallback`](https://developer.mozilla.org/en-US/docs/Web/API/Window/requestIdleCallback) — Firefox 55
 * [Resize Observer API](https://bugzilla.mozilla.org/show_bug.cgi?id=1272409) — Firefox future — [for the custom scrollbar widget](https://github.com/bzdeck/flaretail.js/issues/44).
 * [Pointer Events API](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) — Firefox future
 * [Web Components](https://bugzilla.mozilla.org/show_bug.cgi?id=811542) — Firefox future — This will completely [change the way we build apps](https://hacks.mozilla.org/2013/05/speed-up-app-development-with-x-tag-and-web-components/).
