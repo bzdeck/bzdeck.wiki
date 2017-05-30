@@ -32,7 +32,7 @@ Though there is no UI in the app at this moment, you can delete your data in you
 
 ### Does BzDeck work on my browser?
 
-As BzDeck actively leverages the latest technologies, the app requires [Firefox Developer Edition](https://www.mozilla.org/firefox/developer/) or [Firefox Nightly](https://nightly.mozilla.org/) for desktop or mobile to run.
+As BzDeck actively leverages the latest technologies, the app requires [Firefox Nightly](https://nightly.mozilla.org/) for desktop or mobile to run.
 
 BzDeck may not work with other browsers, because it uses some Firefox-specific CSS features. The main targets of the app are Mozilla developers, so it won't be a problem so far. We'd like to support other browsers in the future.
 
