@@ -76,13 +76,13 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * [`rel=noopener`](https://bugzilla.mozilla.org/show_bug.cgi?id=1222516) — Firefox 52
 * [`focusin`/`focusout` events](https://bugzilla.mozilla.org/show_bug.cgi?id=687787) — Firefox 52
 * [Construct `URLSearchParams` from array](https://bugzilla.mozilla.org/show_bug.cgi?id=1330678) — Firefox 53
+* [Construct `URLSearchParams` from object](https://bugzilla.mozilla.org/show_bug.cgi?id=1331580) — Firefox 54
 
 ### Unimplemented
 
 * [`CSS.supports`](https://developer.mozilla.org/en-US/docs/Web/API/CSS.supports) — CSSOM, Firefox 23
 * [`navigator.languages`](https://developer.mozilla.org/en-US/docs/Web/API/NavigatorLanguage/languages) — Firefox 32 — for better l10n
 * [Font Loading API](https://developer.mozilla.org/en-US/docs/Web/API/CSSFontLoading_API) — Firefox 35
-* [Construct `URLSearchParams` from object](https://bugzilla.mozilla.org/show_bug.cgi?id=1331580) — Firefox 54
 
 ## ECMAScript
 
