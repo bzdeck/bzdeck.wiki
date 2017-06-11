@@ -72,7 +72,7 @@ So, what makes BzDeck awesome? Here's a comprehensive list of what and how moder
 * `element.style` property accessor — CSSOM extension, Firefox 35
 * [`element.scrollIntoView`](https://developer.mozilla.org/en-US/docs/Web/API/Element.scrollIntoView) options — Firefox 36
 * [Iterable `URLSearchParams`](https://bugzilla.mozilla.org/show_bug.cgi?id=1085284) — Firefox 44
-* [`Element.insertAdjacentElement`](https://developer.mozilla.org/en-US/docs/Web/API/Element/insertAdjacentElement) method — Firefox 48
+* [`ParentNode.prepend`](https://developer.mozilla.org/en-US/docs/Web/API/ParentNode/prepend) method and friends — Firefox 49
 * [`rel=noopener`](https://bugzilla.mozilla.org/show_bug.cgi?id=1222516) — Firefox 52
 * [`focusin`/`focusout` events](https://bugzilla.mozilla.org/show_bug.cgi?id=687787) — Firefox 52
 * [Construct `URLSearchParams` from array](https://bugzilla.mozilla.org/show_bug.cgi?id=1330678) — Firefox 53
