@@ -1,3 +1,5 @@
+# Goodbye BzDeck, hello Bugzilla.
+
 tl;dr: **We have decided to abandon BzDeck and instead bring all the UX innovations to Bugzilla to make it a modernized, productive, competitive issue tracking system**.
 
 BzDeck was originally [born in 2006](https://bugzilla.mozilla.org/show_bug.cgi?id=325501#c2) as a small demo application that looked like the Mozilla Thunderbird email client. It has always been a personal Sunday project, interrupted intermittently for months and years, but somehow evolved through several scrap-and-build attempts. The current version is built with the most latest web standard technologies such as ECMAScript 2017, which is exciting from engineering perspective, but there are still many user-facing features we have to implement. And it’s quite challenging because we are trying to replicate very complex software by using [incomplete API sets](https://bugzilla.readthedocs.io/en/latest/api/).
