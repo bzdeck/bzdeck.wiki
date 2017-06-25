@@ -12,6 +12,6 @@ As such, we have just ended our long-running experiment to make a real change no
 
 Taking the [global header redesign](https://bugzilla.mozilla.org/show_bug.cgi?id=1363889) as a starting point, we are aiming to overhaul the existing UI elements on BMO, then add more useful new features. It may take years anyway to accomplish everything we suggest, but our goal is crystal clear: making people happy. 
 
-UX does matter, and we are now so thrilled to move on to the next chapter!
+UX does matter, and we are so thrilled to move on to the next chapter!
 
 _Kohei Yoshino, on behalf of the BzDeck team_
