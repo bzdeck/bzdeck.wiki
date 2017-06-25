@@ -10,7 +10,7 @@ From the personalized inbox, quick search, multiple attachment uploads, to notif
 
 As such, we have just ended our long-running experiment to make a real change now (as said by Canada’s young prime minister).
 
-Taking the [global header redesign](https://bugzilla.mozilla.org/show_bug.cgi?id=1363889) as a starting point, we are aiming to overhaul the existing UI elements and frontend codebase on BMO, then add more useful new features. It may take years anyway to accomplish everything we suggest, but our goal is crystal clear: making people happy. 
+Taking the [global header redesign](https://bugzilla.mozilla.org/show_bug.cgi?id=1363889) as a starting point, we are aiming to overhaul the existing UI elements and frontend codebase on BMO, then add more useful new features to celebrate Bugzilla’s 20th anniversary. It may take years anyway to accomplish everything we suggest, but our goal is crystal clear: making people happy. 
 
 UX does matter, and we are so thrilled to move on to the next chapter!
 
