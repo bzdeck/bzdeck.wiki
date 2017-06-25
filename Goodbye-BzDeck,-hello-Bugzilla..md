@@ -6,7 +6,7 @@ Meanwhile, Bugzilla itself is struggling with the lack of UX direction and the c
 
 From the personalized inbox, quick search, multiple attachment uploads, to notification centre and mobile/offline support, we have a [bunch of great ideas](https://github.com/bzdeck/bzdeck/issues) to improve the usability and productivity for Bugzilla users, so why not have all of them in the Bugzilla core rather than a somewhat unreliable third-party app? Or, do we want to eventually waste another 10 years? — Certainly not.
 
-As such, we have just ended our long-running experiment to make a real change now (as said by our young prime minister.) 
+As such, we have just ended our long-running experiment to make a real change now (as said by Canada’s young prime minister.) 
 
 Taking the [global header redesign](https://bugzilla.mozilla.org/show_bug.cgi?id=1363889) as a starting point, we are aiming to overhaul the existing UI elements on BMO, then add more useful new features. It may take years anyway to accomplish everything we suggest, but our goal is crystal clear: making people happy. 
 
