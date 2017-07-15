@@ -2,8 +2,9 @@
 
 We bring Bugzilla to the 21st century!
 
-
 ![BzDeck screenshot](https://pbs.twimg.com/media/CnPmS8hXEAA-v0w.jpg:large)
+
+**Update**: We have decided to abandon BzDeck and instead bring all the UX innovations to Bugzilla to help make it a modernized, productive, competitive issue tracking system. See our [Project Update](https://github.com/bzdeck/bzdeck/wiki/Project-Update) for details.
 
 # Features
 
